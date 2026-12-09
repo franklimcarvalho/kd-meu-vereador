@@ -1,0 +1,9 @@
+{
+  "ultima_sincronizacao": "2026-12-09T07:04:00-03:00",
+  "fonte": "https://camarajuazeiro.ce.gov.br/pagina/dados-abertos",
+  "total_materias_no_arquivo": 1436,
+  "total_2025_2026": 769,
+  "vereadores": 21,
+  "status": "ok",
+  "observacao": "Coleta manual do export JSON de Dados Abertos em 09/12/2026. O portal não tem API pública documentada; ver collector/collect.py."
+}
