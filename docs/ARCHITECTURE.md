@@ -1,1 +1,91 @@
-IyBBcnF1aXRldHVyYSDigJQgS0QgTUVVIFZFUkVBRE9SCgojIyBWaXPDo28gZ2VyYWwgKGhvbmVzdGEpCgpJc3RvIMOpIHVtICoqc2l0ZSBlc3TDoXRpY28gKFBXQSkgKyB1bSBjb2xldG9yIGVtIFB5dGhvbioqLiBOw6NvIGjDoSBiYWNrZW5kIHByw7NwcmlvLCBiYW5jbyBkZSBkYWRvcyBuZW0gQVBJIG5lc3RlIHJlcG9zaXTDs3JpbyDigJQgZSBpc3NvIMOpIHVtYSBlc2NvbGhhIGRlbGliZXJhZGEgcGFyYSBhIHByaW1laXJhIHZlcnPDo28gcMO6YmxpY2E6CgotIE8gc2l0ZSBwb2RlIHNlciBob3NwZWRhZG8gZGUgZ3Jhw6dhIG5vIEdpdEh1YiBQYWdlcy4KLSBPcyBkYWRvcyBzw6NvIHDDumJsaWNvcyBlIG11ZGFtIGRldmFnYXIgKG1hdMOpcmlhcywgc2Vzc8O1ZXMsIGxlaXMpLgotIE7Do28gaMOhIGxvZ2luIG5lbSBkYWRvcyBwZXNzb2FpcyBkZSBjaWRhZMOjb3MgcGFyYSBndWFyZGFyLgoKTyBwZWRpZG8gb3JpZ2luYWwgcHJldmlhIEZhc3RBUEkgKyBQb3N0Z3JlU1FMICsgcGFpbmVsIGFkbWluaXN0cmF0aXZvLiBJc3NvIGNvbnRpbnVhIHNlbmRvIG8gY2FtaW5obyBzZSBvIHByb2pldG8gY3Jlc2NlciAoc2luY3Jvbml6YcOnw6NvIGEgY2FkYSA2aCwgbm90aWZpY2HDp8O1ZXMsIHBhaW5lbCBkZSByZXZpc8OjbykuIFBhcmEgYSB2MSwgbyBHaXRIdWIgUGFnZXMgKyBHaXRIdWIgQWN0aW9ucyBjb2JyZSBvIGVzc2VuY2lhbCBzZW0gY3VzdG8gZSBzZW0gc2Vydmlkb3IgcGFyYSBtYW50ZXIuICoqTsOjbyBhZmlybWFtb3MgYXF1aSBxdWUgZXhpc3RlIHVtIGJhY2tlbmQgcXVlIG7Do28gZXhpc3RlLioqCgpgYGAKUG9ydGFsIG9maWNpYWwgZGEgQ8OibWFyYSAoU0MuUG9ydGFsKQogIOKUgiAgZXhwb3J0IG1hbnVhbCAvIEtEX0VYUE9SVF9VUkwKICDilrwKY29sbGVjdG9yL2NvbGxlY3QucHkgKHPDsyBzdGRsaWIpCiAg4pSCICB2YWxpZGEgdG90YWlzIGUgcmVncmF2YQogIOKWvApkYXRhL21hdGVyaWFzLXJlc3Vtby5qc29uICsgZGF0YS9zeW5jLWxvZy5qc29uCiAg4pSCICAoZSwgbWFudWFsbWVudGUsIGRhdGEvdmVyZWFkb3Jlcy5qc29uICsgaW5kZXguaHRtbCkKICDilrwKaW5kZXguaHRtbCAoUFdBLCBkYWRvcyBlbWJ1dGlkb3MpIOKUgOKUgOKWuiBHaXRIdWIgUGFnZXMKYGBgCgojIyBDb21wb25lbnRlcwoKfCBDb21wb25lbnRlIHwgTyBxdcOqIHwgVGVjbm9sb2dpYSB8CnwtLS18LS0tfC0tLXwKfCBGcm9udGVuZCB8IFDDoWdpbmEgw7puaWNhLCByZXNwb25zaXZhLCBhY2Vzc8OtdmVsIHwgSFRNTCArIENTUyArIEpTLCBzZW0gZnJhbWV3b3JrLCBzZW0gQ0ROIHwKfCBQV0EgfCBJbnN0YWzDoXZlbCwgbGVpdHVyYSBvZmZsaW5lIHwgYG1hbmlmZXN0LndlYm1hbmlmZXN0YCArIGBzdy5qc2AgKGNhY2hlIGRlIGBpbmRleC5odG1sYCBlIGBkYXRhLyouanNvbmApIHwKfCBEYWRvcyB8IE9zIDIxIHZlcmVhZG9yZXMsIG8gcmVzdW1vIGRlIG1hdMOpcmlhcyBlIG9zIHZvdG9zIHBvciBiYWlycm8gKFRTRSAyMDI0KSB8IEpTT04gZW0gYGRhdGEvYCArIGPDs3BpYSBlbWJ1dGlkYSBlbSBgaW5kZXguaHRtbGAgfAp8IENvbGV0b3IgfCBCYWl4YS92YWxpZGEgbyBleHBvcnQgZGUgRGFkb3MgQWJlcnRvcyB8IFB5dGhvbiAzLCBzw7MgYmlibGlvdGVjYSBwYWRyw6NvIHwKfCBTaW5jcm9uaXphw6fDo28gfCBBZ2VuZGFkYSB8IEdpdEh1YiBBY3Rpb25zIChgLmdpdGh1Yi93b3JrZmxvd3Mvc3luYy55bWxgKSwgc2VtYW5hbCArIG1hbnVhbCB8CgojIyBNb2RlbG8gZGUgZGFkb3MKCiMjIyBgZGF0YS92ZXJlYWRvcmVzLmpzb25gIOKAlCB1bSBvYmpldG8gcG9yIHZlcmVhZG9yCgp8IENhbXBvIHwgRGVzY3Jpw6fDo28gfAp8LS0tfC0tLXwKfCBgaWRgIHwgVVVJRCBkbyBwZXJmaWwgb2ZpY2lhbCAow7psdGltbyB0cmVjaG8gZGEgVVJMIGRvIHBlcmZpbCkgfAp8IGBub21lX2NvbXBsZXRvYCB8IE5vbWUgY29tcGxldG8gY29uZm9ybWUgbyBwZXJmaWwgb2ZpY2lhbCB8CnwgYG5vbWVfcGFybGFtZW50YXJgIHwgTm9tZSB1c2FkbyBubyBjYXJ0w6NvIC8gbmEgQ8OibWFyYSB8CnwgYHBhcnRpZG9gIHwgU2lnbGEgZG8gcGFydGlkbyBlbSAwOS8xMi8yMDI2IHwKfCBgY2FyZ29fbWVzYWAgfCBDYXJnbyBuYSBNZXNhIERpcmV0b3JhIG91IGBudWxsYCB8CnwgYGVtYWlsYCB8IEUtbWFpbCBleGliaWRvIG5vIHBlcmZpbCBvZmljaWFsIHwKfCBgZW1haWxfcGVzc29hbGAgfCBgdHJ1ZWAgcXVhbmRvIG8gZS1tYWlsIGRvIHBlcmZpbCDDqSBwZXNzb2FsIChzw7MgMiBjYXNvcykgfAp8IGB0ZWxlZm9uZWAgfCBUZWxlZm9uZSBwdWJsaWNhZG8gbm8gcGVyZmlsLCBvdSBgbnVsbGAgfAp8IGBwZXJmaWxfb2ZpY2lhbGAgfCBVUkwgZG8gcGVyZmlsIG5vIHBvcnRhbCB8CnwgYGxlZ2lzbGF0dXJhYCB8IGAiMTnCqiAoMjAyNS0yMDI4KSJgIHwKfCBgbWF0ZXJpYXNfMjAyNV8yMDI2YCB8IE1hdMOpcmlhcyBlbSAyMDI14oCTMjAyNiAoY29udGFnZW0gZG8gYXJxdWl2byBkZSBEYWRvcyBBYmVydG9zKSB8CnwgYG1hdGVyaWFzX3Bvcl90aXBvXzIwMjVfMjAyNmAgfCBBIG1lc21hIGNvbnRhZ2VtLCBzZXBhcmFkYSBwb3IgdGlwbyB8CnwgYHByZXNlbmNhX3ZlcmlmaWNhZGFgIHwgU8OzIHByZWVuY2hpZG8gcGFyYSBGZWxpcGUgVmFzcXVlcyAoMTQxIGRlIDE3NyBzZXNzw7VlcywgODAlKTsgYG51bGxgIG5vcyBkZW1haXMgfAp8IGBmb250ZWAsIGBjb2xldGFkb19lbWAgfCBPcmlnZW0gZSBkYXRhIGRhIGNvbGV0YSAoYDIwMjYtMTItMDlgKSB8CgojIyMgYGRhdGEvbWF0ZXJpYXMtcmVzdW1vLmpzb25gCgpUb3RhaXMgZG8gYXJxdWl2byBkZSBEYWRvcyBBYmVydG9zIChgdG90YWxfbm9fYXJxdWl2b2AsIGB0b3RhbF8yMDI1XzIwMjZgLCBgdG90YWxfMjAyNmApLCBjb250YWdlbSBwb3IgZXhlcmPDrWNpbywgcG9yIHRpcG8gZSBwb3Igc3RhdHVzLCBjb250YWdlbSBwb3IgdmVyZWFkb3IgZW0gMjAyNeKAkzIwMjYgZSBhcyA0MCBtYXTDqXJpYXMgbWFpcyByZWNlbnRlcy4gQ2FtcG9zIGRvIGFycXVpdm8gb3JpZ2luYWw6IGBUaXR1bG9gLCBgVGlwb2AsIGBOdW1lcm9gLCBgRXhlcmNpY2lvYCwgYERhdGFgLCBgQXV0b3JgLCBgU3RhdHVzYC4KCiMjIyBgZGF0YS92b3Rvcy1wb3ItYmFpcnJvLTIwMjQuanNvbmAKClZvdG9zIHBvciBiYWlycm8gZG8gbG9jYWwgZGUgdm90YcOnw6NvLCBlbGVpw6fDo28gMjAyNCAoVFNFKTogMjEgdmVyZWFkb3JlcywgNjAuMDUxIHZvdG9zLCAzNCBiYWlycm9zLCAwIHZvdG8gc2VtIGJhaXJyby4gQ2FtcG9zIHBvciB2ZXJlYWRvcjogYG5vbWVgLCBgbm9tZV91cm5hYCwgYHBhcnRpZG9gICgyMDI0KSwgYG5yX2NhbmRpZGF0b2AsIGB0b3RhbF92b3Rvc2AsIGB0b3AzX2JhaXJyb3NfbG9jYWxfdm90YWNhb2AsIGB2b3Rvc19wb3JfYmFpcnJvYC4gTWFpcyBgbGlnYWNhb19wb3J0YWxgIChuciDihpIgbm9tZSBwYXJsYW1lbnRhciArIHBhcnRpZG8gYXR1YWwpIGUgYHRvdGFpc19wb3JfYmFpcnJvYC4gQ29uanVudG8gaGlzdMOzcmljbyBmZWNoYWRvOiBuw6NvIGVudHJhIG5vIHN5bmMgZG8gY29sZXRvciAocXVlIHPDsyBzaW5jcm9uaXphIG1hdMOpcmlhcykuCgojIyMgYGRhdGEvc3luYy1sb2cuanNvbmAKCkRhdGEvaG9yYSBkYSDDumx0aW1hIHNpbmNyb25pemHDp8OjbywgZm9udGUsIHRvdGFpcyBlIHN0YXR1cy4KCiMjIFJlZ3JhcyBkZSBkYWRvcyAobsOjbyBuZWdvY2nDoXZlaXMpCgoxLiAqKlPDsyAyMDI14oCTMjAyNiBwYXJhIGNvbXBhcmFyIG9zIGF0dWFpcy4qKiBPIGFycXVpdm8gdHJheiBsZWdpc2xhdHVyYXMgYW50ZXJpb3JlcyAoZXguOiBKYWNxdWVsaW5lIEdvdXZlaWEgdGVtIDE0MSBtYXTDqXJpYXMgbm8gYXJxdWl2byB0b3RhbCwgbWFzIDM0IGVtIDIwMjXigJMyMDI2OyBDaWNpbmhvIENhYmVsZWlyZWlybywgMzEgbm8gdG90YWwgZSAxIGVtIDIwMjXigJMyMDI2KS4KMi4gKipTb21hIGRvcyAyMSBlbSAyMDI14oCTMjAyNiA9IDYyMC4qKiBPIHRvdGFsIDIwMjXigJMyMDI2IG5vIGFycXVpdm8gw6kgNzY5OyBhIGRpZmVyZW7Dp2EgKDE0OSkgw6kgZGUgb3V0cm9zIGF1dG9yZXMuCjMuICoqU3RhdHVzIG7Do28gw6kgcmVzdWx0YWRvLioqIDEuMjg2IGRlIDEuNDM2IGNvbSBgU3RhdHVzYCB2YXppby4gTnVuY2EgZXNjcmV2ZXIgYXByb3ZhZG8vcmVqZWl0YWRvL2FycXVpdmFkbyBhIHBhcnRpciBkYXF1aS4KNC4gKipTZW0gdm90byBub21pbmFsLioqIE8gcG9ydGFsIG7Do28gcHVibGljYS4gTW9zdHJhciDigJxJbmZvcm1hw6fDo28gbsOjbyBsb2NhbGl6YWRhIG5hIGZvbnRlIGNvbnN1bHRhZGHigJ0uCjUuICoqU2VtIHJhbmtpbmcuKiogTyBjb21wYXJhZG9yIG1vc3RyYSBjb250YWdlbnMgZG8gbWVzbW8gcGVyw61vZG8sIGNvbSBvIGF2aXNvIOKAnHF1YW50aWRhZGUgbsOjbyDDqSBxdWFsaWRhZGXigJ0uCjYuICoqU2VtIGJpb2dyYWZpYSwgYmFpcnJvIG91IHRlbWEgaW52ZW50YWRvcy4qKiBPIGFycXVpdm8gbsOjbyB0cmF6IGVzc2VzIGNhbXBvcy4KNy4gKipWb3RvcyBwb3IgYmFpcnJvID0gbG9jYWwgZGUgdm90YcOnw6NvLCBuw6NvIHJlc2lkw6puY2lhLioqIE1vc3RyYXIgc2VtcHJlIG8gYXZpc287IOKAnMOBcmVhIFJ1cmFs4oCdIMOpIHLDs3R1bG8gZG8gVFNFLCBuw6NvIGJhaXJybzsgcGFydGlkb3MgZGUgMjAyNCBlIGF0dWFpcyBsYWRvIGEgbGFkbzsgc2VtIHBvbMOtZ29ub3MgaW52ZW50YWRvcyDigJQgYmFycmFzIHByb3BvcmNpb25haXMuCjguICoqRm90byA9IGluaWNpYWlzLioqIEEgZm90byBvZmljaWFsIGZpY2Egbm8gcGVyZmlsIGRvIHBvcnRhbDsgbsOjbyBiYWl4YXIgbmVtIGVtYnV0aXIgZm90byBzZW0gY29uZmlybWFyIGEgbGljZW7Dp2Evb3JpZ2VtLgoKIyMgU2luY3Jvbml6YcOnw6NvCgotIFByb3Bvc3RhIG9yaWdpbmFsOiB2ZXJpZmljYcOnw6NvIGEgY2FkYSA2IGhvcmFzLiAqKkNvbSBHaXRIdWIgUGFnZXMgbsOjbyBow6Egc2Vydmlkb3IgcGFyYSBmYXplciBpc3NvIHNvemluaG8uKiogQSBBY3Rpb24gYWdlbmRhZGEgcm9kYSAxw5cgcG9yIHNlbWFuYSAoZSBwb2RlIHNlciBkaXNwYXJhZGEgbWFudWFsbWVudGUpLiBQYXJhIDZoIGRlIHZlcmRhZGUgc2VyaWEgcHJlY2lzbyB1bSBzZXJ2aWRvciBvdSB1bWEgQWN0aW9uIGNvbSBgY3JvbjogJzAgKi82ICogKiAqJ2Ag4oCUIG8gcXVlIMOpIHBvc3PDrXZlbCBubyBHaXRIdWIgQWN0aW9ucywgbWFzIGdlcmEgY29tbWl0IGF1dG9tw6F0aWNvIGEgY2FkYSBleGVjdcOnw6NvIGUgZGVwZW5kZSBkbyBleHBvcnQgZXN0YXIgYWNlc3PDrXZlbCBwb3IgVVJMOyBjb21vIGhvamUgbyBleHBvcnQgw6kgbWFudWFsLCBhIEFjdGlvbiBzZW1hbmFsIMOpIG8gY29tcHJvbWlzc28gaG9uZXN0byBkYSB2MS4gVmVyIGBkb2NzL0FQSS5tZGAuCi0gQ2FkYSBzaW5jcm9uaXphw6fDo28gYmVtLXN1Y2VkaWRhIGF0dWFsaXphIGBkYXRhL3N5bmMtbG9nLmpzb25gLCBlIGEgZGF0YSBhcGFyZWNlIG5vIGFwcC4KCiMjIEFjZXNzaWJpbGlkYWRlCgpCb3TDtWVzIGdyYW5kZXMsIHLDs3R1bG9zIGVtIHRvZG9zIG9zIGNhbXBvcywgY29udHJhc3RlIGRhIHBhbGV0YSBpbnN0aXR1Y2lvbmFsLCBjb250cm9sZSBkZSB0YW1hbmhvIGRhIGxldHJhIGUgYWx0byBjb250cmFzdGUgbm8gdG9wbyBkYSBww6FnaW5hLCBuYXZlZ2HDp8OjbyBwb3IgdGVjbGFkbyAobyBwZXJmaWwgdXNhIGA8ZGlhbG9nPmAgbmF0aXZvKS4gQWx2bzogV0NBRyAyLjIgQUEuCgojIyBQcml2YWNpZGFkZSAoTEdQRCkKClNlbSBsb2dpbiwgc2VtIHJhc3RyZWFkb3IsIHNlbSBlbnZpbyBkZSBkYWRvcy4gTyDigJxBY29tcGFuaGFy4oCdIHVzYSBzw7MgYGxvY2FsU3RvcmFnZWAgbm8gYXBhcmVsaG8gZG8gdXN1w6FyaW8uCg==
+# Arquitetura — KD MEU VEREADOR
+
+## Visão geral (honesta)
+
+Isto é um **site estático (PWA) + um coletor em Python**. Não há backend próprio, banco de dados nem API neste repositório — e isso é uma escolha deliberada para a primeira versão pública:
+
+- O site pode ser hospedado de graça no GitHub Pages.
+- Os dados são públicos e mudam devagar (matérias, sessões, leis).
+- Não há login nem dados pessoais de cidadãos para guardar.
+
+O pedido original previa FastAPI + PostgreSQL + painel administrativo. Isso continua sendo o caminho se o projeto crescer (sincronização a cada 6h, notificações, painel de revisão). Para a v1, o GitHub Pages + GitHub Actions cobre o essencial sem custo e sem servidor para manter. **Não afirmamos aqui que existe um backend que não existe.**
+
+```
+Portal oficial da Câmara (SC.Portal)
+  │  export manual / KD_EXPORT_URL
+  ▼
+collector/collect.py (só stdlib)
+  │  valida totais e regrava
+  ▼
+data/materias-resumo.json + data/sync-log.json
+  │  (e, manualmente, data/vereadores.json + index.html)
+  ▼
+index.html (PWA, dados embutidos) ──► GitHub Pages
+```
+
+## Componentes
+
+| Componente | O quê | Tecnologia |
+|---|---|---|
+| Frontend | Página única, responsiva, acessível | HTML + CSS + JS, sem framework, sem CDN |
+| PWA | Instalável, leitura offline | `manifest.webmanifest` + `sw.js` (cache de `index.html` e `data/*.json`) |
+| Dados | Os 21 vereadores, o resumo de matérias e os votos por bairro (TSE 2024) | JSON em `data/` + cópia embutida em `index.html` |
+| Coletor | Baixa/valida o export de Dados Abertos | Python 3, só biblioteca padrão |
+| Sincronização | Agendada | GitHub Actions (`.github/workflows/sync.yml`), semanal + manual |
+
+## Modelo de dados
+
+### `data/vereadores.json` — um objeto por vereador
+
+| Campo | Descrição |
+|---|---|
+| `id` | UUID do perfil oficial (último trecho da URL do perfil) |
+| `nome_completo` | Nome completo conforme o perfil oficial |
+| `nome_parlamentar` | Nome usado no cartão / na Câmara |
+| `partido` | Sigla do partido em 09/12/2026 |
+| `cargo_mesa` | Cargo na Mesa Diretora ou `null` |
+| `email` | E-mail exibido no perfil oficial |
+| `email_pessoal` | `true` quando o e-mail do perfil é pessoal (só 2 casos) |
+| `telefone` | Telefone publicado no perfil, ou `null` |
+| `perfil_oficial` | URL do perfil no portal |
+| `legislatura` | `"19ª (2025-2028)"` |
+| `materias_2025_2026` | Matérias em 2025–2026 (contagem do arquivo de Dados Abertos) |
+| `materias_por_tipo_2025_2026` | A mesma contagem, separada por tipo |
+| `presenca_verificada` | Só preenchido para Felipe Vasques (141 de 177 sessões, 80%); `null` nos demais |
+| `fonte`, `coletado_em` | Origem e data da coleta (`2026-12-09`) |
+
+### `data/materias-resumo.json`
+
+Totais do arquivo de Dados Abertos (`total_no_arquivo`, `total_2025_2026`, `total_2026`), contagem por exercício, por tipo e por status, contagem por vereador em 2025–2026 e as 40 matérias mais recentes. Campos do arquivo original: `Titulo`, `Tipo`, `Numero`, `Exercicio`, `Data`, `Autor`, `Status`.
+
+### `data/votos-por-bairro-2024.json`
+
+Votos por bairro do local de votação, eleição 2024 (TSE): 21 vereadores, 60.051 votos, 34 bairros, 0 voto sem bairro. Campos por vereador: `nome`, `nome_urna`, `partido` (2024), `nr_candidato`, `total_votos`, `top3_bairros_local_votacao`, `votos_por_bairro`. Mais `ligacao_portal` (nr → nome parlamentar + partido atual) e `totais_por_bairro`. Conjunto histórico fechado: não entra no sync do coletor (que só sincroniza matérias).
+
+### `data/sync-log.json`
+
+Data/hora da última sincronização, fonte, totais e status.
+
+## Regras de dados (não negociáveis)
+
+1. **Só 2025–2026 para comparar os atuais.** O arquivo traz legislaturas anteriores (ex.: Jacqueline Gouveia tem 141 matérias no arquivo total, mas 34 em 2025–2026; Cicinho Cabeleireiro, 31 no total e 1 em 2025–2026).
+2. **Soma dos 21 em 2025–2026 = 620.** O total 2025–2026 no arquivo é 769; a diferença (149) é de outros autores.
+3. **Status não é resultado.** 1.286 de 1.436 com `Status` vazio. Nunca escrever aprovado/rejeitado/arquivado a partir daqui.
+4. **Sem voto nominal.** O portal não publica. Mostrar “Informação não localizada na fonte consultada”.
+5. **Sem ranking.** O comparador mostra contagens do mesmo período, com o aviso “quantidade não é qualidade”.
+6. **Sem biografia, bairro ou tema inventados.** O arquivo não traz esses campos.
+7. **Votos por bairro = local de votação, não residência.** Mostrar sempre o aviso; “Área Rural” é rótulo do TSE, não bairro; partidos de 2024 e atuais lado a lado; sem polígonos inventados — barras proporcionais.
+8. **Foto = iniciais.** A foto oficial fica no perfil do portal; não baixar nem embutir foto sem confirmar a licença/origem.
+
+## Sincronização
+
+- Proposta original: verificação a cada 6 horas. **Com GitHub Pages não há servidor para fazer isso sozinho.** A Action agendada roda 1× por semana (e pode ser disparada manualmente). Para 6h de verdade seria preciso um servidor ou uma Action com `cron: '0 */6 * * *'` — o que é possível no GitHub Actions, mas gera commit automático a cada execução e depende do export estar acessível por URL; como hoje o export é manual, a Action semanal é o compromisso honesto da v1. Ver `docs/API.md`.
+- Cada sincronização bem-sucedida atualiza `data/sync-log.json`, e a data aparece no app.
+
+## Acessibilidade
+
+Botões grandes, rótulos em todos os campos, contraste da paleta institucional, controle de tamanho da letra e alto contraste no topo da página, navegação por teclado (o perfil usa `<dialog>` nativo). Alvo: WCAG 2.2 AA.
+
+## Privacidade (LGPD)
+
+Sem login, sem rastreador, sem envio de dados. O “Acompanhar” usa só `localStorage` no aparelho do usuário.
