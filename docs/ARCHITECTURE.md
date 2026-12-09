@@ -1,0 +1,86 @@
+# Arquitetura — KD MEU VEREADOR
+
+## Visão geral (honesta)
+
+Isto é um **site estático (PWA) + um coletor em Python**. Não há backend próprio, banco de dados nem API neste repositório — e isso é uma escolha deliberada para a primeira versão pública:
+
+- O site pode ser hospedado de graça no GitHub Pages.
+- Os dados são públicos e mudam devagar (matérias, sessões, leis).
+- Não há login nem dados pessoais de cidadãos para guardar.
+
+O pedido original previa FastAPI + PostgreSQL + painel administrativo. Isso continua sendo o caminho se o projeto crescer (sincronização a cada 6h, notificações, painel de revisão). Para a v1, o GitHub Pages + GitHub Actions cobre o essencial sem custo e sem servidor para manter. **Não afirmamos aqui que existe um backend que não existe.**
+
+```
+Portal oficial da Câmara (SC.Portal)
+  │  export manual / KD_EXPORT_URL
+  ▼
+collector/collect.py (só stdlib)
+  │  valida totais e regrava
+  ▼
+data/materias-resumo.json + data/sync-log.json
+  │  (e, manualmente, data/vereadores.json + index.html)
+  ▼
+index.html (PWA, dados embutidos) ──► GitHub Pages
+```
+
+## Componentes
+
+| Componente | O quê | Tecnologia |
+|---|---|---|
+| Frontend | Página única, responsiva, acessível | HTML + CSS + JS, sem framework, sem CDN |
+| PWA | Instalável, leitura offline | `manifest.webmanifest` + `sw.js` (cache de `index.html` e `data/*.json`) |
+| Dados | Os 21 vereadores e o resumo de matérias | JSON em `data/` + cópia embutida em `index.html` |
+| Coletor | Baixa/valida o export de Dados Abertos | Python 3, só biblioteca padrão |
+| Sincronização | Agendada | GitHub Actions (`.github/workflows/sync.yml`), semanal + manual |
+
+## Modelo de dados
+
+### `data/vereadores.json` — um objeto por vereador
+
+| Campo | Descrição |
+|---|---|
+| `id` | UUID do perfil oficial (último trecho da URL do perfil) |
+| `nome_completo` | Nome completo conforme o perfil oficial |
+| `nome_parlamentar` | Nome usado no cartão / na Câmara |
+| `partido` | Sigla do partido em 09/12/2026 |
+| `cargo_mesa` | Cargo na Mesa Diretora ou `null` |
+| `email` | E-mail exibido no perfil oficial |
+| `email_pessoal` | `true` quando o e-mail do perfil é pessoal (só 2 casos) |
+| `telefone` | Telefone publicado no perfil, ou `null` |
+| `perfil_oficial` | URL do perfil no portal |
+| `legislatura` | `"19ª (2025-2028)"` |
+| `materias_2025_2026` | Matérias em 2025–2026 (contagem do arquivo de Dados Abertos) |
+| `materias_por_tipo_2025_2026` | A mesma contagem, separada por tipo |
+| `presenca_verificada` | Só preenchido para Felipe Vasques (141 de 177 sessões, 80%); `null` nos demais |
+| `fonte`, `coletado_em` | Origem e data da coleta (`2026-12-09`) |
+
+### `data/materias-resumo.json`
+
+Totais do arquivo de Dados Abertos (`total_no_arquivo`, `total_2025_2026`, `total_2026`), contagem por exercício, por tipo e por status, contagem por vereador em 2025–2026 e as 40 matérias mais recentes. Campos do arquivo original: `Titulo`, `Tipo`, `Numero`, `Exercicio`, `Data`, `Autor`, `Status`.
+
+### `data/sync-log.json`
+
+Data/hora da última sincronização, fonte, totais e status.
+
+## Regras de dados (não negociáveis)
+
+1. **Só 2025–2026 para comparar os atuais.** O arquivo traz legislaturas anteriores (ex.: Jacqueline Gouveia tem 141 matérias no arquivo total, mas 34 em 2025–2026; Cicinho Cabeleireiro, 31 no total e 1 em 2025–2026).
+2. **Soma dos 21 em 2025–2026 = 620.** O total 2025–2026 no arquivo é 769; a diferença (149) é de outros autores.
+3. **Status não é resultado.** 1.286 de 1.436 com `Status` vazio. Nunca escrever aprovado/rejeitado/arquivado a partir daqui.
+4. **Sem voto nominal.** O portal não publica. Mostrar “Informação não localizada na fonte consultada”.
+5. **Sem ranking.** O comparador mostra contagens do mesmo período, com o aviso “quantidade não é qualidade”.
+6. **Sem biografia, bairro ou tema inventados.** O arquivo não traz esses campos.
+7. **Foto = iniciais.** A foto oficial fica no perfil do portal; não baixar nem embutir foto sem confirmar a licença/origem.
+
+## Sincronização
+
+- Proposta original: verificação a cada 6 horas. **Com GitHub Pages não há servidor para fazer isso sozinho.** A Action agendada roda 1× por semana (e pode ser disparada manualmente). Para 6h de verdade seria preciso um servidor ou uma Action com `cron: '0 */6 * * *'` — o que é possível no GitHub Actions, mas gera commit automático a cada execução e depende do export estar acessível por URL; como hoje o export é manual, a Action semanal é o compromisso honesto da v1. Ver `docs/API.md`.
+- Cada sincronização bem-sucedida atualiza `data/sync-log.json`, e a data aparece no app.
+
+## Acessibilidade
+
+Botões grandes, rótulos em todos os campos, contraste da paleta institucional, controle de tamanho da letra e alto contraste no topo da página, navegação por teclado (o perfil usa `<dialog>` nativo). Alvo: WCAG 2.2 AA.
+
+## Privacidade (LGPD)
+
+Sem login, sem rastreador, sem envio de dados. O “Acompanhar” usa só `localStorage` no aparelho do usuário.
