@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KD MEU VEREADOR — Juazeiro do Norte</title>
+<meta name="description" content="KD MEU VEREADOR — Conheça, acompanhe e fiscalize os 21 vereadores da Câmara Municipal de Juazeiro do Norte (19ª Legislatura, 2025-2028), com dados oficiais.">
+<meta name="theme-color" content="#123F68">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23123F68'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2345B3DD' font-family='sans-serif' font-weight='bold'%3EK%3C/text%3E%3C/svg%3E">
+<style>
+:root{--azul-escuro:#123F68;--azul:#17619A;--azul-claro:#45B3DD;--verde:#39A64A;--amarelo:#F5C52B;--branco:#fff;--cinza:#F2F5F8;--texto:#12263a;--muted:#4a5d70}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--cinza);color:var(--texto);font-size:17px;line-height:1.55}
+body.grande{font-size:19px}
+body.contraste{background:#000;color:#fff}
+body.contraste .card,body.contraste .topo,body.contraste footer{background:#111;color:#fff;border-color:#fff}
+a{color:var(--azul)}
+header.hero{background:linear-gradient(160deg,var(--azul-escuro),var(--azul));color:#fff;padding:28px 16px 22px;text-align:center}
+header.hero h1{margin:0;font-size:2.1rem;letter-spacing:.5px}
+header.hero h1 span{color:var(--azul-claro)}
+header.hero p.sub{margin:6px 0 0;font-size:1.15rem}
+header.hero p.slogan{margin:10px 0 0;font-weight:700;color:var(--amarelo)}
+.barra-acessibilidade{background:var(--azul-escuro);color:#fff;padding:8px 12px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.barra-acessibilidade button{background:#fff;color:var(--azul-escuro);border:2px solid #fff;border-radius:8px;padding:8px 14px;font-size:1rem;cursor:pointer}
+nav.menu{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--azul-claro);display:flex;gap:8px;overflow-x:auto;padding:10px 12px}
+nav.menu a,nav.menu button{white-space:nowrap;background:var(--azul);color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:1rem;text-decoration:none;cursor:pointer;font-weight:600}
+nav.menu a.amarelo,nav.menu button.amarelo{background:var(--amarelo);color:#123F68}
+main{max-width:1100px;margin:0 auto;padding:16px}
+section{background:#fff;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 1px 4px rgba(18,63,104,.12)}
+h2{color:var(--azul-escuro);margin-top:0}
+label{font-weight:700;display:block;margin:10px 0 4px}
+input[type=search],select{width:100%;padding:14px;font-size:1.05rem;border:2px solid var(--azul);border-radius:10px}
+button.btn{background:var(--azul);color:#fff;border:0;border-radius:10px;padding:14px 20px;font-size:1.05rem;font-weight:700;cursor:pointer;margin:6px 6px 6px 0}
+button.btn.verde{background:var(--verde)}
+button.btn.amarelo{background:var(--amarelo);color:#123F68}
+button.btn.secundario{background:#fff;color:var(--azul);border:2px solid var(--azul)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:14px}
+.card{border:2px solid #d7e3ee;border-radius:14px;padding:16px;background:#fff}
+.card.mesa{border-color:var(--amarelo);border-width:3px}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--azul-escuro);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800;float:right}
+.card h3{margin:0 0 4px;color:var(--azul-escuro)}
+.partido{display:inline-block;background:var(--azul-claro);color:#123F68;font-weight:800;border-radius:20px;padding:3px 12px;margin:4px 0}
+.cargo{display:inline-block;background:var(--amarelo);color:#123F68;font-weight:800;border-radius:20px;padding:3px 12px;margin:4px 0 4px 6px}
+.numero{font-size:2rem;font-weight:800;color:var(--azul);margin:6px 0 0}
+.numero small{font-size:.95rem;color:var(--muted);font-weight:600}
+.card p{margin:6px 0}
+.muted{color:var(--muted)}
+.aviso{background:#fff8d6;border-left:6px solid var(--amarelo);padding:12px;border-radius:8px;margin:12px 0}
+.aviso.verde{background:#e8f6ea;border-left-color:var(--verde)}
+.numeros{display:flex;gap:12px;flex-wrap:wrap}
+.numero-box{flex:1;min-width:140px;background:var(--cinza);border-radius:12px;padding:14px;text-align:center}
+.numero-box b{font-size:1.8rem;color:var(--azul-escuro);display:block}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border:1px solid #cbd8e4;padding:10px;text-align:left}
+th{background:var(--azul-escuro);color:#fff}
+.barra{height:22px;background:var(--azul-claro);border-radius:6px;min-width:4px}
+dialog{border:0;border-radius:16px;max-width:720px;width:94%;padding:0}
+dialog .corpo{padding:20px}
+dialog header{background:var(--azul-escuro);color:#fff;padding:16px 20px;border-radius:16px 16px 0 0}
+dialog header h3{margin:0}
+footer{background:var(--azul-escuro);color:#fff;padding:22px 16px;text-align:center}
+footer a{color:var(--azul-claro)}
+ul.recentes{list-style:none;padding:0}
+ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
+.checks label{display:inline-block;margin:4px 8px 4px 0;font-weight:600}
+@media (max-width:600px){header.hero h1{font-size:1.6rem}body{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="barra-acessibilidade" role="region" aria-label="Acessibilidade">
+  <span>Acessibilidade:</span>
+  <button type="button" onclick="document.body.classList.toggle('grande')">A+ / A− tamanho da letra</button>
+  <button type="button" onclick="document.body.classList.toggle('contraste')">Alto contraste</button>
+</div>
+<header class="hero">
+  <h1>KD MEU <span>VEREADOR</span></h1>
+  <p class="sub">Conheça, acompanhe e fiscalize.</p>
+  <p class="slogan">Acompanhe. Conheça. Fiscalize.</p>
+  <p>Câmara Municipal de Juazeiro do Norte — CE &bull; 19ª Legislatura (2025–2028) &bull; 21 vereadores</p>
+</header>
+<nav class="menu" aria-label="Navegação principal">
+  <a href="#vereadores">VER TODOS OS VEREADORES</a>
+  <a href="#o-que-fez" class="amarelo">O QUE MEU VEREADOR FEZ?</a>
+  <a href="#historico">HISTÓRICO PARLAMENTAR</a>
+  <a href="#comparar">COMPARAR VEREADORES</a>
+  <a href="#atualizacoes">ÚLTIMAS ATUALIZAÇÕES</a>
+  <a href="#como-funciona">COMO FUNCIONA?</a>
+</nav>
+<main>
+<section aria-labelledby="t-busca">
+  <h2 id="t-busca">Encontre seu vereador</h2>
+  <label for="busca">Digite o nome do vereador</label>
+  <input type="search" id="busca" placeholder="Ex.: Rita Monteiro" autocomplete="off">
+  <label for="filtro-partido">Filtrar por partido</label>
+  <select id="filtro-partido"><option value="">Todos os partidos</option></select>
+  <div>
+    <button class="btn" type="button" id="btn-mesa">Só Mesa Diretora</button>
+    <button class="btn secundario" type="button" id="btn-limpar">Limpar filtros</button>
+  </div>
+  <div class="numeros" style="margin-top:14px">
+    <div class="numero-box"><b>21</b>vereadores</div>
+    <div class="numero-box"><b>1.436</b>matérias no arquivo oficial</div>
+    <div class="numero-box"><b>769</b>matérias em 2025–2026</div>
+    <div class="numero-box"><b>620</b>matérias dos 21 atuais em 2025–2026</div>
+    <div class="numero-box"><b>1.991</b>sessões no portal</div>
+    <div class="numero-box"><b>7.969</b>leis no portal</div>
+  </div>
+  <p class="muted">Os 620 são a soma dos 21 vereadores atuais em 2025–2026. Os 149 restantes em 2025–2026 são de outros autores no arquivo (Executivo, Mesa Diretora, comissões e ex-parlamentares). Por isso a comparação usa só 2025–2026: o arquivo também traz legislaturas anteriores.</p>
+</section>
+
+<section id="vereadores" aria-labelledby="t-vereadores">
+  <h2 id="t-vereadores">Todos os vereadores</h2>
+  <p id="contagem" class="muted"></p>
+  <div class="grid" id="lista"></div>
+</section>
+
+<section id="o-que-fez" aria-labelledby="t-fez">
+  <h2 id="t-fez">O que meu vereador fez?</h2>
+  <p>Escolha um vereador no cartão acima e toque em <strong>Ver perfil</strong>. O perfil mostra quantas matérias ele apresentou em 2025–2026, separadas por tipo, e as matérias recentes dele. <strong>Não mostramos aprovado, rejeitado ou arquivado</strong>, porque o arquivo oficial de Dados Abertos não informa isso (veja “Limites dos dados”).</p>
+  <div class="aviso"><strong>Atenção:</strong> uma indicação ou um requerimento é um pedido encaminhado — não é uma obra executada. Este app nunca atribui a execução de uma obra a um vereador só porque ele solicitou ou indicou.</div>
+</section>
+
+<section id="historico" aria-labelledby="t-hist">
+  <h2 id="t-hist">Histórico parlamentar — matérias recentes</h2>
+  <p class="muted">As 40 matérias mais recentes do arquivo oficial de Dados Abertos (até 02/12/2026). O arquivo traz título, tipo, número, exercício, data e autor — <strong>não traz ementa, bairro nem tema</strong>. Para a ementa e o PDF, confira no portal oficial.</p>
+  <label for="busca-hist">Buscar no histórico (palavra, tipo ou autor)</label>
+  <input type="search" id="busca-hist" placeholder="Ex.: Projeto de Lei, Rita Monteiro, Indicação">
+  <ul class="recentes" id="lista-historico"></ul>
+  <p><a class="btn" href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Conferir todas as matérias no portal oficial</a></p>
+</section>
+
+<section id="comparar" aria-labelledby="t-comp">
+  <h2 id="t-comp">Comparar vereadores</h2>
+  <div class="aviso"><strong>Quantidade não é qualidade.</strong> Esta comparação mostra apenas quantas matérias cada um apresentou em 2025–2026, no mesmo período. Não há nota, ranking nem classificação de melhor ou pior vereador.</div>
+  <p>Escolha de 2 a 4 vereadores:</p>
+  <div class="checks" id="checks-comparar"></div>
+  <div id="resultado-comparar"><p class="muted">Selecione de 2 a 4 vereadores para comparar.</p></div>
+</section>
+
+<section id="atualizacoes" aria-labelledby="t-atual">
+  <h2 id="t-atual">Últimas atualizações</h2>
+  <ul>
+    <li><strong>Dados coletados em 09/12/2026</strong> do portal oficial da Câmara Municipal de Juazeiro do Norte.</li>
+    <li>Matérias no portal: última atualização 03/12/2026 às 18:48. Matéria mais recente no arquivo: Mensagem 234/2026, 02/12/2026 (Executivo); PL 463/2026, 02/12/2026 (Rita Monteiro); PL 462/2026, 02/12/2026 (Capitão Vieira).</li>
+    <li>Leis municipais: última atualização 08/12/2026 às 15:54 (7.969 registros). Sessões: última atualização 12/11/2026 às 14:51 (1.991 registros). Diário Oficial: última atualização 04/12/2026 às 19:54 (90 registros).</li>
+    <li>Para acompanhar um vereador, toque em “Acompanhar” no cartão dele. A escolha fica salva neste aparelho (não é enviada a ninguém) e você pode desativar quando quiser.</li>
+  </ul>
+  <p><a class="btn" href="data/sync-log.json">Ver registro da última sincronização (sync-log.json)</a></p>
+</section>
+
+<section id="como-funciona" aria-labelledby="t-como">
+  <h2 id="t-como">Como funciona?</h2>
+  <ol>
+    <li><strong>Busque</strong> o vereador pelo nome ou filtre por partido.</li>
+    <li><strong>Abra o perfil</strong> e veja as matérias dele em 2025–2026, por tipo, com link para o perfil oficial.</li>
+    <li><strong>Compare</strong> de 2 a 4 vereadores no mesmo período, sem ranking.</li>
+    <li><strong>Confira a fonte:</strong> cada dado tem link para o portal oficial. O que não foi localizado na fonte aparece como “Informação não localizada na fonte consultada”.</li>
+  </ol>
+  <h3>Limites dos dados — leia antes de concluir qualquer coisa</h3>
+  <ul>
+    <li><strong>Votações nominais:</strong> o portal não publica registro de voto individual. Informação não localizada na fonte consultada.</li>
+    <li><strong>Aprovado / rejeitado / arquivado:</strong> 1.286 de 1.436 registros do arquivo de Dados Abertos têm o campo Status vazio; 148 estão “em_tramitacao” e 2 como “proposta”. Não é possível afirmar o resultado a partir desse arquivo.</li>
+    <li><strong>Presença em sessões:</strong> só foi confirmada individualmente a de Felipe Vasques — 141 de 177 sessões (80%), no perfil oficial. Para os outros 20, informação não localizada na fonte consultada.</li>
+    <li><strong>Fotos:</strong> os cartões usam iniciais. Não há fonte confirmada de foto dentro deste projeto; a foto oficial está no perfil de cada vereador no portal.</li>
+    <li><strong>Comissões:</strong> há divergência entre a página de Comissões e a aba Comissões dos perfis (ex.: Vinícius Duarte, Raimundo Jr. e Jullian de Cielio aparecem como presidentes na página e como membros nos perfis; a Comissão de Saúde lista como presidente Dr. Saulo Santana, que não está entre os 21 atuais). Página de Comissões atualizada por último em 29/07/2026. Confira em <a href="https://camarajuazeiro.ce.gov.br/pagina/comissoes">camarajuazeiro.ce.gov.br/pagina/comissoes</a>.</li>
+    <li><strong>Biografia, bairro e tema:</strong> o arquivo de Dados Abertos não traz esses campos. A biografia está no perfil oficial de cada vereador.</li>
+  </ul>
+</section>
+</main>
+
+<dialog id="perfil" aria-labelledby="perfil-titulo">
+  <header><h3 id="perfil-titulo">Perfil</h3></header>
+  <div class="corpo" id="perfil-corpo"></div>
+  <div class="corpo"><button class="btn" type="button" onclick="document.getElementById('perfil').close()">Fechar</button></div>
+</dialog>
+
+<footer>
+  <p><strong>KD MEU VEREADOR</strong> — Acompanhe. Conheça. Fiscalize.</p>
+  <p>Projeto independente, informativo e apartidário. Não é um site oficial da Câmara.</p>
+  <p>Fontes oficiais — Câmara Municipal de Juazeiro do Norte (CNPJ 05.466.164/0001-22, Rua Manoel Pires, 471, Juazeiro do Norte – CE):<br>
+  <a href="https://camarajuazeiro.ce.gov.br/pagina/parlamentares">Parlamentares</a> ·
+  <a href="https://camarajuazeiro.ce.gov.br/pagina/materias">Matérias</a> ·
+  <a href="https://camarajuazeiro.ce.gov.br/pagina/sessoes">Sessões</a> ·
+  <a href="https://camarajuazeiro.ce.gov.br/pagina/leis">Leis</a> ·
+  <a href="https://camarajuazeiro.ce.gov.br/pagina/dados-abertos">Dados Abertos</a></p>
+  <p>Dados coletados em 09/12/2026. Se um dado mudou no portal depois dessa data, confira no link oficial.</p>
+</footer>
+
+<script id="dados" type="application/json">{"vereadores": [{"id": "760fda4c-402a-4f32-91aa-dc194703ced9", "nome_completo": "Felipe Mikael Vasques Monteiro", "nome_parlamentar": "Felipe Vasques", "partido": "PSDB", "cargo_mesa": "Presidente", "email": "felipevasques@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/760fda4c-402a-4f32-91aa-dc194703ced9", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 41, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 1, "Projeto de Lei - Legislativo": 17, "Projeto de Lei Complementar": 1, "Projeto de Lei Ordinária": 15, "Projeto de Resolução": 7}, "presenca_verificada": "141 de 177 sessões (80%)", "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "4552f21f-a10d-43dc-b049-f0ba2a280ff6", "nome_completo": "Pergentina Parente Jardim Catunda", "nome_parlamentar": "Pergentina Jardim", "partido": "PODE", "cargo_mesa": "1º Vice-Presidente", "email": "professorapg@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/4552f21f-a10d-43dc-b049-f0ba2a280ff6", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 45, "materias_por_tipo_2025_2026": {"Projeto de Emenda a Lei Orgânica": 1, "Projeto de Indicação": 2, "Projeto de Lei": 1, "Projeto de Lei - Legislativo": 24, "Projeto de Lei Ordinária": 10, "Projeto de Resolução": 7}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "e9bf10b0-210b-439b-a332-925750a908fe", "nome_completo": "Ewerton Vinicius Santos Duarte", "nome_parlamentar": "Vinícius Duarte", "partido": "PSD", "cargo_mesa": "2º Vice-Presidente", "email": "viniciusduarte@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/e9bf10b0-210b-439b-a332-925750a908fe", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 31, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 9, "Projeto de Lei": 2, "Projeto de Lei - Legislativo": 10, "Projeto de Lei Complementar": 1, "Projeto de Lei Ordinária": 4, "Projeto de Resolução": 5}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "7b688143-0a5c-4159-8be3-8f6d298a79f7", "nome_completo": "José Barbosa dos Santos Neto", "nome_parlamentar": "Barbosa Neto", "partido": "PT", "cargo_mesa": "1º Secretário", "email": "barbosa@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": "(88) 98842-2012", "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/7b688143-0a5c-4159-8be3-8f6d298a79f7", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 18, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 6, "Projeto de Lei Ordinária": 2, "Projeto de Resolução": 10}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "1c9097dd-6faf-4314-9aac-cb76f4ce2331", "nome_completo": "Luiz Bezerra de Sousa", "nome_parlamentar": "Badú", "partido": "PMN", "cargo_mesa": "2º Secretário", "email": "badu@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/1c9097dd-6faf-4314-9aac-cb76f4ce2331", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 18, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 1, "Projeto de Lei - Legislativo": 5, "Projeto de Lei Ordinária": 4, "Projeto de Resolução": 8}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "3f61918a-34e7-4c87-acee-b33b3f376dbd", "nome_completo": "José Alexandre Oliveira Sobreira", "nome_parlamentar": "Alexandre Sobreira", "partido": "DC", "cargo_mesa": null, "email": "alexandresobreira@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": "(88) 99792-5060", "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/3f61918a-34e7-4c87-acee-b33b3f376dbd", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 16, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 2, "Projeto de Lei - Legislativo": 8, "Projeto de Lei Ordinária": 4, "Projeto de Resolução": 2}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "d7545973-1b2e-45ad-b157-4501166a9495", "nome_completo": "Auricélia Bezerra", "nome_parlamentar": "Auricélia Bezerra", "partido": "PSB", "cargo_mesa": null, "email": "auriceliabezerra@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/d7545973-1b2e-45ad-b157-4501166a9495", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 61, "materias_por_tipo_2025_2026": {"Projeto de Decreto Legislativo": 1, "Projeto de Indicação": 10, "Projeto de Lei": 1, "Projeto de Lei - Legislativo": 14, "Projeto de Lei Complementar": 1, "Projeto de Lei Ordinária": 27, "Projeto de Resolução": 7}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "99f1a36e-23ef-4de8-aaf9-0b19113a91ec", "nome_completo": "Boaz David de Lima Gino", "nome_parlamentar": "Boaz David", "partido": "PL", "cargo_mesa": null, "email": "boazdavid@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/99f1a36e-23ef-4de8-aaf9-0b19113a91ec", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 39, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 4, "Projeto de Lei - Legislativo": 11, "Projeto de Lei Complementar": 2, "Projeto de Lei Ordinária": 17, "Projeto de Resolução": 5}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "497dcfc8-c63d-4655-9b5b-d154fc12c351", "nome_completo": "Antônio Vieira Neto", "nome_parlamentar": "Capitão Vieira", "partido": "MDB", "cargo_mesa": null, "email": "capitaovieiraneto@gmail.com", "email_pessoal": true, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/497dcfc8-c63d-4655-9b5b-d154fc12c351", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 10, "materias_por_tipo_2025_2026": {"Emenda Modificativa": 1, "Projeto de Decreto Legislativo": 1, "Projeto de Lei": 1, "Projeto de Lei - Legislativo": 2, "Projeto de Lei Ordinária": 2, "Projeto de Resolução": 3}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "461c2d80-a5b8-448a-ac04-f1cbf423208d", "nome_completo": "Francisco Benjamin de Moura", "nome_parlamentar": "Chagas Moura", "partido": "PSD", "cargo_mesa": null, "email": "chagasmoura@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/461c2d80-a5b8-448a-ac04-f1cbf423208d", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 7, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 4, "Projeto de Lei Ordinária": 3}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "5e7c7221-8f04-40f7-85b6-d4600a9a2dec", "nome_completo": "Cícero José da Silva", "nome_parlamentar": "Cicinho Cabeleireiro", "partido": "PSD", "cargo_mesa": null, "email": "cicero.jose@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/5e7c7221-8f04-40f7-85b6-d4600a9a2dec", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 1, "materias_por_tipo_2025_2026": {"Projeto de Resolução": 1}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "746476fa-b044-4181-b63f-d4bd6c3be4bb", "nome_completo": "Jacqueline Ferreira Gouveia", "nome_parlamentar": "Jacqueline Gouveia", "partido": "MDB", "cargo_mesa": null, "email": "jacqueline.gouveia@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/746476fa-b044-4181-b63f-d4bd6c3be4bb", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 34, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 7, "Projeto de Lei - Legislativo": 14, "Projeto de Lei Ordinária": 9, "Projeto de Resolução": 4}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "83e4adf3-81c6-4587-b324-93f77bc3b8de", "nome_completo": "José Cleilson Rodrigues Vieira", "nome_parlamentar": "José Cleilson", "partido": "AGIR", "cargo_mesa": null, "email": "cleilsonmoveis@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/83e4adf3-81c6-4587-b324-93f77bc3b8de", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 27, "materias_por_tipo_2025_2026": {"Indicação": 1, "Projeto de Indicação": 7, "Projeto de Lei - Legislativo": 2, "Projeto de Lei Ordinária": 11, "Projeto de Resolução": 6}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "5d6a45de-b7cf-44bd-9ea6-f9e0cf946a5e", "nome_completo": "Jullian Carlos Bezerra da Silva", "nome_parlamentar": "Jullian de Cielio", "partido": "PSB", "cargo_mesa": null, "email": "juliandecielo@gmail.com", "email_pessoal": true, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/5d6a45de-b7cf-44bd-9ea6-f9e0cf946a5e", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 14, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 4, "Projeto de Lei - Legislativo": 4, "Projeto de Lei Ordinária": 3, "Projeto de Resolução": 3}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "2f39f10d-5357-40f0-8213-142006326a5a", "nome_completo": "José Lucas Alves Ferreira", "nome_parlamentar": "Lukão", "partido": "PSDB", "cargo_mesa": null, "email": "lukao@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/2f39f10d-5357-40f0-8213-142006326a5a", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 8, "materias_por_tipo_2025_2026": {"Emenda Modificativa": 1, "Projeto de Lei": 1, "Projeto de Lei - Legislativo": 1, "Projeto de Lei Complementar": 1, "Projeto de Lei Ordinária": 3, "Projeto de Resolução": 1}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "22f8dc04-7237-47dd-9b19-74977438e1d2", "nome_completo": "Márcio Andre Lima de Meneses", "nome_parlamentar": "Márcio Joias", "partido": "PRD", "cargo_mesa": null, "email": "marcio.lima@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/22f8dc04-7237-47dd-9b19-74977438e1d2", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 1, "materias_por_tipo_2025_2026": {"Projeto de Lei Ordinária": 1}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "19067b54-7a36-48a3-aa43-46b109b1950a", "nome_completo": "Francisco Rafael do Nascimento Rolim", "nome_parlamentar": "Rafael Cearense", "partido": "PODE", "cargo_mesa": null, "email": "rafael.cearense@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/19067b54-7a36-48a3-aa43-46b109b1950a", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 23, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 6, "Projeto de Lei": 4, "Projeto de Lei Ordinária": 7, "Projeto de Resolução": 6}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "38319c07-e402-4f5a-bd7a-bac6b6f651cd", "nome_completo": "Raimundo Farias Gregório Júnior", "nome_parlamentar": "Raimundo Jr.", "partido": "MDB", "cargo_mesa": null, "email": "raimundojr@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/38319c07-e402-4f5a-bd7a-bac6b6f651cd", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 41, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 2, "Projeto de Lei": 6, "Projeto de Lei - Legislativo": 14, "Projeto de Lei Ordinária": 12, "Projeto de Resolução": 7}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "012f9c53-d327-4f76-8958-1f7a02811fb0", "nome_completo": "Rita de Cássia Monteiro Gomes", "nome_parlamentar": "Rita Monteiro", "partido": "PSB", "cargo_mesa": null, "email": "rita@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": "(88) 99953-4958", "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/012f9c53-d327-4f76-8958-1f7a02811fb0", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 126, "materias_por_tipo_2025_2026": {"Indicação": 1, "Projeto de Indicação": 21, "Projeto de Lei": 5, "Projeto de Lei - Executivo": 1, "Projeto de Lei - Legislativo": 38, "Projeto de Lei Ordinária": 53, "Projeto de Resolução": 7}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "b149a305-5113-4780-aaee-3d86067975bc", "nome_completo": "Vanderlúcio Lopes Pereira", "nome_parlamentar": "Vandinho Pereira", "partido": "PROGRESSISTAS", "cargo_mesa": null, "email": "vandinhopereira@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/b149a305-5113-4780-aaee-3d86067975bc", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 24, "materias_por_tipo_2025_2026": {"Projeto de Lei - Legislativo": 4, "Projeto de Lei Ordinária": 12, "Projeto de Resolução": 8}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}, {"id": "e2ac6171-af9b-4c0b-b6e9-82b9e49e8d3a", "nome_completo": "Willian dos Santos Bazílio", "nome_parlamentar": "William Bazilio", "partido": "PT", "cargo_mesa": null, "email": "william@camarajuazeiro.ce.gov.br", "email_pessoal": false, "telefone": null, "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/e2ac6171-af9b-4c0b-b6e9-82b9e49e8d3a", "legislatura": "19ª (2025-2028)", "materias_2025_2026": 35, "materias_por_tipo_2025_2026": {"Projeto de Indicação": 1, "Projeto de Lei": 1, "Projeto de Lei - Legislativo": 15, "Projeto de Lei Ordinária": 7, "Projeto de Resolução": 11}, "presenca_verificada": null, "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares", "coletado_em": "2026-12-09"}], "recentes_40": [{"Titulo": "Mensagem: 234/2026", "Tipo": "Mensagem", "Numero": 234, "Exercicio": 2026, "Data": "02/12/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Mensagem: 233/2026", "Tipo": "Mensagem", "Numero": 233, "Exercicio": 2026, "Data": "02/12/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 463/2026", "Tipo": "Projeto de Lei", "Numero": 463, "Exercicio": 2026, "Data": "02/12/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 462/2026", "Tipo": "Projeto de Lei", "Numero": 462, "Exercicio": 2026, "Data": "02/12/2026", "Autor": "CAPITÃO VIEIRA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 461/2026", "Tipo": "Projeto de Lei", "Numero": 461, "Exercicio": 2026, "Data": "30/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Mensagem: 232/2026", "Tipo": "Mensagem", "Numero": 232, "Exercicio": 2026, "Data": "30/11/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Indicação: 96/2026", "Tipo": "Projeto de Indicação", "Numero": 96, "Exercicio": 2026, "Data": "30/11/2026", "Autor": "JOSÉ CLEILSON", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 460/2026", "Tipo": "Projeto de Lei", "Numero": 460, "Exercicio": 2026, "Data": "30/11/2026", "Autor": "PERGENTINA JARDIM", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 459/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 459, "Exercicio": 2026, "Data": "25/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Complementar: 456/2026", "Tipo": "Projeto de Lei Complementar", "Numero": 456, "Exercicio": 2026, "Data": "23/11/2026", "Autor": "MESA DIRETORA", "Status": "em_tramitacao"}, {"Titulo": "Mensagem: 231/2026", "Tipo": "Mensagem", "Numero": 231, "Exercicio": 2026, "Data": "23/11/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 458/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 458, "Exercicio": 2026, "Data": "23/11/2026", "Autor": "AURICÉLIA BEZERRA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 457/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 457, "Exercicio": 2026, "Data": "23/11/2026", "Autor": "MESA DIRETORA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 455/2026", "Tipo": "Projeto de Lei", "Numero": 455, "Exercicio": 2026, "Data": "18/11/2026", "Autor": "WILLIAM BAZILIO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Resolução: 94/2026", "Tipo": "Projeto de Resolução", "Numero": 94, "Exercicio": 2026, "Data": "18/11/2026", "Autor": "VINÍCIUS DUARTE", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Indicação: 95/2026", "Tipo": "Projeto de Indicação", "Numero": 95, "Exercicio": 2026, "Data": "18/11/2026", "Autor": "VINÍCIUS DUARTE", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 453/2026", "Tipo": "Projeto de Lei", "Numero": 453, "Exercicio": 2026, "Data": "18/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 454/2026", "Tipo": "Projeto de Lei", "Numero": 454, "Exercicio": 2026, "Data": "18/11/2026", "Autor": "VINÍCIUS DUARTE", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 451/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 451, "Exercicio": 2026, "Data": "16/11/2026", "Autor": "AURICÉLIA BEZERRA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Decreto Legislativo: 03/2026", "Tipo": "Projeto de Decreto Legislativo", "Numero": 3, "Exercicio": 2026, "Data": "16/11/2026", "Autor": "COMISSÃO DE ORÇAMENTO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 450/2026", "Tipo": "Projeto de Lei", "Numero": 450, "Exercicio": 2026, "Data": "16/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 452/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 452, "Exercicio": 2026, "Data": "16/11/2026", "Autor": "JULLIAN DE CIELIO", "Status": "em_tramitacao"}, {"Titulo": "Mensagem: 230/2026", "Tipo": "Mensagem", "Numero": 230, "Exercicio": 2026, "Data": "16/11/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Indicação: 94/2026", "Tipo": "Projeto de Indicação", "Numero": 94, "Exercicio": 2026, "Data": "11/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Veto: 58/2026", "Tipo": "Veto", "Numero": 58, "Exercicio": 2026, "Data": "11/11/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Resolução: 93/2026", "Tipo": "Projeto de Resolução", "Numero": 93, "Exercicio": 2026, "Data": "11/11/2026", "Autor": "WILLIAM BAZILIO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Resolução: 92/2026", "Tipo": "Projeto de Resolução", "Numero": 92, "Exercicio": 2026, "Data": "09/11/2026", "Autor": "AURICÉLIA BEZERRA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 449/2026", "Tipo": "Projeto de Lei", "Numero": 449, "Exercicio": 2026, "Data": "09/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 447/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 447, "Exercicio": 2026, "Data": "04/11/2026", "Autor": "VANDINHO PEREIRA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 446/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 446, "Exercicio": 2026, "Data": "04/11/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 445/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 445, "Exercicio": 2026, "Data": "04/11/2026", "Autor": "PERGENTINA JARDIM", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 444/2026", "Tipo": "Projeto de Lei", "Numero": 444, "Exercicio": 2026, "Data": "04/11/2026", "Autor": "AURICÉLIA BEZERRA", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 448/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 448, "Exercicio": 2026, "Data": "04/11/2026", "Autor": "VINÍCIUS DUARTE", "Status": "em_tramitacao"}, {"Titulo": "Veto: 57/2026", "Tipo": "Veto", "Numero": 57, "Exercicio": 2026, "Data": "28/10/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Mensagem: 229/2026", "Tipo": "Mensagem", "Numero": 229, "Exercicio": 2026, "Data": "28/10/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 228/2026", "Tipo": "Projeto de Lei", "Numero": 228, "Exercicio": 2026, "Data": "26/10/2026", "Autor": "EXECUTIVO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 443/2026", "Tipo": "Projeto de Lei", "Numero": 443, "Exercicio": 2026, "Data": "26/10/2026", "Autor": "RAIMUNDO JR", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei Ordinária: 439/2026", "Tipo": "Projeto de Lei Ordinária", "Numero": 439, "Exercicio": 2026, "Data": "26/10/2026", "Autor": "RITA MONTEIRO", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 440/2026", "Tipo": "Projeto de Lei", "Numero": 440, "Exercicio": 2026, "Data": "26/10/2026", "Autor": "RAIMUNDO JR", "Status": "em_tramitacao"}, {"Titulo": "Projeto de Lei: 441/2026", "Tipo": "Projeto de Lei", "Numero": 441, "Exercicio": 2026, "Data": "26/10/2026", "Autor": "RAIMUNDO JR", "Status": "em_tramitacao"}], "totais": {"total_no_arquivo": 1436, "total_2025_2026": 769, "total_2026": 403, "soma_vereadores_atuais_2025_2026": 620}}</script>
+<script>
+const DADOS = JSON.parse(document.getElementById('dados').textContent);
+const VEREADORES = DADOS.vereadores, RECENTES = DADOS.recentes_40;
+const NAO = "Informação não localizada na fonte consultada";
+const seguidos = new Set(JSON.parse(localStorage.getItem('kd-seguidos') || '[]'));
+let soMesa = false;
+function iniciais(nome){return nome.split(' ').filter(w=>w.length>1).slice(0,2).map(w=>w[0]).join('').toUpperCase();}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function renderLista(){
+  const q = document.getElementById('busca').value.toLowerCase();
+  const p = document.getElementById('filtro-partido').value;
+  const lista = VEREADORES.filter(v=>{
+    const okQ = !q || v.nome_parlamentar.toLowerCase().includes(q) || v.nome_completo.toLowerCase().includes(q) || v.partido.toLowerCase().includes(q);
+    const okP = !p || v.partido===p;
+    const okM = !soMesa || v.cargo_mesa;
+    return okQ && okP && okM;
+  });
+  document.getElementById('contagem').textContent = lista.length + ' de 21 vereadores';
+  document.getElementById('lista').innerHTML = lista.map(v=>`
+    <article class="card ${v.cargo_mesa?'mesa':''}">
+      <div class="avatar" aria-hidden="true">${esc(iniciais(v.nome_parlamentar))}</div>
+      <h3>${esc(v.nome_parlamentar)}</h3>
+      <p class="muted">${esc(v.nome_completo)}</p>
+      <span class="partido">${esc(v.partido)}</span>${v.cargo_mesa?`<span class="cargo">${esc(v.cargo_mesa)}</span>`:''}
+      <p class="numero">${v.materias_2025_2026} <small>matérias em 2025–2026</small></p>
+      <p><a href="mailto:${esc(v.email)}">${esc(v.email)}</a>${v.email_pessoal?' <span class="muted">(e-mail pessoal)</span>':''}</p>
+      <p>${v.telefone?esc(v.telefone):NAO+' (telefone)'}</p>
+      <p><a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">Perfil oficial no portal da Câmara</a></p>
+      <button class="btn" type="button" onclick="abrirPerfil('${v.id}')">Ver perfil</button>
+      <button class="btn ${seguidos.has(v.id)?'verde':'secundario'}" type="button" onclick="seguir('${v.id}')">${seguidos.has(v.id)?'Acompanhando ✓':'Acompanhar'}</button>
+    </article>`).join('') || '<p>Nenhum vereador encontrado com esses filtros.</p>';
+}
+function seguir(id){
+  if(seguidos.has(id)) seguidos.delete(id); else seguidos.add(id);
+  localStorage.setItem('kd-seguidos', JSON.stringify([...seguidos]));
+  renderLista();
+}
+function abrirPerfil(id){
+  const v = VEREADORES.find(x=>x.id===id);
+  const mapaAutor = {'RITA MONTEIRO':'Rita Monteiro','AURICÉLIA BEZERRA':'Auricélia Bezerra','PERGENTINA JARDIM':'Pergentina Jardim','FELIPE VASQUES':'Felipe Vasques','RAIMUNDO JR':'Raimundo Jr.','BOAZ DAVID':'Boaz David','WILLIAM BAZILIO':'William Bazilio','JACQUELINE GOUVEIA':'Jacqueline Gouveia','VINÍCIUS DUARTE':'Vinícius Duarte','JOSÉ CLEILSON':'José Cleilson','VANDINHO PEREIRA':'Vandinho Pereira','RAFAEL CEARENSE':'Rafael Cearense','BARBOSA NETO':'Barbosa Neto','BADÚ':'Badú','ALEXANDRE SOBREIRA':'Alexandre Sobreira','JULLIAN DE CIELIO':'Jullian de Cielio','CAPITÃO VIEIRA':'Capitão Vieira','LUKÃO':'Lukão','CHAGAS MOURA':'Chagas Moura','CICINHO CABELEIREIRO':'Cicinho Cabeleireiro','MÁRCIO JOIAS':'Márcio Joias'};
+  const minhas = DADOS.recentes_40.filter(r=>mapaAutor[r.Autor]===v.nome_parlamentar);
+  const tipos = Object.entries(v.materias_por_tipo_2025_2026).map(([t,n])=>`<tr><td>${esc(t)}</td><td>${n}</td></tr>`).join('');
+  document.getElementById('perfil-titulo').textContent = v.nome_parlamentar + ' — ' + v.partido;
+  document.getElementById('perfil-corpo').innerHTML = `
+    <p><strong>${esc(v.nome_completo)}</strong><br>Legislatura: ${esc(v.legislatura)}${v.cargo_mesa?'<br>Cargo na Mesa Diretora: '+esc(v.cargo_mesa):''}</p>
+    <p>E-mail: <a href="mailto:${esc(v.email)}">${esc(v.email)}</a>${v.email_pessoal?' (e-mail pessoal)':''}<br>Telefone: ${v.telefone?esc(v.telefone):NAO}</p>
+    <p>Biografia: ${NAO} neste projeto — veja a biografia no <a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">perfil oficial</a>.</p>
+    <h4>Matérias em 2025–2026: ${v.materias_2025_2026}</h4>
+    <table><thead><tr><th>Tipo</th><th>Quantidade</th></tr></thead><tbody>${tipos}</tbody></table>
+    <p class="muted">Contagem do arquivo oficial de Dados Abertos (Legislativo / Matérias), coletado em 09/12/2026. Não inclui aprovado, rejeitado ou arquivado: o arquivo não informa o resultado.</p>
+    <h4>Presença em sessões</h4>
+    <p>${v.presenca_verificada?esc(v.presenca_verificada)+' — verificado no perfil oficial em 09/12/2026.':NAO+'.'}</p>
+    <h4>Matérias recentes dele (entre as 40 mais recentes do arquivo)</h4>
+    ${minhas.length?'<ul>'+minhas.map(r=>`<li>${esc(r.Titulo)} — ${esc(r.Data)} — ${esc(r.Status||'sem status no arquivo')}</li>`).join('')+'</ul>':'<p>'+NAO+' entre as 40 mais recentes — isso não significa que ele não apresentou matérias; veja o total acima e confira no portal oficial.</p>'}
+    <p><a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">Abrir perfil oficial no portal da Câmara</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Matérias no portal</a></p>`;
+  document.getElementById('perfil').showModal();
+}
+function renderHistorico(){
+  const q = document.getElementById('busca-hist').value.toLowerCase();
+  const lista = RECENTES.filter(r=>!q || (r.Titulo+' '+r.Tipo+' '+r.Autor+' '+r.Data).toLowerCase().includes(q));
+  document.getElementById('lista-historico').innerHTML = lista.map(r=>`<li><strong>${esc(r.Titulo)}</strong> — ${esc(r.Tipo)}<br>Autor: ${esc(r.Autor)} · Data: ${esc(r.Data)} · Status no arquivo: ${esc(r.Status||'vazio')}</li>`).join('') || '<li>Nenhuma matéria encontrada.</li>';
+}
+function renderComparar(){
+  const box = document.getElementById('checks-comparar');
+  box.innerHTML = VEREADORES.map(v=>`<label><input type="checkbox" value="${v.id}" onchange="comparar()"> ${esc(v.nome_parlamentar)} (${esc(v.partido)})</label>`).join('');
+}
+function comparar(){
+  const sel = [...document.querySelectorAll('#checks-comparar input:checked')].map(i=>VEREADORES.find(v=>v.id===i.value));
+  const out = document.getElementById('resultado-comparar');
+  if(sel.length<2){out.innerHTML='<p class="muted">Selecione de 2 a 4 vereadores para comparar.</p>';return;}
+  if(sel.length>4){out.innerHTML='<p>Selecione no máximo 4 vereadores.</p>';return;}
+  const max = Math.max(...sel.map(v=>v.materias_2025_2026));
+  out.innerHTML = `<table><thead><tr><th>Vereador</th><th>Partido</th><th>Matérias 2025–2026</th><th>Gráfico</th></tr></thead><tbody>${
+    sel.map(v=>`<tr><td>${esc(v.nome_parlamentar)}</td><td>${esc(v.partido)}</td><td>${v.materias_2025_2026}</td><td><div class="barra" style="width:${Math.round(v.materias_2025_2026/max*100)}%"></div></td></tr>`).join('')
+  }</tbody></table><p class="muted">Somente matérias apresentadas em 2025–2026, contadas do arquivo oficial. Quantidade não é qualidade — e este app não cria nota nem ranking.</p>`;
+}
+// filtros
+const partidos = [...new Set(VEREADORES.map(v=>v.partido))].sort();
+document.getElementById('filtro-partido').innerHTML = '<option value="">Todos os partidos</option>' + partidos.map(p=>`<option>${esc(p)}</option>`).join('');
+document.getElementById('busca').addEventListener('input', renderLista);
+document.getElementById('filtro-partido').addEventListener('change', renderLista);
+document.getElementById('busca-hist').addEventListener('input', renderHistorico);
+document.getElementById('btn-mesa').addEventListener('click', ()=>{soMesa=!soMesa;document.getElementById('btn-mesa').textContent=soMesa?'Mostrar todos':'Só Mesa Diretora';renderLista();});
+document.getElementById('btn-limpar').addEventListener('click', ()=>{document.getElementById('busca').value='';document.getElementById('filtro-partido').value='';soMesa=false;document.getElementById('btn-mesa').textContent='Só Mesa Diretora';renderLista();});
+renderLista(); renderHistorico(); renderComparar();
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+</script>
+</body>
+</html>
