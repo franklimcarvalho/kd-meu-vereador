@@ -1,0 +1,5 @@
+# KD MEU VEREADOR
+# O coletor (collector/collect.py) usa só a biblioteca padrão do Python 3 —
+# não há dependências de execução.
+# A única dependência é para os testes:
+pytest>=8.0
