@@ -1,0 +1,17 @@
+{
+  "name": "KD MEU VEREADOR",
+  "short_name": "KD Vereador",
+  "description": "Conheça, acompanhe e fiscalize os vereadores de Juazeiro do Norte — CE. 19ª Legislatura (2025-2028).",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#F2F5F8",
+  "theme_color": "#123F68",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23123F68'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2345B3DD' font-family='sans-serif' font-weight='bold'%3EK%3C/text%3E%3C/svg%3E",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
