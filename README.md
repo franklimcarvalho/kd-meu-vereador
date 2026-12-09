@@ -1,0 +1,136 @@
+# KD MEU VEREADOR
+
+**Acompanhe. Conheça. Fiscalize.**
+
+Plataforma independente de acompanhamento, consulta e fiscalização da atividade parlamentar da **Câmara Municipal de Juazeiro do Norte — CE**, 19ª Legislatura (2025–2028).
+
+Qualquer cidadão, mesmo sem conhecimentos políticos ou tecnológicos, pode encontrar seu vereador e consultar o que ele apresentou na Câmara — sempre com a fonte oficial ao lado.
+
+> Projeto independente, informativo e apartidário. **Não é um site oficial da Câmara** e não faz propaganda eleitoral.
+
+## O que tem aqui
+
+- **21 vereadores** da legislatura atual, em cartões com nome, partido, cargo na Mesa Diretora (quando há), e-mail, telefone (quando publicado) e link do perfil oficial.
+- **Busca** por nome ou partido, filtro por partido e filtro “Só Mesa Diretora”.
+- **Perfil de cada vereador** com as matérias apresentadas em 2025–2026, separadas por tipo, e as matérias recentes dele.
+- **Histórico parlamentar**: as 40 matérias mais recentes do arquivo oficial, com busca por palavra, tipo ou autor.
+- **Comparador** de 2 a 4 vereadores, com tabela e gráfico — só com números do mesmo período (2025–2026), sem nota, sem ranking e sem classificar ninguém como melhor ou pior.
+- **Últimas atualizações** e **Como funciona**, com os limites dos dados explicados em linguagem simples.
+- **Acompanhar**: dá para seguir um vereador; a escolha fica salva só neste aparelho (localStorage), não é enviada a ninguém.
+- **PWA**: pode ser instalado na tela inicial do celular e lido offline depois da primeira visita (Service Worker).
+
+## Fontes oficiais (todas verificadas ao vivo em 09/12/2026)
+
+| O quê | Onde | Situação em 09/12/2026 |
+|---|---|---|
+| Parlamentares (21) | https://camarajuazeiro.ce.gov.br/pagina/parlamentares | 19ª Legislatura 2025–2028 |
+| Matérias | https://camarajuazeiro.ce.gov.br/pagina/materias | 1.436 registros; última atualização 03/12/2026 18:48 |
+| Sessões | https://camarajuazeiro.ce.gov.br/pagina/sessoes | 1.991 registros; última atualização 12/11/2026 14:51 |
+| Leis municipais | https://camarajuazeiro.ce.gov.br/pagina/leis | 7.969 registros; última atualização 08/12/2026 15:54 |
+| Diário Oficial | https://camarajuazeiro.ce.gov.br/pagina/diario-oficial | 90 registros; última atualização 04/12/2026 19:54 |
+| Dados Abertos | https://camarajuazeiro.ce.gov.br/pagina/dados-abertos | 15 conjuntos em CSV, JSON e TXT |
+| Comissões | https://camarajuazeiro.ce.gov.br/pagina/comissoes | 8 comissões; última atualização 29/07/2026 — ver ressalva abaixo |
+
+Câmara Municipal de Juazeiro do Norte — CNPJ 05.466.164/0001-22 — Rua Manoel Pires, 471, José Geraldo da Cruz, Juazeiro do Norte – CE, CEP 63010-212 — ouvidoria@camarajuazeiro.ce.gov.br.
+
+## Números (coletados em 09/12/2026)
+
+- **1.436 matérias** no arquivo de Dados Abertos (conjunto Legislativo / Matérias).
+- Por exercício: 2026: **403**; 2025: **366**; 2024: 243; 2023: 413; 2022: 10; 2021: 1.
+- **769 matérias em 2025–2026** no arquivo.
+- **620 matérias em 2025–2026 somando os 21 vereadores atuais.** Os 149 restantes são de outros autores no arquivo (Executivo, Mesa Diretora, comissões e ex-parlamentares) — por isso a comparação usa só 2025–2026 e só os 21 atuais.
+- Matérias em 2025–2026 por vereador: Rita Monteiro 126; Auricélia Bezerra 61; Pergentina Jardim 45; Felipe Vasques 41; Raimundo Jr. 41; Boaz David 39; William Bazilio 35; Jacqueline Gouveia 34; Vinícius Duarte 31; José Cleilson 27; Vandinho Pereira 24; Rafael Cearense 23; Barbosa Neto 18; Badú 18; Alexandre Sobreira 16; Jullian de Cielio 14; Capitão Vieira 10; Lukão 8; Chagas Moura 7; Cicinho Cabeleireiro 1; Márcio Joias 1.
+- O arquivo **não** traz ementa, texto, bairro, tema nem link do PDF. A ementa e o PDF estão no detalhe de cada matéria no portal oficial.
+
+## Limites honestos — o que este projeto NÃO afirma
+
+- **Votações nominais:** o portal não publica registro de voto individual. Onde não há dado, o app mostra “Informação não localizada na fonte consultada”.
+- **Aprovado / rejeitado / arquivado:** 1.286 de 1.436 registros têm o campo `Status` vazio; 148 estão `em_tramitacao` e 2 como `proposta`. Não dá para afirmar o resultado a partir desse arquivo, e este projeto não afirma.
+- **Presença em sessões:** só foi confirmada individualmente a de Felipe Vasques — 141 de 177 sessões (80%), no perfil oficial. Para os outros 20, informação não localizada na fonte consultada.
+- **Fotos:** os cartões usam iniciais. A foto oficial está no perfil de cada vereador no portal.
+- **Comissões:** há divergência entre a página de Comissões e a aba Comissões dos perfis (Vinícius Duarte, Raimundo Jr. e Jullian de Cielio aparecem como presidentes na página e como membros nos perfis; a Comissão de Saúde lista como presidente Dr. Saulo Santana, que não está entre os 21 atuais). Por isso o app não afirma presidência de comissão como certa.
+- **Biografia:** está no perfil oficial de cada vereador; não foi copiada para cá.
+- **Uma indicação ou requerimento é um pedido encaminhado — não é uma obra executada.** O app nunca atribui a execução de uma obra a um vereador só porque ele solicitou ou indicou.
+- **Não há ranking.** Quantidade de matérias não é qualidade.
+
+Uma leitura inicial de texto (cache de 08/12/2026) chegou a mostrar a Câmara de São Gonçalo do Amarante nesse domínio. A verificação ao vivo em 09/12/2026 confirmou que era erro de cache: o portal é de Juazeiro do Norte.
+
+## Como rodar localmente
+
+Não precisa instalar nada. Opção 1 — abrir o arquivo:
+
+```bash
+# na pasta do projeto, abrir index.html no navegador
+```
+
+Opção 2 — servidor local (recomendado, para o Service Worker funcionar):
+
+```bash
+python3 -m http.server 8000
+# abrir http://localhost:8000
+```
+
+## Publicar no GitHub Pages
+
+1. Crie um repositório no GitHub e envie estes arquivos (veja `git` abaixo).
+2. Em **Settings → Pages → Build and deployment**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`.
+3. Aguarde a publicação e abra `https://<seu-usuario>.github.io/<nome-do-repositorio>/`.
+4. No celular, use “Adicionar à tela inicial” no navegador para instalar como PWA.
+
+```bash
+git init
+git add .
+git commit -m "KD MEU VEREADOR — primeira versão com dados oficiais de 09/12/2026"
+git branch -M main
+git remote add origin https://github.com/<seu-usuario>/<nome-do-repositorio>.git
+git push -u origin main
+```
+
+## Como o coletor funciona
+
+Ver `collector/collect.py` e `docs/ARCHITECTURE.md`.
+
+Resumo: o portal **não tem API pública documentada**. Os dados estruturados vêm do export de **Dados Abertos** (conjunto Legislativo / Matérias, em JSON), feito manualmente na página https://camarajuazeiro.ce.gov.br/pagina/dados-abertos. O coletor tenta baixar esse export; se não conseguir, **ele para com uma mensagem clara e instruções — nunca inventa dados**. Ele valida os totais (1.436 / 769 / 403 na coleta de 09/12/2026), regrava `data/materias-resumo.json` e registra a sincronização em `data/sync-log.json`.
+
+A sincronização proposta é via GitHub Actions (`.github/workflows/sync.yml`, semanal, com disparo manual). **Não existe sincronização automática de 6 em 6 horas só com GitHub Pages**: sem um servidor, a atualização depende da Action ou de uma coleta manual. O app sempre mostra a data da última coleta.
+
+## Estrutura
+
+```
+.
+├── index.html                  # PWA — página única com os dados embutidos
+├── manifest.webmanifest        # manifesto PWA
+├── sw.js                       # Service Worker (leitura offline)
+├── data/
+│   ├── vereadores.json         # os 21 vereadores (fonte: portal oficial)
+│   ├── materias-resumo.json    # totais, por tipo/ano e 40 matérias recentes
+│   └── sync-log.json           # registro da última sincronização
+├── collector/collect.py        # coletor (só biblioteca padrão do Python)
+├── docs/
+│   ├── ARCHITECTURE.md
+│   └── API.md
+├── tests/test_data.py           # testes dos dados (pytest)
+├── .github/workflows/sync.yml  # sincronização agendada
+├── requirements.txt
+├── .env.example
+└── LICENSE (MIT)
+```
+
+## Testes
+
+```bash
+pip install pytest
+python3 -m pytest tests/ -v
+```
+
+Os testes conferem: 21 vereadores, UUIDs únicos, soma das matérias 2025–2026 dos 21 = **620**, perfis oficiais no domínio correto e totais do arquivo (1.436 / 769 / 403).
+
+## Privacidade (LGPD)
+
+- O app não coleta dados pessoais de quem usa.
+- Só exibe dados **públicos** do portal oficial da Câmara (nome, partido, e-mail e telefone **quando publicados no perfil oficial**). Dois e-mails são pessoais e estão marcados como tal no `data/vereadores.json`: Capitão Vieira e Jullian de Cielio — porque era o e-mail que o próprio perfil oficial exibia.
+- Não há login, não há servidor próprio, não há rastreador.
+
+## Licença
+
+MIT — ver `LICENSE`.
