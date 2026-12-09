@@ -1,1 +1,148 @@
-IyBLRCBNRVUgVkVSRUFET1IKCioqQWNvbXBhbmhlLiBDb25oZcOnYS4gRmlzY2FsaXplLioqCgpQbGF0YWZvcm1hIGluZGVwZW5kZW50ZSBkZSBhY29tcGFuaGFtZW50bywgY29uc3VsdGEgZSBmaXNjYWxpemHDp8OjbyBkYSBhdGl2aWRhZGUgcGFybGFtZW50YXIgZGEgKipDw6JtYXJhIE11bmljaXBhbCBkZSBKdWF6ZWlybyBkbyBOb3J0ZSDigJQgQ0UqKiwgMTnCqiBMZWdpc2xhdHVyYSAoMjAyNeKAkzIwMjgpLgoKUXVhbHF1ZXIgY2lkYWTDo28sIG1lc21vIHNlbSBjb25oZWNpbWVudG9zIHBvbMOtdGljb3Mgb3UgdGVjbm9sw7NnaWNvcywgcG9kZSBlbmNvbnRyYXIgc2V1IHZlcmVhZG9yIGUgY29uc3VsdGFyIG8gcXVlIGVsZSBhcHJlc2VudG91IG5hIEPDom1hcmEg4oCUIHNlbXByZSBjb20gYSBmb250ZSBvZmljaWFsIGFvIGxhZG8uCgo+IFByb2pldG8gaW5kZXBlbmRlbnRlLCBpbmZvcm1hdGl2byBlIGFwYXJ0aWTDoXJpby4gKipOw6NvIMOpIHVtIHNpdGUgb2ZpY2lhbCBkYSBDw6JtYXJhKiogZSBuw6NvIGZheiBwcm9wYWdhbmRhIGVsZWl0b3JhbC4KCiMjIE8gcXVlIHRlbSBhcXVpCgotICoqMjEgdmVyZWFkb3JlcyoqIGRhIGxlZ2lzbGF0dXJhIGF0dWFsLCBlbSBjYXJ0w7VlcyBjb20gbm9tZSwgcGFydGlkbywgY2FyZ28gbmEgTWVzYSBEaXJldG9yYSAocXVhbmRvIGjDoSksIGUtbWFpbCwgdGVsZWZvbmUgKHF1YW5kbyBwdWJsaWNhZG8pIGUgbGluayBkbyBwZXJmaWwgb2ZpY2lhbC4KLSAqKkJ1c2NhKiogcG9yIG5vbWUgb3UgcGFydGlkbywgZmlsdHJvIHBvciBwYXJ0aWRvIGUgZmlsdHJvIOKAnFPDsyBNZXNhIERpcmV0b3Jh4oCdLgotICoqUGVyZmlsIGRlIGNhZGEgdmVyZWFkb3IqKiBjb20gYXMgbWF0w6lyaWFzIGFwcmVzZW50YWRhcyBlbSAyMDI14oCTMjAyNiwgc2VwYXJhZGFzIHBvciB0aXBvLCBlIGFzIG1hdMOpcmlhcyByZWNlbnRlcyBkZWxlLgotICoqSGlzdMOzcmljbyBwYXJsYW1lbnRhcioqOiBhcyA0MCBtYXTDqXJpYXMgbWFpcyByZWNlbnRlcyBkbyBhcnF1aXZvIG9maWNpYWwsIGNvbSBidXNjYSBwb3IgcGFsYXZyYSwgdGlwbyBvdSBhdXRvci4KLSAqKkNvbXBhcmFkb3IqKiBkZSAyIGEgNCB2ZXJlYWRvcmVzLCBjb20gdGFiZWxhIGUgZ3LDoWZpY28g4oCUIHPDsyBjb20gbsO6bWVyb3MgZG8gbWVzbW8gcGVyw61vZG8gKDIwMjXigJMyMDI2KSwgc2VtIG5vdGEsIHNlbSByYW5raW5nIGUgc2VtIGNsYXNzaWZpY2FyIG5pbmd1w6ltIGNvbW8gbWVsaG9yIG91IHBpb3IuCi0gKipNYXBhIGRlIHZvdG9zIHBvciBiYWlycm8gKGVsZWnDp8OjbyBkZSAyMDI0KSoqOiA2MC4wNTEgdm90b3MgZG9zIDIxIGVsZWl0b3MsIHBvciBiYWlycm8gZG8gbG9jYWwgZGUgdm90YcOnw6NvLCBjb20gbW9kb3MgcG9yIHZlcmVhZG9yIGUgcG9yIGJhaXJybywgZSBhIHNlw6fDo28g4oCcVm90b3MgcG9yIGJhaXJybyDigJQgZWxlacOnw6NvIGRlIDIwMjTigJ0gbm8gcGVyZmlsIGRlIGNhZGEgdmVyZWFkb3IuIEZvbnRlOiBUU0UgKHZlciBhYmFpeG8pLgotICoqw5psdGltYXMgYXR1YWxpemHDp8O1ZXMqKiBlICoqQ29tbyBmdW5jaW9uYSoqLCBjb20gb3MgbGltaXRlcyBkb3MgZGFkb3MgZXhwbGljYWRvcyBlbSBsaW5ndWFnZW0gc2ltcGxlcy4KLSAqKkFjb21wYW5oYXIqKjogZMOhIHBhcmEgc2VndWlyIHVtIHZlcmVhZG9yOyBhIGVzY29saGEgZmljYSBzYWx2YSBzw7MgbmVzdGUgYXBhcmVsaG8gKGxvY2FsU3RvcmFnZSksIG7Do28gw6kgZW52aWFkYSBhIG5pbmd1w6ltLgotICoqUFdBKio6IHBvZGUgc2VyIGluc3RhbGFkbyBuYSB0ZWxhIGluaWNpYWwgZG8gY2VsdWxhciBlIGxpZG8gb2ZmbGluZSBkZXBvaXMgZGEgcHJpbWVpcmEgdmlzaXRhIChTZXJ2aWNlIFdvcmtlcikuCgojIyBGb250ZXMgb2ZpY2lhaXMgKHRvZGFzIHZlcmlmaWNhZGFzIGFvIHZpdm8gZW0gMDkvMTIvMjAyNikKCnwgTyBxdcOqIHwgT25kZSB8IFNpdHVhw6fDo28gZW0gMDkvMTIvMjAyNiB8CnwtLS18LS0tfC0tLXwKfCBQYXJsYW1lbnRhcmVzICgyMSkgfCBodHRwczovL2NhbWFyYWp1YXplaXJvLmNlLmdvdi5ici9wYWdpbmEvcGFybGFtZW50YXJlcyB8IDE5wqogTGVnaXNsYXR1cmEgMjAyNeKAkzIwMjggfAp8IE1hdMOpcmlhcyB8IGh0dHBzOi8vY2FtYXJhanVhemVpcm8uY2UuZ292LmJyL3BhZ2luYS9tYXRlcmlhcyB8IDEuNDM2IHJlZ2lzdHJvczsgw7psdGltYSBhdHVhbGl6YcOnw6NvIDAzLzEyLzIwMjYgMTg6NDggfAp8IFNlc3PDtWVzIHwgaHR0cHM6Ly9jYW1hcmFqdWF6ZWlyby5jZS5nb3YuYnIvcGFnaW5hL3Nlc3NvZXMgfCAxLjk5MSByZWdpc3Ryb3M7IMO6bHRpbWEgYXR1YWxpemHDp8OjbyAxMi8xMS8yMDI2IDE0OjUxIHwKfCBMZWlzIG11bmljaXBhaXMgfCBodHRwczovL2NhbWFyYWp1YXplaXJvLmNlLmdvdi5ici9wYWdpbmEvbGVpcyB8IDcuOTY5IHJlZ2lzdHJvczsgw7psdGltYSBhdHVhbGl6YcOnw6NvIDA4LzEyLzIwMjYgMTU6NTQgfAp8IERpw6FyaW8gT2ZpY2lhbCB8IGh0dHBzOi8vY2FtYXJhanVhemVpcm8uY2UuZ292LmJyL3BhZ2luYS9kaWFyaW8tb2ZpY2lhbCB8IDkwIHJlZ2lzdHJvczsgw7psdGltYSBhdHVhbGl6YcOnw6NvIDA0LzEyLzIwMjYgMTk6NTQgfAp8IERhZG9zIEFiZXJ0b3MgfCBodHRwczovL2NhbWFyYWp1YXplaXJvLmNlLmdvdi5ici9wYWdpbmEvZGFkb3MtYWJlcnRvcyB8IDE1IGNvbmp1bnRvcyBlbSBDU1YsIEpTT04gZSBUWFQgfAp8IENvbWlzc8O1ZXMgfCBodHRwczovL2NhbWFyYWp1YXplaXJvLmNlLmdvdi5ici9wYWdpbmEvY29taXNzb2VzIHwgOCBjb21pc3PDtWVzOyDDumx0aW1hIGF0dWFsaXphw6fDo28gMjkvMDcvMjAyNiDigJQgdmVyIHJlc3NhbHZhIGFiYWl4byB8CgpDw6JtYXJhIE11bmljaXBhbCBkZSBKdWF6ZWlybyBkbyBOb3J0ZSDigJQgQ05QSiAwNS40NjYuMTY0LzAwMDEtMjIg4oCUIFJ1YSBNYW5vZWwgUGlyZXMsIDQ3MSwgSm9zw6kgR2VyYWxkbyBkYSBDcnV6LCBKdWF6ZWlybyBkbyBOb3J0ZSDigJMgQ0UsIENFUCA2MzAxMC0yMTIg4oCUIG91dmlkb3JpYUBjYW1hcmFqdWF6ZWlyby5jZS5nb3YuYnIuCgojIyBWb3RvcyBwb3IgYmFpcnJvIOKAlCBlbGVpw6fDo28gZGUgMjAyNCAoVFNFKQoKLSAqKjYwLjA1MSB2b3RvcyoqIG5vbWluYWlzIHbDoWxpZG9zIGRvcyAyMSBlbGVpdG9zIG5vIDHCuiB0dXJubyBkZSAwNi8xMC8yMDI0LCBkaXN0cmlidcOtZG9zIHBvciAqKjM0IGJhaXJyb3MgZG8gbG9jYWwgZGUgdm90YcOnw6NvKiosIGNvbSAqKjAgdm90byBzZW0gYmFpcnJvIG1hcGVhZG8qKi4KLSBGb250ZXMgZG8gVFNFOiB2b3Rhw6fDo28gcG9yIHNlw6fDo28g4oCUIENFIDIwMjQgKGB2b3RhY2FvX3NlY2FvXzIwMjRfQ0UuY3N2YCkgY3J1emFkYSBjb20gZWxlaXRvcmFkbyBwb3IgbG9jYWwgZGUgdm90YcOnw6NvIOKAlCAyMDI0IChgZWxlaXRvcmFkb19sb2NhbF92b3RhY2FvXzIwMjQuY3N2YCksIHBlbGEgY2hhdmUgKHpvbmEsIHNlw6fDo28pOyBlbGVpdG9zIGNvbmZlcmlkb3MgZW0gYGNvbnN1bHRhX2NhbmRfMjAyNF9DRS5jc3ZgIGUgdG90YWlzIGNvbmZlcmlkb3MgMjEgZGUgMjEgY29udHJhIGB2b3RhY2FvX2NhbmRpZGF0b19tdW56b25hXzIwMjRfQ0UuY3N2YC4KLSAqKkF2aXNvIG9icmlnYXTDs3JpbzoqKiDDqSBvIGJhaXJybyAqKmRvIGxvY2FsIGRlIHZvdGHDp8OjbyoqIChvbmRlIGEgcGVzc29hIHZvdG91KSwgKipuw6NvKiogbyBiYWlycm8gZGUgcmVzaWTDqm5jaWEg4oCUIG8gVFNFIG7Do28gcHVibGljYSByZXNpZMOqbmNpYS4g4oCcw4FyZWEgUnVyYWwgZGUgSnVhemVpcm8gZG8gTm9ydGXigJ0gw6kgdW0gcsOzdHVsbyBkbyBUU0UgcGFyYSBvcyBsb2NhaXMgZGUgdm90YcOnw6NvIGRvcyBzw610aW9zLCBuw6NvIHVtIGJhaXJyby4KLSBQYXJ0aWRvcyBubyBtYXBhIHPDo28gb3MgZGEgZWxlacOnw6NvIGRlIDIwMjQ7IHRyw6pzIG11ZGFyYW0gZGVwb2lzOiBGZWxpcGUgVmFzcXVlcyBBR0lSIOKGkiBQU0RCLCBCYWTDuiBNT0JJTElaQSDihpIgUE1OLCBKYWNxdWVsaW5lIEdvdXZlaWEgUFQg4oaSIE1EQi4gTyBhcHAgbW9zdHJhIG9zIGRvaXMgbGFkb3MgYSBsYWRvLgotIE8gVFNFIG7Do28gcHVibGljYSBwb2zDrWdvbm9zIGRlIGJhaXJyb3MsIHBvciBpc3NvIG8gbWFwYSB1c2EgYmFycmFzIHByb3BvcmNpb25haXMgcG9yIGJhaXJybywgZSBuw6NvIHVtIG1hcGEgZGVzZW5oYWRvLgotIE1haW9yZXMgYmFpcnJvcyAoc29tYSBkb3MgMjEpOiBQaXJhasOhIDUuMjQyOyBTYW50YSBUZXJlemEgNC44NDc7IFPDo28gTWlndWVsIDQuMzM2OyBGcmFuY2lzY2Fub3MgMy40NTA7IENlbnRybyAzLjQzODsgw4FyZWEgUnVyYWwgMy4zMjkuCi0gRGFkb3MgY29tcGxldG9zIGVtIGBkYXRhL3ZvdG9zLXBvci1iYWlycm8tMjAyNC5qc29uYC4KCiMjIE7Dum1lcm9zIChjb2xldGFkb3MgZW0gMDkvMTIvMjAyNikKCi0gKioxLjQzNiBtYXTDqXJpYXMqKiBubyBhcnF1aXZvIGRlIERhZG9zIEFiZXJ0b3MgKGNvbmp1bnRvIExlZ2lzbGF0aXZvIC8gTWF0w6lyaWFzKS4KLSBQb3IgZXhlcmPDrWNpbzogMjAyNjogKio0MDMqKjsgMjAyNTogKiozNjYqKjsgMjAyNDogMjQzOyAyMDIzOiA0MTM7IDIwMjI6IDEwOyAyMDIxOiAxLgotICoqNzY5IG1hdMOpcmlhcyBlbSAyMDI14oCTMjAyNioqIG5vIGFycXVpdm8uCi0gKio2MjAgbWF0w6lyaWFzIGVtIDIwMjXigJMyMDI2IHNvbWFuZG8gb3MgMjEgdmVyZWFkb3JlcyBhdHVhaXMuKiogT3MgMTQ5IHJlc3RhbnRlcyBzw6NvIGRlIG91dHJvcyBhdXRvcmVzIG5vIGFycXVpdm8gKEV4ZWN1dGl2bywgTWVzYSBEaXJldG9yYSwgY29taXNzw7VlcyBlIGV4LXBhcmxhbWVudGFyZXMpIOKAlCBwb3IgaXNzbyBhIGNvbXBhcmHDp8OjbyB1c2Egc8OzIDIwMjXigJMyMDI2IGUgc8OzIG9zIDIxIGF0dWFpcy4KLSBNYXTDqXJpYXMgZW0gMjAyNeKAkzIwMjYgcG9yIHZlcmVhZG9yOiBSaXRhIE1vbnRlaXJvIDEyNjsgQXVyaWPDqWxpYSBCZXplcnJhIDYxOyBQZXJnZW50aW5hIEphcmRpbSA0NTsgRmVsaXBlIFZhc3F1ZXMgNDE7IFJhaW11bmRvIEpyLiA0MTsgQm9heiBEYXZpZCAzOTsgV2lsbGlhbSBCYXppbGlvIDM1OyBKYWNxdWVsaW5lIEdvdXZlaWEgMzQ7IFZpbsOtY2l1cyBEdWFydGUgMzE7IEpvc8OpIENsZWlsc29uIDI3OyBWYW5kaW5obyBQZXJlaXJhIDI0OyBSYWZhZWwgQ2VhcmVuc2UgMjM7IEJhcmJvc2EgTmV0byAxODsgQmFkw7ogMTg7IEFsZXhhbmRyZSBTb2JyZWlyYSAxNjsgSnVsbGlhbiBkZSBDaWVsaW8gMTQ7IENhcGl0w6NvIFZpZWlyYSAxMDsgTHVrw6NvIDg7IENoYWdhcyBNb3VyYSA3OyBDaWNpbmhvIENhYmVsZWlyZWlybyAxOyBNw6FyY2lvIEpvaWFzIDEuCi0gTyBhcnF1aXZvICoqbsOjbyoqIHRyYXogZW1lbnRhLCB0ZXh0bywgYmFpcnJvLCB0ZW1hIG5lbSBsaW5rIGRvIFBERi4gQSBlbWVudGEgZSBvIFBERiBlc3TDo28gbm8gZGV0YWxoZSBkZSBjYWRhIG1hdMOpcmlhIG5vIHBvcnRhbCBvZmljaWFsLgoKIyMgTGltaXRlcyBob25lc3RvcyDigJQgbyBxdWUgZXN0ZSBwcm9qZXRvIE7Dg08gYWZpcm1hCgotICoqVm90YcOnw7VlcyBub21pbmFpczoqKiBvIHBvcnRhbCBuw6NvIHB1YmxpY2EgcmVnaXN0cm8gZGUgdm90byBpbmRpdmlkdWFsLiBPbmRlIG7Do28gaMOhIGRhZG8sIG8gYXBwIG1vc3RyYSDigJxJbmZvcm1hw6fDo28gbsOjbyBsb2NhbGl6YWRhIG5hIGZvbnRlIGNvbnN1bHRhZGHigJ0uCi0gKipBcHJvdmFkbyAvIHJlamVpdGFkbyAvIGFycXVpdmFkbzoqKiAxLjI4NiBkZSAxLjQzNiByZWdpc3Ryb3MgdMOqbSBvIGNhbXBvIGBTdGF0dXNgIHZhemlvOyAxNDggZXN0w6NvIGBlbV90cmFtaXRhY2FvYCBlIDIgY29tbyBgcHJvcG9zdGFgLiBOw6NvIGTDoSBwYXJhIGFmaXJtYXIgbyByZXN1bHRhZG8gYSBwYXJ0aXIgZGVzc2UgYXJxdWl2bywgZSBlc3RlIHByb2pldG8gbsOjbyBhZmlybWEuCi0gKipQcmVzZW7Dp2EgZW0gc2Vzc8O1ZXM6Kiogc8OzIGZvaSBjb25maXJtYWRhIGluZGl2aWR1YWxtZW50ZSBhIGRlIEZlbGlwZSBWYXNxdWVzIOKAlCAxNDEgZGUgMTc3IHNlc3PDtWVzICg4MCUpLCBubyBwZXJmaWwgb2ZpY2lhbC4gUGFyYSBvcyBvdXRyb3MgMjAsIGluZm9ybWHDp8OjbyBuw6NvIGxvY2FsaXphZGEgbmEgZm9udGUgY29uc3VsdGFkYS4KLSAqKkZvdG9zOioqIG9zIGNhcnTDtWVzIHVzYW0gaW5pY2lhaXMuIEEgZm90byBvZmljaWFsIGVzdMOhIG5vIHBlcmZpbCBkZSBjYWRhIHZlcmVhZG9yIG5vIHBvcnRhbC4KLSAqKkNvbWlzc8O1ZXM6KiogaMOhIGRpdmVyZ8OqbmNpYSBlbnRyZSBhIHDDoWdpbmEgZGUgQ29taXNzw7VlcyBlIGEgYWJhIENvbWlzc8O1ZXMgZG9zIHBlcmZpcyAoVmluw61jaXVzIER1YXJ0ZSwgUmFpbXVuZG8gSnIuIGUgSnVsbGlhbiBkZSBDaWVsaW8gYXBhcmVjZW0gY29tbyBwcmVzaWRlbnRlcyBuYSBww6FnaW5hIGUgY29tbyBtZW1icm9zIG5vcyBwZXJmaXM7IGEgQ29taXNzw6NvIGRlIFNhw7pkZSBsaXN0YSBjb21vIHByZXNpZGVudGUgRHIuIFNhdWxvIFNhbnRhbmEsIHF1ZSBuw6NvIGVzdMOhIGVudHJlIG9zIDIxIGF0dWFpcykuIFBvciBpc3NvIG8gYXBwIG7Do28gYWZpcm1hIHByZXNpZMOqbmNpYSBkZSBjb21pc3PDo28gY29tbyBjZXJ0YS4KLSAqKkJpb2dyYWZpYToqKiBlc3TDoSBubyBwZXJmaWwgb2ZpY2lhbCBkZSBjYWRhIHZlcmVhZG9yOyBuw6NvIGZvaSBjb3BpYWRhIHBhcmEgY8OhLgotICoqVW1hIGluZGljYcOnw6NvIG91IHJlcXVlcmltZW50byDDqSB1bSBwZWRpZG8gZW5jYW1pbmhhZG8g4oCUIG7Do28gw6kgdW1hIG9icmEgZXhlY3V0YWRhLioqIE8gYXBwIG51bmNhIGF0cmlidWkgYSBleGVjdcOnw6NvIGRlIHVtYSBvYnJhIGEgdW0gdmVyZWFkb3Igc8OzIHBvcnF1ZSBlbGUgc29saWNpdG91IG91IGluZGljb3UuCi0gKipOw6NvIGjDoSByYW5raW5nLioqIFF1YW50aWRhZGUgZGUgbWF0w6lyaWFzIG7Do28gw6kgcXVhbGlkYWRlLgoKVW1hIGxlaXR1cmEgaW5pY2lhbCBkZSB0ZXh0byAoY2FjaGUgZGUgMDgvMTIvMjAyNikgY2hlZ291IGEgbW9zdHJhciBhIEPDom1hcmEgZGUgU8OjbyBHb27Dp2FsbyBkbyBBbWFyYW50ZSBuZXNzZSBkb23DrW5pby4gQSB2ZXJpZmljYcOnw6NvIGFvIHZpdm8gZW0gMDkvMTIvMjAyNiBjb25maXJtb3UgcXVlIGVyYSBlcnJvIGRlIGNhY2hlOiBvIHBvcnRhbCDDqSBkZSBKdWF6ZWlybyBkbyBOb3J0ZS4KCiMjIENvbW8gcm9kYXIgbG9jYWxtZW50ZQoKTsOjbyBwcmVjaXNhIGluc3RhbGFyIG5hZGEuIE9ww6fDo28gMSDigJQgYWJyaXIgbyBhcnF1aXZvOgoKYGBgYmFzaAojIG5hIHBhc3RhIGRvIHByb2pldG8sIGFicmlyIGluZGV4Lmh0bWwgbm8gbmF2ZWdhZG9yCmBgYAoKT3DDp8OjbyAyIOKAlCBzZXJ2aWRvciBsb2NhbCAocmVjb21lbmRhZG8sIHBhcmEgbyBTZXJ2aWNlIFdvcmtlciBmdW5jaW9uYXIpOgoKYGBgYmFzaApweXRob24zIC1tIGh0dHAuc2VydmVyIDgwMDAKIyBhYnJpciBodHRwOi8vbG9jYWxob3N0OjgwMDAKYGBgCgojIyBQdWJsaWNhciBubyBHaXRIdWIgUGFnZXMKCjEuIENyaWUgdW0gcmVwb3NpdMOzcmlvIG5vIEdpdEh1YiBlIGVudmllIGVzdGVzIGFycXVpdm9zICh2ZWphIGBnaXRgIGFiYWl4bykuCjIuIEVtICoqU2V0dGluZ3Mg4oaSIFBhZ2VzIOKGkiBCdWlsZCBhbmQgZGVwbG95bWVudCoqLCBlc2NvbGhhICoqRGVwbG95IGZyb20gYSBicmFuY2gqKiwgYnJhbmNoIGBtYWluYCwgcGFzdGEgYC8gKHJvb3QpYC4KMy4gQWd1YXJkZSBhIHB1YmxpY2HDp8OjbyBlIGFicmEgYGh0dHBzOi8vPHNldS11c3VhcmlvPi5naXRodWIuaW8vPG5vbWUtZG8tcmVwb3NpdG9yaW8+L2AuCjQuIE5vIGNlbHVsYXIsIHVzZSDigJxBZGljaW9uYXIgw6AgdGVsYSBpbmljaWFs4oCdIG5vIG5hdmVnYWRvciBwYXJhIGluc3RhbGFyIGNvbW8gUFdBLgoKYGBgYmFzaApnaXQgaW5pdApnaXQgYWRkIC4KZ2l0IGNvbW1pdCAtbSAiS0QgTUVVIFZFUkVBRE9SIOKAlCBwcmltZWlyYSB2ZXJzw6NvIGNvbSBkYWRvcyBvZmljaWFpcyBkZSAwOS8xMi8yMDI2IgpnaXQgYnJhbmNoIC1NIG1haW4KZ2l0IHJlbW90ZSBhZGQgb3JpZ2luIGh0dHBzOi8vZ2l0aHViLmNvbS88c2V1LXVzdWFyaW8+Lzxub21lLWRvLXJlcG9zaXRvcmlvPi5naXQKZ2l0IHB1c2ggLXUgb3JpZ2luIG1haW4KYGBgCgojIyBDb21vIG8gY29sZXRvciBmdW5jaW9uYQoKVmVyIGBjb2xsZWN0b3IvY29sbGVjdC5weWAgZSBgZG9jcy9BUkNISVRFQ1RVUkUubWRgLgoKUmVzdW1vOiBvIHBvcnRhbCAqKm7Do28gdGVtIEFQSSBww7pibGljYSBkb2N1bWVudGFkYSoqLiBPcyBkYWRvcyBlc3RydXR1cmFkb3MgdsOqbSBkbyBleHBvcnQgZGUgKipEYWRvcyBBYmVydG9zKiogKGNvbmp1bnRvIExlZ2lzbGF0aXZvIC8gTWF0w6lyaWFzLCBlbSBKU09OKSwgZmVpdG8gbWFudWFsbWVudGUgbmEgcMOhZ2luYSBodHRwczovL2NhbWFyYWp1YXplaXJvLmNlLmdvdi5ici9wYWdpbmEvZGFkb3MtYWJlcnRvcy4gTyBjb2xldG9yIHRlbnRhIGJhaXhhciBlc3NlIGV4cG9ydDsgc2UgbsOjbyBjb25zZWd1aXIsICoqZWxlIHBhcmEgY29tIHVtYSBtZW5zYWdlbSBjbGFyYSBlIGluc3RydcOnw7VlcyDigJQgbnVuY2EgaW52ZW50YSBkYWRvcyoqLiBFbGUgdmFsaWRhIG9zIHRvdGFpcyAoMS40MzYgLyA3NjkgLyA0MDMgbmEgY29sZXRhIGRlIDA5LzEyLzIwMjYpLCByZWdyYXZhIGBkYXRhL21hdGVyaWFzLXJlc3Vtby5qc29uYCBlIHJlZ2lzdHJhIGEgc2luY3Jvbml6YcOnw6NvIGVtIGBkYXRhL3N5bmMtbG9nLmpzb25gLgoKQSBzaW5jcm9uaXphw6fDo28gcHJvcG9zdGEgw6kgdmlhIEdpdEh1YiBBY3Rpb25zIChgLmdpdGh1Yi93b3JrZmxvd3Mvc3luYy55bWxgLCBzZW1hbmFsLCBjb20gZGlzcGFybyBtYW51YWwpLiAqKk7Do28gZXhpc3RlIHNpbmNyb25pemHDp8OjbyBhdXRvbcOhdGljYSBkZSA2IGVtIDYgaG9yYXMgc8OzIGNvbSBHaXRIdWIgUGFnZXMqKjogc2VtIHVtIHNlcnZpZG9yLCBhIGF0dWFsaXphw6fDo28gZGVwZW5kZSBkYSBBY3Rpb24gb3UgZGUgdW1hIGNvbGV0YSBtYW51YWwuIE8gYXBwIHNlbXByZSBtb3N0cmEgYSBkYXRhIGRhIMO6bHRpbWEgY29sZXRhLgoKIyMgRXN0cnV0dXJhCgpgYGAKLgrilJzilIDilIAgaW5kZXguaHRtbCAgICAgICAgICAgICAgICAgICMgUFdBIOKAlCBww6FnaW5hIMO6bmljYSBjb20gb3MgZGFkb3MgZW1idXRpZG9zCuKUnOKUgOKUgCBtYW5pZmVzdC53ZWJtYW5pZmVzdCAgICAgICAgIyBtYW5pZmVzdG8gUFdBCuKUnOKUgOKUgCBzdy5qcyAgICAgICAgICAgICAgICAgICAgICAgIyBTZXJ2aWNlIFdvcmtlciAobGVpdHVyYSBvZmZsaW5lKQrilJzilIDilIAgZGF0YS8K4pSCICAg4pSc4pSA4pSAIHZlcmVhZG9yZXMuanNvbiAgICAgICAgICMgb3MgMjEgdmVyZWFkb3JlcyAoZm9udGU6IHBvcnRhbCBvZmljaWFsKQrilIIgICDilJzilIDilIAgbWF0ZXJpYXMtcmVzdW1vLmpzb24gICAgIyB0b3RhaXMsIHBvciB0aXBvL2FubyBlIDQwIG1hdMOpcmlhcyByZWNlbnRlcwrilIIgICDilJzilIDilIAgdm90b3MtcG9yLWJhaXJyby0yMDI0Lmpzb24gICMgdm90b3MgcG9yIGJhaXJybyBkbyBsb2NhbCBkZSB2b3Rhw6fDo28sIFRTRSAyMDI0ICg2MC4wNTEgdm90b3MsIDM0IGJhaXJyb3MpCuKUgiAgIOKUlOKUgOKUgCBzeW5jLWxvZy5qc29uICAgICAgICAgICAjIHJlZ2lzdHJvIGRhIMO6bHRpbWEgc2luY3Jvbml6YcOnw6NvCuKUnOKUgOKUgCBjb2xsZWN0b3IvY29sbGVjdC5weSAgICAgICAgIyBjb2xldG9yIChzw7MgYmlibGlvdGVjYSBwYWRyw6NvIGRvIFB5dGhvbikK4pSc4pSA4pSAIGRvY3MvCuKUgiAgIOKUnOKUgOKUgCBBUkNISVRFQ1RVUkUubWQK4pSCICAg4pSU4pSA4pSAIEFQSS5tZArilJzilIDilIAgdGVzdHMvdGVzdF9kYXRhLnB5ICAgICAgICAgICAjIHRlc3RlcyBkb3MgZGFkb3MgKHB5dGVzdCkK4pSc4pSA4pSAIC5naXRodWIvd29ya2Zsb3dzL3N5bmMueW1sICAjIHNpbmNyb25pemHDp8OjbyBhZ2VuZGFkYQrilJzilIDilIAgcmVxdWlyZW1lbnRzLnR4dArilJzilIDilIAgLmVudi5leGFtcGxlCuKUlOKUgOKUgCBMSUNFTlNFIChNSVQpCmBgYAoKIyMgVGVzdGVzCgpgYGBiYXNoCnBpcCBpbnN0YWxsIHB5dGVzdApweXRob24zIC1tIHB5dGVzdCB0ZXN0cy8gLXYKYGBgCgpPcyB0ZXN0ZXMgY29uZmVyZW06IDIxIHZlcmVhZG9yZXMsIFVVSURzIMO6bmljb3MsIHNvbWEgZGFzIG1hdMOpcmlhcyAyMDI14oCTMjAyNiBkb3MgMjEgPSAqKjYyMCoqLCBwZXJmaXMgb2ZpY2lhaXMgbm8gZG9tw61uaW8gY29ycmV0byBlIHRvdGFpcyBkbyBhcnF1aXZvICgxLjQzNiAvIDc2OSAvIDQwMyk7IGUgb3Mgdm90b3MgcG9yIGJhaXJybyBkbyBUU0U6IDIxIHZlcmVhZG9yZXMsIHNvbWEgcG9yIHZlcmVhZG9yID0gdG90YWwgb2ZpY2lhbCwgdG90YWwgZ2VyYWwgKio2MC4wNTEqKiwgKiozNCBiYWlycm9zKiosIDAgdm90byBzZW0gYmFpcnJvLgoKIyMgUHJpdmFjaWRhZGUgKExHUEQpCgotIE8gYXBwIG7Do28gY29sZXRhIGRhZG9zIHBlc3NvYWlzIGRlIHF1ZW0gdXNhLgotIFPDsyBleGliZSBkYWRvcyAqKnDDumJsaWNvcyoqIGRvIHBvcnRhbCBvZmljaWFsIGRhIEPDom1hcmEgKG5vbWUsIHBhcnRpZG8sIGUtbWFpbCBlIHRlbGVmb25lICoqcXVhbmRvIHB1YmxpY2Fkb3Mgbm8gcGVyZmlsIG9maWNpYWwqKikuIERvaXMgZS1tYWlscyBzw6NvIHBlc3NvYWlzIGUgZXN0w6NvIG1hcmNhZG9zIGNvbW8gdGFsIG5vIGBkYXRhL3ZlcmVhZG9yZXMuanNvbmA6IENhcGl0w6NvIFZpZWlyYSBlIEp1bGxpYW4gZGUgQ2llbGlvIOKAlCBwb3JxdWUgZXJhIG8gZS1tYWlsIHF1ZSBvIHByw7NwcmlvIHBlcmZpbCBvZmljaWFsIGV4aWJpYS4KLSBOw6NvIGjDoSBsb2dpbiwgbsOjbyBow6Egc2Vydmlkb3IgcHLDs3ByaW8sIG7Do28gaMOhIHJhc3RyZWFkb3IuCgojIyBMaWNlbsOnYQoKTUlUIOKAlCB2ZXIgYExJQ0VOU0VgLgo=
+# KD MEU VEREADOR
+
+**Acompanhe. Conheça. Fiscalize.**
+
+Plataforma independente de acompanhamento, consulta e fiscalização da atividade parlamentar da **Câmara Municipal de Juazeiro do Norte — CE**, 19ª Legislatura (2025–2028).
+
+Qualquer cidadão, mesmo sem conhecimentos políticos ou tecnológicos, pode encontrar seu vereador e consultar o que ele apresentou na Câmara — sempre com a fonte oficial ao lado.
+
+> Projeto independente, informativo e apartidário. **Não é um site oficial da Câmara** e não faz propaganda eleitoral.
+
+## O que tem aqui
+
+- **21 vereadores** da legislatura atual, em cartões com nome, partido, cargo na Mesa Diretora (quando há), e-mail, telefone (quando publicado) e link do perfil oficial.
+- **Busca** por nome ou partido, filtro por partido e filtro “Só Mesa Diretora”.
+- **Perfil de cada vereador** com as matérias apresentadas em 2025–2026, separadas por tipo, e as matérias recentes dele.
+- **Histórico parlamentar**: as 40 matérias mais recentes do arquivo oficial, com busca por palavra, tipo ou autor.
+- **Comparador** de 2 a 4 vereadores, com tabela e gráfico — só com números do mesmo período (2025–2026), sem nota, sem ranking e sem classificar ninguém como melhor ou pior.
+- **Mapa de votos por bairro (eleição de 2024)**: 60.051 votos dos 21 eleitos, por bairro do local de votação, com modos por vereador e por bairro, e a seção “Votos por bairro — eleição de 2024” no perfil de cada vereador. Fonte: TSE (ver abaixo).
+- **Últimas atualizações** e **Como funciona**, com os limites dos dados explicados em linguagem simples.
+- **Acompanhar**: dá para seguir um vereador; a escolha fica salva só neste aparelho (localStorage), não é enviada a ninguém.
+- **PWA**: pode ser instalado na tela inicial do celular e lido offline depois da primeira visita (Service Worker).
+
+## Fontes oficiais (todas verificadas ao vivo em 09/12/2026)
+
+| O quê | Onde | Situação em 09/12/2026 |
+|---|---|---|
+| Parlamentares (21) | https://camarajuazeiro.ce.gov.br/pagina/parlamentares | 19ª Legislatura 2025–2028 |
+| Matérias | https://camarajuazeiro.ce.gov.br/pagina/materias | 1.436 registros; última atualização 03/12/2026 18:48 |
+| Sessões | https://camarajuazeiro.ce.gov.br/pagina/sessoes | 1.991 registros; última atualização 12/11/2026 14:51 |
+| Leis municipais | https://camarajuazeiro.ce.gov.br/pagina/leis | 7.969 registros; última atualização 08/12/2026 15:54 |
+| Diário Oficial | https://camarajuazeiro.ce.gov.br/pagina/diario-oficial | 90 registros; última atualização 04/12/2026 19:54 |
+| Dados Abertos | https://camarajuazeiro.ce.gov.br/pagina/dados-abertos | 15 conjuntos em CSV, JSON e TXT |
+| Comissões | https://camarajuazeiro.ce.gov.br/pagina/comissoes | 8 comissões; última atualização 29/07/2026 — ver ressalva abaixo |
+
+Câmara Municipal de Juazeiro do Norte — CNPJ 05.466.164/0001-22 — Rua Manoel Pires, 471, José Geraldo da Cruz, Juazeiro do Norte – CE, CEP 63010-212 — ouvidoria@camarajuazeiro.ce.gov.br.
+
+## Votos por bairro — eleição de 2024 (TSE)
+
+- **60.051 votos** nominais válidos dos 21 eleitos no 1º turno de 06/10/2024, distribuídos por **34 bairros do local de votação**, com **0 voto sem bairro mapeado**.
+- Fontes do TSE: votação por seção — CE 2024 (`votacao_secao_2024_CE.csv`) cruzada com eleitorado por local de votação — 2024 (`eleitorado_local_votacao_2024.csv`), pela chave (zona, seção); eleitos conferidos em `consulta_cand_2024_CE.csv` e totais conferidos 21 de 21 contra `votacao_candidato_munzona_2024_CE.csv`.
+- **Aviso obrigatório:** é o bairro **do local de votação** (onde a pessoa votou), **não** o bairro de residência — o TSE não publica residência. “Área Rural de Juazeiro do Norte” é um rótulo do TSE para os locais de votação dos sítios, não um bairro.
+- Partidos no mapa são os da eleição de 2024; três mudaram depois: Felipe Vasques AGIR → PSDB, Badú MOBILIZA → PMN, Jacqueline Gouveia PT → MDB. O app mostra os dois lados a lado.
+- O TSE não publica polígonos de bairros, por isso o mapa usa barras proporcionais por bairro, e não um mapa desenhado.
+- Maiores bairros (soma dos 21): Pirajá 5.242; Santa Tereza 4.847; São Miguel 4.336; Franciscanos 3.450; Centro 3.438; Área Rural 3.329.
+- Dados completos em `data/votos-por-bairro-2024.json`.
+
+## Números (coletados em 09/12/2026)
+
+- **1.436 matérias** no arquivo de Dados Abertos (conjunto Legislativo / Matérias).
+- Por exercício: 2026: **403**; 2025: **366**; 2024: 243; 2023: 413; 2022: 10; 2021: 1.
+- **769 matérias em 2025–2026** no arquivo.
+- **620 matérias em 2025–2026 somando os 21 vereadores atuais.** Os 149 restantes são de outros autores no arquivo (Executivo, Mesa Diretora, comissões e ex-parlamentares) — por isso a comparação usa só 2025–2026 e só os 21 atuais.
+- Matérias em 2025–2026 por vereador: Rita Monteiro 126; Auricélia Bezerra 61; Pergentina Jardim 45; Felipe Vasques 41; Raimundo Jr. 41; Boaz David 39; William Bazilio 35; Jacqueline Gouveia 34; Vinícius Duarte 31; José Cleilson 27; Vandinho Pereira 24; Rafael Cearense 23; Barbosa Neto 18; Badú 18; Alexandre Sobreira 16; Jullian de Cielio 14; Capitão Vieira 10; Lukão 8; Chagas Moura 7; Cicinho Cabeleireiro 1; Márcio Joias 1.
+- O arquivo **não** traz ementa, texto, bairro, tema nem link do PDF. A ementa e o PDF estão no detalhe de cada matéria no portal oficial.
+
+## Limites honestos — o que este projeto NÃO afirma
+
+- **Votações nominais:** o portal não publica registro de voto individual. Onde não há dado, o app mostra “Informação não localizada na fonte consultada”.
+- **Aprovado / rejeitado / arquivado:** 1.286 de 1.436 registros têm o campo `Status` vazio; 148 estão `em_tramitacao` e 2 como `proposta`. Não dá para afirmar o resultado a partir desse arquivo, e este projeto não afirma.
+- **Presença em sessões:** só foi confirmada individualmente a de Felipe Vasques — 141 de 177 sessões (80%), no perfil oficial. Para os outros 20, informação não localizada na fonte consultada.
+- **Fotos:** os cartões usam iniciais. A foto oficial está no perfil de cada vereador no portal.
+- **Comissões:** há divergência entre a página de Comissões e a aba Comissões dos perfis (Vinícius Duarte, Raimundo Jr. e Jullian de Cielio aparecem como presidentes na página e como membros nos perfis; a Comissão de Saúde lista como presidente Dr. Saulo Santana, que não está entre os 21 atuais). Por isso o app não afirma presidência de comissão como certa.
+- **Biografia:** está no perfil oficial de cada vereador; não foi copiada para cá.
+- **Uma indicação ou requerimento é um pedido encaminhado — não é uma obra executada.** O app nunca atribui a execução de uma obra a um vereador só porque ele solicitou ou indicou.
+- **Não há ranking.** Quantidade de matérias não é qualidade.
+
+Uma leitura inicial de texto (cache de 08/12/2026) chegou a mostrar a Câmara de São Gonçalo do Amarante nesse domínio. A verificação ao vivo em 09/12/2026 confirmou que era erro de cache: o portal é de Juazeiro do Norte.
+
+## Como rodar localmente
+
+Não precisa instalar nada. Opção 1 — abrir o arquivo:
+
+```bash
+# na pasta do projeto, abrir index.html no navegador
+```
+
+Opção 2 — servidor local (recomendado, para o Service Worker funcionar):
+
+```bash
+python3 -m http.server 8000
+# abrir http://localhost:8000
+```
+
+## Publicar no GitHub Pages
+
+1. Crie um repositório no GitHub e envie estes arquivos (veja `git` abaixo).
+2. Em **Settings → Pages → Build and deployment**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`.
+3. Aguarde a publicação e abra `https://<seu-usuario>.github.io/<nome-do-repositorio>/`.
+4. No celular, use “Adicionar à tela inicial” no navegador para instalar como PWA.
+
+```bash
+git init
+git add .
+git commit -m "KD MEU VEREADOR — primeira versão com dados oficiais de 09/12/2026"
+git branch -M main
+git remote add origin https://github.com/<seu-usuario>/<nome-do-repositorio>.git
+git push -u origin main
+```
+
+## Como o coletor funciona
+
+Ver `collector/collect.py` e `docs/ARCHITECTURE.md`.
+
+Resumo: o portal **não tem API pública documentada**. Os dados estruturados vêm do export de **Dados Abertos** (conjunto Legislativo / Matérias, em JSON), feito manualmente na página https://camarajuazeiro.ce.gov.br/pagina/dados-abertos. O coletor tenta baixar esse export; se não conseguir, **ele para com uma mensagem clara e instruções — nunca inventa dados**. Ele valida os totais (1.436 / 769 / 403 na coleta de 09/12/2026), regrava `data/materias-resumo.json` e registra a sincronização em `data/sync-log.json`.
+
+A sincronização proposta é via GitHub Actions (`.github/workflows/sync.yml`, semanal, com disparo manual). **Não existe sincronização automática de 6 em 6 horas só com GitHub Pages**: sem um servidor, a atualização depende da Action ou de uma coleta manual. O app sempre mostra a data da última coleta.
+
+## Estrutura
+
+```
+.
+├── index.html                  # PWA — página única com os dados embutidos
+├── manifest.webmanifest        # manifesto PWA
+├── sw.js                       # Service Worker (leitura offline)
+├── data/
+│   ├── vereadores.json         # os 21 vereadores (fonte: portal oficial)
+│   ├── materias-resumo.json    # totais, por tipo/ano e 40 matérias recentes
+│   ├── votos-por-bairro-2024.json  # votos por bairro do local de votação, TSE 2024 (60.051 votos, 34 bairros)
+│   └── sync-log.json           # registro da última sincronização
+├── collector/collect.py        # coletor (só biblioteca padrão do Python)
+├── docs/
+│   ├── ARCHITECTURE.md
+│   └── API.md
+├── tests/test_data.py           # testes dos dados (pytest)
+├── .github/workflows/sync.yml  # sincronização agendada
+├── requirements.txt
+├── .env.example
+└── LICENSE (MIT)
+```
+
+## Testes
+
+```bash
+pip install pytest
+python3 -m pytest tests/ -v
+```
+
+Os testes conferem: 21 vereadores, UUIDs únicos, soma das matérias 2025–2026 dos 21 = **620**, perfis oficiais no domínio correto e totais do arquivo (1.436 / 769 / 403); e os votos por bairro do TSE: 21 vereadores, soma por vereador = total oficial, total geral **60.051**, **34 bairros**, 0 voto sem bairro.
+
+## Privacidade (LGPD)
+
+- O app não coleta dados pessoais de quem usa.
+- Só exibe dados **públicos** do portal oficial da Câmara (nome, partido, e-mail e telefone **quando publicados no perfil oficial**). Dois e-mails são pessoais e estão marcados como tal no `data/vereadores.json`: Capitão Vieira e Jullian de Cielio — porque era o e-mail que o próprio perfil oficial exibia.
+- Não há login, não há servidor próprio, não há rastreador.
+
+## Licença
+
+MIT — ver `LICENSE`.
