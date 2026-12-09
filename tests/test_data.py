@@ -1,1 +1,150 @@
-IyAtKi0gY29kaW5nOiB1dGYtOCAtKi0KIiIiVGVzdGVzIGRvcyBkYWRvcyBkbyBLRCBNRVUgVkVSRUFET1IgKHB5dGVzdCkuCgpPcyBuw7ptZXJvcyBhcXVpIHPDo28gZGEgY29sZXRhIHZlcmlmaWNhZGEgZGUgMDkvMTIvMjAyNiBubyBwb3J0YWwgb2ZpY2lhbApkYSBDw6JtYXJhIE11bmljaXBhbCBkZSBKdWF6ZWlybyBkbyBOb3J0ZS4gU2UgbyBwb3J0YWwgbXVkYXIsIGF0dWFsaXplCmRhdGEvdmVyZWFkb3Jlcy5qc29uLCBkYXRhL21hdGVyaWFzLXJlc3Vtby5qc29uIGUgZXN0ZXMgdGVzdGVzIGp1bnRvcyDigJQKbnVuY2Egc8OzIHVtIGRlbGVzLgoiIiIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQKCgpkZWYgY2FycmVnYXIobm9tZSk6CiAgICByZXR1cm4ganNvbi5sb2FkcygoUk9PVCAvICJkYXRhIiAvIG5vbWUpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKCgpkZWYgdGVzdF8yMV92ZXJlYWRvcmVzKCk6CiAgICB2ZXJlYWRvcmVzID0gY2FycmVnYXIoInZlcmVhZG9yZXMuanNvbiIpCiAgICBhc3NlcnQgbGVuKHZlcmVhZG9yZXMpID09IDIxCgoKZGVmIHRlc3RfdXVpZHNfdW5pY29zKCk6CiAgICB2ZXJlYWRvcmVzID0gY2FycmVnYXIoInZlcmVhZG9yZXMuanNvbiIpCiAgICBpZHMgPSBbdlsiaWQiXSBmb3IgdiBpbiB2ZXJlYWRvcmVzXQogICAgYXNzZXJ0IGxlbihzZXQoaWRzKSkgPT0gMjEKCgpkZWYgdGVzdF9wZXJmaWxfb2ZpY2lhbF9ub19kb21pbmlvX2NvcnJldG8oKToKICAgIHZlcmVhZG9yZXMgPSBjYXJyZWdhcigidmVyZWFkb3Jlcy5qc29uIikKICAgIGZvciB2IGluIHZlcmVhZG9yZXM6CiAgICAgICAgYXNzZXJ0IHZbInBlcmZpbF9vZmljaWFsIl0uc3RhcnRzd2l0aCgKICAgICAgICAgICAgImh0dHBzOi8vY2FtYXJhanVhemVpcm8uY2UuZ292LmJyL3BhZ2luYS9wYXJsYW1lbnRhcmVzLyIKICAgICAgICApLCB2WyJub21lX3BhcmxhbWVudGFyIl0KICAgICAgICBhc3NlcnQgdlsicGVyZmlsX29maWNpYWwiXS5lbmRzd2l0aCh2WyJpZCJdKQoKCmRlZiB0ZXN0X2NhbXBvc19vYnJpZ2F0b3Jpb3MoKToKICAgIHZlcmVhZG9yZXMgPSBjYXJyZWdhcigidmVyZWFkb3Jlcy5qc29uIikKICAgIGZvciB2IGluIHZlcmVhZG9yZXM6CiAgICAgICAgZm9yIGNhbXBvIGluICgiaWQiLCAibm9tZV9jb21wbGV0byIsICJub21lX3BhcmxhbWVudGFyIiwgInBhcnRpZG8iLAogICAgICAgICAgICAgICAgICAgICAgImVtYWlsIiwgInBlcmZpbF9vZmljaWFsIiwgImxlZ2lzbGF0dXJhIiwKICAgICAgICAgICAgICAgICAgICAgICJtYXRlcmlhc18yMDI1XzIwMjYiLCAiZm9udGUiLCAiY29sZXRhZG9fZW0iKToKICAgICAgICAgICAgYXNzZXJ0IHYuZ2V0KGNhbXBvKSBub3QgaW4gKE5vbmUsICIiKSwgKHZbIm5vbWVfcGFybGFtZW50YXIiXSwgY2FtcG8pCiAgICAgICAgYXNzZXJ0IHZbImxlZ2lzbGF0dXJhIl0gPT0gIjE5wqogKDIwMjUtMjAyOCkiCiAgICAgICAgYXNzZXJ0IHZbImNvbGV0YWRvX2VtIl0gPT0gIjIwMjYtMTItMDkiCgoKZGVmIHRlc3Rfc29tYV9tYXRlcmlhc18yMDI1XzIwMjZfZG9zXzIxKCk6CiAgICAiIiJBIHNvbWEgw6kgY2FsY3VsYWRhIGEgcGFydGlyIGRvcyBkYWRvcyDigJQgbsOjbyDDqSB1bSBuw7ptZXJvIGRlY29yYWRvLgogICAgRW0gMDkvMTIvMjAyNiBlbGEgw6kgNjIwIChvIHRvdGFsIDIwMjUtMjAyNiBubyBhcnF1aXZvIMOpIDc2OTsgYQogICAgZGlmZXJlbsOnYSwgMTQ5LCDDqSBkZSBvdXRyb3MgYXV0b3JlczogRXhlY3V0aXZvLCBNZXNhLCBjb21pc3PDtWVzIGV0Yy4pLiIiIgogICAgdmVyZWFkb3JlcyA9IGNhcnJlZ2FyKCJ2ZXJlYWRvcmVzLmpzb24iKQogICAgc29tYSA9IHN1bSh2WyJtYXRlcmlhc18yMDI1XzIwMjYiXSBmb3IgdiBpbiB2ZXJlYWRvcmVzKQogICAgYXNzZXJ0IHNvbWEgPT0gNjIwLCBzb21hCiAgICAjIEEgc29tYSBwb3IgdGlwbyBkZSBjYWRhIHZlcmVhZG9yIHRlbSBxdWUgZmVjaGFyIGNvbSBvIHRvdGFsIGRlbGUuCiAgICBmb3IgdiBpbiB2ZXJlYWRvcmVzOgogICAgICAgIGFzc2VydCBzdW0odlsibWF0ZXJpYXNfcG9yX3RpcG9fMjAyNV8yMDI2Il0udmFsdWVzKCkpID09IHZbIm1hdGVyaWFzXzIwMjVfMjAyNiJdCgoKZGVmIHRlc3RfbWVzYV9kaXJldG9yYV90ZW1fNSgpOgogICAgdmVyZWFkb3JlcyA9IGNhcnJlZ2FyKCJ2ZXJlYWRvcmVzLmpzb24iKQogICAgbWVzYSA9IFt2IGZvciB2IGluIHZlcmVhZG9yZXMgaWYgdlsiY2FyZ29fbWVzYSJdXQogICAgYXNzZXJ0IGxlbihtZXNhKSA9PSA1CiAgICBhc3NlcnQge3ZbIm5vbWVfcGFybGFtZW50YXIiXSBmb3IgdiBpbiBtZXNhfSA9PSB7CiAgICAgICAgIkZlbGlwZSBWYXNxdWVzIiwgIlBlcmdlbnRpbmEgSmFyZGltIiwgIlZpbsOtY2l1cyBEdWFydGUiLAogICAgICAgICJCYXJib3NhIE5ldG8iLCAiQmFkw7oiLAogICAgfQoKCmRlZiB0ZXN0X3RvdGFpc19tYXRlcmlhc19yZXN1bW8oKToKICAgIHJlc3VtbyA9IGNhcnJlZ2FyKCJtYXRlcmlhcy1yZXN1bW8uanNvbiIpCiAgICBhc3NlcnQgcmVzdW1vWyJ0b3RhbF9ub19hcnF1aXZvIl0gPT0gMTQzNgogICAgYXNzZXJ0IHJlc3Vtb1sidG90YWxfMjAyNV8yMDI2Il0gPT0gNzY5CiAgICBhc3NlcnQgcmVzdW1vWyJ0b3RhbF8yMDI2Il0gPT0gNDAzCiAgICBhc3NlcnQgcmVzdW1vWyJ0b3RhbF8yMDI1Il0gPT0gMzY2CiAgICBhc3NlcnQgcmVzdW1vWyJzb21hX3ZlcmVhZG9yZXNfYXR1YWlzXzIwMjVfMjAyNiJdID09IDYyMAogICAgYXNzZXJ0IHJlc3Vtb1siZGlmZXJlbmNhXzIwMjVfMjAyNl9vdXRyb3NfYXV0b3JlcyJdID09IDE0OQogICAgYXNzZXJ0IGxlbihyZXN1bW9bInJlY2VudGVzXzQwIl0pID09IDQwCgoKZGVmIHRlc3RfcmVzdW1vX3Bvcl92ZXJlYWRvcl9jb25mZXJlX2NvbV92ZXJlYWRvcmVzKCk6CiAgICB2ZXJlYWRvcmVzID0gY2FycmVnYXIoInZlcmVhZG9yZXMuanNvbiIpCiAgICByZXN1bW8gPSBjYXJyZWdhcigibWF0ZXJpYXMtcmVzdW1vLmpzb24iKQogICAgZXNwZXJhZG8gPSB7dlsibm9tZV9wYXJsYW1lbnRhciJdOiB2WyJtYXRlcmlhc18yMDI1XzIwMjYiXSBmb3IgdiBpbiB2ZXJlYWRvcmVzfQogICAgYXNzZXJ0IHJlc3Vtb1sibWF0ZXJpYXNfcG9yX3ZlcmVhZG9yXzIwMjVfMjAyNiJdID09IGVzcGVyYWRvCgoKZGVmIHRlc3Rfc3luY19sb2coKToKICAgIGxvZyA9IGNhcnJlZ2FyKCJzeW5jLWxvZy5qc29uIikKICAgIGFzc2VydCBsb2dbInRvdGFsX21hdGVyaWFzX25vX2FycXVpdm8iXSA9PSAxNDM2CiAgICBhc3NlcnQgbG9nWyJ2ZXJlYWRvcmVzIl0gPT0gMjEKICAgIGFzc2VydCBsb2dbInN0YXR1cyJdID09ICJvayIKCgpkZWYgdGVzdF92b3Rvc19wb3JfYmFpcnJvXzIxX3ZlcmVhZG9yZXNfZV90b3RhbF82MDA1MSgpOgogICAgIiIiVFNFIDIwMjQ6IDIxIGVsZWl0b3MsIHNvbWEgcG9yIHZlcmVhZG9yID0gdG90YWwgb2ZpY2lhbCwgdG90YWwgZ2VyYWwgNjAuMDUxLiIiIgogICAgdm90b3MgPSBjYXJyZWdhcigidm90b3MtcG9yLWJhaXJyby0yMDI0Lmpzb24iKQogICAgYXNzZXJ0IGxlbih2b3Rvc1sidmVyZWFkb3JlcyJdKSA9PSAyMQogICAgYXNzZXJ0IHZvdG9zWyJjb2JlcnR1cmEiXVsidG90YWxfdm90b3NfMjFfZWxlaXRvcyJdID09IDYwMDUxCiAgICBhc3NlcnQgdm90b3NbImNvYmVydHVyYSJdWyJ0b3RhbF92b3Rvc18yMV9lbGVpdG9zX3NlbV9iYWlycm9fbWFwZWFkbyJdID09IDAKICAgIHNvbWEgPSAwCiAgICBmb3IgdiBpbiB2b3Rvc1sidmVyZWFkb3JlcyJdOgogICAgICAgIGFzc2VydCBzdW0odlsidm90b3NfcG9yX2JhaXJybyJdLnZhbHVlcygpKSA9PSB2WyJ0b3RhbF92b3RvcyJdLCB2WyJub21lX3VybmEiXQogICAgICAgIGFzc2VydCB2WyJ2b3Rvc19zZW1fYmFpcnJvX21hcGVhZG8iXSA9PSAwCiAgICAgICAgc29tYSArPSB2WyJ0b3RhbF92b3RvcyJdCiAgICBhc3NlcnQgc29tYSA9PSA2MDA1MSwgc29tYQoKCmRlZiB0ZXN0X3ZvdG9zX3Bvcl9iYWlycm9fMzRfYmFpcnJvcygpOgogICAgdm90b3MgPSBjYXJyZWdhcigidm90b3MtcG9yLWJhaXJyby0yMDI0Lmpzb24iKQogICAgYXNzZXJ0IGxlbih2b3Rvc1siYmFpcnJvcyJdKSA9PSAzNAogICAgYXNzZXJ0IHZvdG9zWyJjb2JlcnR1cmEiXVsiYmFpcnJvc19kaXN0aW50b3NfTk1fQkFJUlJPIl0gPT0gMzQKICAgIGFzc2VydCB2b3Rvc1siY29iZXJ0dXJhIl1bInNlY29lc19jb21fdm90b19zZW1fbWFwYSJdID09IDAKICAgIGFzc2VydCB2b3Rvc1siY29iZXJ0dXJhIl1bInNlY29lc19jb21fTk1fQkFJUlJPX3ZhemlvIl0gPT0gMAogICAgIyBUb3RhaXMgcG9yIGJhaXJybyBzb21hbSBvIHRvdGFsIGdlcmFsOyBQaXJhasOhIMOpIG8gbWFpb3IuCiAgICB0b3RhaXMgPSB2b3Rvc1sidG90YWlzX3Bvcl9iYWlycm8iXQogICAgYXNzZXJ0IHN1bSh0b3RhaXMudmFsdWVzKCkpID09IDYwMDUxCiAgICBhc3NlcnQgdG90YWlzWyJQaXJhasOhIl0gPT0gNTI0MgogICAgYXNzZXJ0IHRvdGFpc1siU2FudGEgVGVyZXphIl0gPT0gNDg0NwogICAgYXNzZXJ0IHRvdGFpc1siw4FyZWEgUnVyYWwgZGUgSnVhemVpcm8gZG8gTm9ydGUiXSA9PSAzMzI5CgoKZGVmIHRlc3Rfdm90b3NfbGlnYWNhb19wb3J0YWxfY29uZmVyZV9jb21fdmVyZWFkb3JlcygpOgogICAgIiIiQ2FkYSBlbGVpdG8gZG8gVFNFIHRlbSB1bSBub21lIHBhcmxhbWVudGFyIGUgdW0gcGFydGlkbyBhdHVhbCBubyBwb3J0YWwuIiIiCiAgICB2b3RvcyA9IGNhcnJlZ2FyKCJ2b3Rvcy1wb3ItYmFpcnJvLTIwMjQuanNvbiIpCiAgICB2ZXJlYWRvcmVzID0gY2FycmVnYXIoInZlcmVhZG9yZXMuanNvbiIpCiAgICBhdHVhaXMgPSB7dlsibm9tZV9wYXJsYW1lbnRhciJdOiB2WyJwYXJ0aWRvIl0gZm9yIHYgaW4gdmVyZWFkb3Jlc30KICAgIGFzc2VydCBsZW4odm90b3NbImxpZ2FjYW9fcG9ydGFsIl0pID09IDIxCiAgICBmb3IgbGlnIGluIHZvdG9zWyJsaWdhY2FvX3BvcnRhbCJdOgogICAgICAgIGFzc2VydCBsaWdbIm5vbWVfcGFybGFtZW50YXIiXSBpbiBhdHVhaXMsIGxpZwogICAgICAgIGFzc2VydCBsaWdbInBhcnRpZG9fYXR1YWwiXSA9PSBhdHVhaXNbbGlnWyJub21lX3BhcmxhbWVudGFyIl1dCiAgICAjIENhc29zIGRlIG11ZGFuw6dhIGRlIHBhcnRpZG8gMjAyNCAtPiBhdHVhbC4KICAgIHBvcl9uciA9IHtsWyJucl9jYW5kaWRhdG8iXTogbCBmb3IgbCBpbiB2b3Rvc1sibGlnYWNhb19wb3J0YWwiXX0KICAgIGFzc2VydCBwb3JfbnJbIjM2MjIyIl1bInBhcnRpZG9fMjAyNCJdID09ICJBR0lSIgogICAgYXNzZXJ0IHBvcl9uclsiMzYyMjIiXVsicGFydGlkb19hdHVhbCJdID09ICJQU0RCIgogICAgYXNzZXJ0IHBvcl9uclsiMzM0NTYiXVsicGFydGlkb18yMDI0Il0gPT0gIk1PQklMSVpBIgogICAgYXNzZXJ0IHBvcl9uclsiMzM0NTYiXVsicGFydGlkb19hdHVhbCJdID09ICJQTU4iCiAgICBhc3NlcnQgcG9yX25yWyIxMzEyMCJdWyJwYXJ0aWRvXzIwMjQiXSA9PSAiUFQiCiAgICBhc3NlcnQgcG9yX25yWyIxMzEyMCJdWyJwYXJ0aWRvX2F0dWFsIl0gPT0gIk1EQiIKCgpkZWYgdGVzdF92b3Rvc19leGVtcGxvc19jb25mZXJpZG9zKCk6CiAgICB2b3RvcyA9IGNhcnJlZ2FyKCJ2b3Rvcy1wb3ItYmFpcnJvLTIwMjQuanNvbiIpCiAgICBwb3JfdXJuYSA9IHt2WyJub21lX3VybmEiXTogdiBmb3IgdiBpbiB2b3Rvc1sidmVyZWFkb3JlcyJdfQogICAgYXNzZXJ0IHBvcl91cm5hWyJGRUxJUEUgVkFTUVVFUyJdWyJ0b3RhbF92b3RvcyJdID09IDY2NzAKICAgIGFzc2VydCBwb3JfdXJuYVsiRkVMSVBFIFZBU1FVRVMiXVsidm90b3NfcG9yX2JhaXJybyJdWyJTQU5UQSBURVJFWkEiXSA9PSA2NjAKICAgIGFzc2VydCBwb3JfdXJuYVsiTFVLw4NPIl1bInRvdGFsX3ZvdG9zIl0gPT0gNTkyNgogICAgYXNzZXJ0IHBvcl91cm5hWyJMVUvDg08iXVsidm90b3NfcG9yX2JhaXJybyJdWyJQSVJBSkEiXSA9PSA1NzIK
+# -*- coding: utf-8 -*-
+"""Testes dos dados do KD MEU VEREADOR (pytest).
+
+Os números aqui são da coleta verificada de 09/12/2026 no portal oficial
+da Câmara Municipal de Juazeiro do Norte. Se o portal mudar, atualize
+data/vereadores.json, data/materias-resumo.json e estes testes juntos —
+nunca só um deles.
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def carregar(nome):
+    return json.loads((ROOT / "data" / nome).read_text(encoding="utf-8"))
+
+
+def test_21_vereadores():
+    vereadores = carregar("vereadores.json")
+    assert len(vereadores) == 21
+
+
+def test_uuids_unicos():
+    vereadores = carregar("vereadores.json")
+    ids = [v["id"] for v in vereadores]
+    assert len(set(ids)) == 21
+
+
+def test_perfil_oficial_no_dominio_correto():
+    vereadores = carregar("vereadores.json")
+    for v in vereadores:
+        assert v["perfil_oficial"].startswith(
+            "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/"
+        ), v["nome_parlamentar"]
+        assert v["perfil_oficial"].endswith(v["id"])
+
+
+def test_campos_obrigatorios():
+    vereadores = carregar("vereadores.json")
+    for v in vereadores:
+        for campo in ("id", "nome_completo", "nome_parlamentar", "partido",
+                      "email", "perfil_oficial", "legislatura",
+                      "materias_2025_2026", "fonte", "coletado_em"):
+            assert v.get(campo) not in (None, ""), (v["nome_parlamentar"], campo)
+        assert v["legislatura"] == "19ª (2025-2028)"
+        assert v["coletado_em"] == "2026-12-09"
+
+
+def test_soma_materias_2025_2026_dos_21():
+    """A soma é calculada a partir dos dados — não é um número decorado.
+    Em 09/12/2026 ela é 620 (o total 2025-2026 no arquivo é 769; a
+    diferença, 149, é de outros autores: Executivo, Mesa, comissões etc.)."""
+    vereadores = carregar("vereadores.json")
+    soma = sum(v["materias_2025_2026"] for v in vereadores)
+    assert soma == 620, soma
+    # A soma por tipo de cada vereador tem que fechar com o total dele.
+    for v in vereadores:
+        assert sum(v["materias_por_tipo_2025_2026"].values()) == v["materias_2025_2026"]
+
+
+def test_mesa_diretora_tem_5():
+    vereadores = carregar("vereadores.json")
+    mesa = [v for v in vereadores if v["cargo_mesa"]]
+    assert len(mesa) == 5
+    assert {v["nome_parlamentar"] for v in mesa} == {
+        "Felipe Vasques", "Pergentina Jardim", "Vinícius Duarte",
+        "Barbosa Neto", "Badú",
+    }
+
+
+def test_totais_materias_resumo():
+    resumo = carregar("materias-resumo.json")
+    assert resumo["total_no_arquivo"] == 1436
+    assert resumo["total_2025_2026"] == 769
+    assert resumo["total_2026"] == 403
+    assert resumo["total_2025"] == 366
+    assert resumo["soma_vereadores_atuais_2025_2026"] == 620
+    assert resumo["diferenca_2025_2026_outros_autores"] == 149
+    assert len(resumo["recentes_40"]) == 40
+
+
+def test_resumo_por_vereador_confere_com_vereadores():
+    vereadores = carregar("vereadores.json")
+    resumo = carregar("materias-resumo.json")
+    esperado = {v["nome_parlamentar"]: v["materias_2025_2026"] for v in vereadores}
+    assert resumo["materias_por_vereador_2025_2026"] == esperado
+
+
+def test_sync_log():
+    log = carregar("sync-log.json")
+    assert log["total_materias_no_arquivo"] == 1436
+    assert log["vereadores"] == 21
+    assert log["status"] == "ok"
+
+
+def test_votos_por_bairro_21_vereadores_e_total_60051():
+    """TSE 2024: 21 eleitos, soma por vereador = total oficial, total geral 60.051."""
+    votos = carregar("votos-por-bairro-2024.json")
+    assert len(votos["vereadores"]) == 21
+    assert votos["cobertura"]["total_votos_21_eleitos"] == 60051
+    assert votos["cobertura"]["total_votos_21_eleitos_sem_bairro_mapeado"] == 0
+    soma = 0
+    for v in votos["vereadores"]:
+        assert sum(v["votos_por_bairro"].values()) == v["total_votos"], v["nome_urna"]
+        assert v["votos_sem_bairro_mapeado"] == 0
+        soma += v["total_votos"]
+    assert soma == 60051, soma
+
+
+def test_votos_por_bairro_34_bairros():
+    votos = carregar("votos-por-bairro-2024.json")
+    assert len(votos["bairros"]) == 34
+    assert votos["cobertura"]["bairros_distintos_NM_BAIRRO"] == 34
+    assert votos["cobertura"]["secoes_com_voto_sem_mapa"] == 0
+    assert votos["cobertura"]["secoes_com_NM_BAIRRO_vazio"] == 0
+    # Totais por bairro somam o total geral; Pirajá é o maior.
+    totais = votos["totais_por_bairro"]
+    assert sum(totais.values()) == 60051
+    assert totais["Pirajá"] == 5242
+    assert totais["Santa Tereza"] == 4847
+    assert totais["Área Rural de Juazeiro do Norte"] == 3329
+
+
+def test_votos_ligacao_portal_confere_com_vereadores():
+    """Cada eleito do TSE tem um nome parlamentar e um partido atual no portal."""
+    votos = carregar("votos-por-bairro-2024.json")
+    vereadores = carregar("vereadores.json")
+    atuais = {v["nome_parlamentar"]: v["partido"] for v in vereadores}
+    assert len(votos["ligacao_portal"]) == 21
+    for lig in votos["ligacao_portal"]:
+        assert lig["nome_parlamentar"] in atuais, lig
+        assert lig["partido_atual"] == atuais[lig["nome_parlamentar"]]
+    # Casos de mudança de partido 2024 -> atual.
+    por_nr = {l["nr_candidato"]: l for l in votos["ligacao_portal"]}
+    assert por_nr["36222"]["partido_2024"] == "AGIR"
+    assert por_nr["36222"]["partido_atual"] == "PSDB"
+    assert por_nr["33456"]["partido_2024"] == "MOBILIZA"
+    assert por_nr["33456"]["partido_atual"] == "PMN"
+    assert por_nr["13120"]["partido_2024"] == "PT"
+    assert por_nr["13120"]["partido_atual"] == "MDB"
+
+
+def test_votos_exemplos_conferidos():
+    votos = carregar("votos-por-bairro-2024.json")
+    por_urna = {v["nome_urna"]: v for v in votos["vereadores"]}
+    assert por_urna["FELIPE VASQUES"]["total_votos"] == 6670
+    assert por_urna["FELIPE VASQUES"]["votos_por_bairro"]["SANTA TEREZA"] == 660
+    assert por_urna["LUKÃO"]["total_votos"] == 5926
+    assert por_urna["LUKÃO"]["votos_por_bairro"]["PIRAJA"] == 572
