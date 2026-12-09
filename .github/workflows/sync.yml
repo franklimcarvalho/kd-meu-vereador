@@ -1,0 +1,47 @@
+# KD MEU VEREADOR — sincronização dos Dados Abertos
+# Roda 1x por semana (segunda, 09:00 UTC) e pode ser disparada manualmente.
+# Honestidade: o portal não tem API pública documentada e o export de
+# Dados Abertos é feito pela interface da página. Por isso este workflow
+# NÃO consegue baixar o export sozinho sem KD_EXPORT_URL configurado
+# (secret do repositório, com a URL fixa do export, se a Câmara publicar
+# uma) — nesse caso ele falha de forma visível, sem alterar dados.
+# O fluxo usado em 09/12/2026 foi manual: baixar o JSON em
+# https://camarajuazeiro.ce.gov.br/pagina/dados-abertos e rodar
+#   python3 collector/collect.py --arquivo <json>
+# Se um dia houver URL fixa, basta configurar o secret KD_EXPORT_URL
+# que este workflow passa a funcionar sozinho. Não prometa sincronização
+# a cada 6h só com GitHub Pages: sem servidor, a atualização depende
+# desta Action (ou de coleta manual).
+name: sync-dados-abertos
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # toda segunda, 09:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rodar coletor
+        env:
+          KD_EXPORT_URL: ${{ secrets.KD_EXPORT_URL }}
+        run: python3 collector/collect.py
+      - name: Testes dos dados
+        run: |
+          pip install pytest
+          python3 -m pytest tests/ -v
+      - name: Commitar atualização (se houver mudança)
+        run: |
+          git config user.name "kd-meu-vereador-bot"
+          git config user.email "kd-meu-vereador-bot@users.noreply.github.com"
+          git add data/materias-resumo.json data/sync-log.json
+          git diff --cached --quiet || git commit -m "sync: atualizar Dados Abertos (Matérias)"
+          git push
