@@ -1,1 +1,22 @@
-LyogS0QgTUVVIFZFUkVBRE9SIOKAlCBTZXJ2aWNlIFdvcmtlciBtw61uaW1vIChvZmZsaW5lOiBsZWl0dXJhIGRvcyBkYWRvcyBqw6EgY2FycmVnYWRvcykuCiAgIENhY2hlaWEgYSBww6FnaW5hIGUgb3MgYXJxdWl2b3MgZGUgZGFkb3MuIE7Do28gY29sZXRhIG5lbSBlbnZpYSBkYWRvcy4gKi8KY29uc3QgQ0FDSEUgPSAna2QtbWV1LXZlcmVhZG9yLXYyJzsKY29uc3QgQVJRVUlWT1MgPSBbJ2luZGV4Lmh0bWwnLCAnbWFuaWZlc3Qud2VibWFuaWZlc3QnLCAnZGF0YS92ZXJlYWRvcmVzLmpzb24nLCAnZGF0YS9tYXRlcmlhcy1yZXN1bW8uanNvbicsICdkYXRhL3N5bmMtbG9nLmpzb24nLCAnZGF0YS92b3Rvcy1wb3ItYmFpcnJvLTIwMjQuanNvbiddOwpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoJ2luc3RhbGwnLCAoZSkgPT4gewogIGUud2FpdFVudGlsKGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKChjKSA9PiBjLmFkZEFsbChBUlFVSVZPUykpLmNhdGNoKCgpID0+IHt9KSk7CiAgc2VsZi5za2lwV2FpdGluZygpOwp9KTsKc2VsZi5hZGRFdmVudExpc3RlbmVyKCdhY3RpdmF0ZScsIChlKSA9PiB7CiAgZS53YWl0VW50aWwoY2FjaGVzLmtleXMoKS50aGVuKChrcykgPT4gUHJvbWlzZS5hbGwoa3MuZmlsdGVyKChrKSA9PiBrICE9PSBDQUNIRSkubWFwKChrKSA9PiBjYWNoZXMuZGVsZXRlKGspKSkpKTsKICBzZWxmLmNsaWVudHMuY2xhaW0oKTsKfSk7CnNlbGYuYWRkRXZlbnRMaXN0ZW5lcignZmV0Y2gnLCAoZSkgPT4gewogIGlmIChlLnJlcXVlc3QubWV0aG9kICE9PSAnR0VUJykgcmV0dXJuOwogIGUucmVzcG9uZFdpdGgoCiAgICBjYWNoZXMubWF0Y2goZS5yZXF1ZXN0KS50aGVuKChyKSA9PiByIHx8IGZldGNoKGUucmVxdWVzdCkudGhlbigocmVzcCkgPT4gewogICAgICBjb25zdCBjb3BpYSA9IHJlc3AuY2xvbmUoKTsKICAgICAgY2FjaGVzLm9wZW4oQ0FDSEUpLnRoZW4oKGMpID0+IGMucHV0KGUucmVxdWVzdCwgY29waWEpKS5jYXRjaCgoKSA9PiB7fSk7CiAgICAgIHJldHVybiByZXNwOwogICAgfSkuY2F0Y2goKCkgPT4gY2FjaGVzLm1hdGNoKCdpbmRleC5odG1sJykpKQogICk7Cn0pOwo=
+/* KD MEU VEREADOR — Service Worker mínimo (offline: leitura dos dados já carregados).
+   Cacheia a página e os arquivos de dados. Não coleta nem envia dados. */
+const CACHE = 'kd-meu-vereador-v2';
+const ARQUIVOS = ['index.html', 'manifest.webmanifest', 'data/vereadores.json', 'data/materias-resumo.json', 'data/sync-log.json', 'data/votos-por-bairro-2024.json'];
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS)).catch(() => {}));
+  self.skipWaiting();
+});
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))));
+  self.clients.claim();
+});
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET') return;
+  e.respondWith(
+    caches.match(e.request).then((r) => r || fetch(e.request).then((resp) => {
+      const copia = resp.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copia)).catch(() => {});
+      return resp;
+    }).catch(() => caches.match('index.html')))
+  );
+});
