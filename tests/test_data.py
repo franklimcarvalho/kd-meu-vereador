@@ -171,5 +171,5 @@ def test_dashboard_botoes_e_arquivos_oficiais():
     # Busca e lista fora da frente: telas começam escondidas.
     assert 'id="vereadores" class="tela" hidden' in html
     assert 'id="busca-vereadores" class="tela" hidden' in html
-    assert "quarta e sexta" in html
-    assert "6 horas" not in html
+    assert "a cada 6 horas" in html
+    assert "quarta e sexta" not in html
