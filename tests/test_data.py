@@ -148,3 +148,28 @@ def test_votos_exemplos_conferidos():
     assert por_urna["FELIPE VASQUES"]["votos_por_bairro"]["SANTA TEREZA"] == 660
     assert por_urna["LUKÃO"]["total_votos"] == 5926
     assert por_urna["LUKÃO"]["votos_por_bairro"]["PIRAJA"] == 572
+
+
+def test_dashboard_botoes_e_arquivos_oficiais():
+    """Frente só com botões de ação; cada botão abre sua tela; arquivos
+    oficiais abrem as URLs verbatim do portal. Atualização qua/sex."""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert html.startswith("<!DOCTYPE html>")
+    assert 'id="dashboard"' in html
+    for rotulo in ("Vereadores", "O que meu vereador fez?", "Buscar matérias",
+                   "Comparar", "Mapa de votos por bairro",
+                   "Matérias mais recentes", "Últimas atualizações",
+                   "Atualizar agora", "Como funciona?",
+                   "Arquivos oficiais da Câmara", "Voltar ao dashboard"):
+        assert rotulo in html, rotulo
+    for tela in ("busca-vereadores,vereadores", "o-que-fez", "historico",
+                 "comparar", "mapa-votos", "atualizacoes", "como-funciona"):
+        assert f"mostrarTela('{tela}')" in html, tela
+    for slug in ("parlamentares", "materias", "sessoes", "leis", "comissoes",
+                 "diario-oficial", "dados-abertos"):
+        assert f"https://camarajuazeiro.ce.gov.br/pagina/{slug}" in html, slug
+    # Busca e lista fora da frente: telas começam escondidas.
+    assert 'id="vereadores" class="tela" hidden' in html
+    assert 'id="busca-vereadores" class="tela" hidden' in html
+    assert "quarta e sexta" in html
+    assert "6 horas" not in html
