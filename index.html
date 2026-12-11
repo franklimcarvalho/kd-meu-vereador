@@ -77,6 +77,8 @@ details summary{cursor:pointer;font-weight:700;color:var(--azul);padding:10px 0}
 .modo-ativo{background:var(--verde)!important}
 ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
 .checks label{display:inline-block;margin:4px 8px 4px 0;font-weight:600}
+.abas{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.abas .btn{flex:1;min-width:140px;margin:0}
 @media (max-width:600px){header.hero h1{font-size:1.6rem}body{font-size:16px}}
 </style>
 </head>
@@ -98,7 +100,6 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <p class="muted">Toque num botão para abrir o assunto. Atualização automática <strong>a cada 6 horas</strong>, conforme o portal oficial da Câmara Municipal.</p>
   <div class="dashboard-grid">
     <button class="dash-btn" type="button" onclick="mostrarTela('busca-vereadores,vereadores')"><strong>Vereadores</strong><span>Buscar pelo nome, filtrar por partido e ver os 21 cartões</span></button>
-    <button class="dash-btn amarelo" type="button" onclick="mostrarTela('o-que-fez')"><strong>O que meu vereador fez?</strong><span>Matérias apresentadas em 2025–2026, por tipo, no perfil de cada um</span></button>
     <button class="dash-btn" type="button" onclick="mostrarTela('historico')"><strong>Buscar matérias</strong><span>Buscar no histórico por palavra, tipo ou autor</span></button>
     <button class="dash-btn escuro" type="button" onclick="mostrarTela('comparar')"><strong>Comparar</strong><span>Comparar de 2 a 4 vereadores no mesmo período, sem ranking</span></button>
     <button class="dash-btn verde" type="button" onclick="mostrarTela('mapa-votos')"><strong>Mapa de votos por bairro</strong><span>60.051 votos de 2024 em 34 bairros do local de votação</span></button>
@@ -148,13 +149,6 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <h2 id="t-vereadores">Todos os vereadores</h2>
   <p id="contagem" class="muted"></p>
   <div class="grid" id="lista"></div>
-</section>
-
-<section id="o-que-fez" class="tela" hidden aria-labelledby="t-fez">
-  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
-  <h2 id="t-fez">O que meu vereador fez?</h2>
-  <p>Toque no botão <strong>Vereadores</strong> no dashboard, escolha um vereador no cartão e toque em <strong>Ver perfil</strong>. O perfil mostra quantas matérias ele apresentou em 2025–2026, separadas por tipo, e as matérias recentes dele. <strong>Não mostramos aprovado, rejeitado ou arquivado</strong>, porque o arquivo oficial de Dados Abertos não informa isso (veja “Limites dos dados”).</p>
-  <div class="aviso"><strong>Atenção:</strong> uma indicação ou um requerimento é um pedido encaminhado — não é uma obra executada. Este app nunca atribui a execução de uma obra a um vereador só porque ele solicitou ou indicou.</div>
 </section>
 
 <section id="mapa-votos" class="tela" hidden aria-labelledby="t-mapa">
@@ -208,7 +202,7 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <ol>
     <li><strong>Toque num botão do dashboard</strong> na tela inicial — cada botão abre o seu assunto, e o botão “Voltar ao dashboard” traz você de volta.</li>
     <li><strong>Busque</strong> o vereador pelo nome ou filtre por partido, dentro do botão Vereadores.</li>
-    <li><strong>Abra o perfil</strong> e veja as matérias dele em 2025–2026, por tipo, com link para o perfil oficial.</li>
+    <li><strong>Abra o perfil</strong> — ou toque direto em <strong>O que ele fez</strong> no cartão — e veja na aba “O que ele fez” as matérias dele em 2025–2026, por tipo, com links oficiais. O perfil tem três abas: Tudo sobre, O que ele fez e Votos 2024.</li>
     <li><strong>Compare</strong> de 2 a 4 vereadores no mesmo período, sem ranking.</li>
     <li><strong>Veja o mapa de votos</strong> por bairro do local de votação, por vereador ou por bairro.</li>
     <li><strong>Confira a fonte:</strong> cada dado tem link para o portal oficial. O que não foi localizado na fonte aparece como “Informação não localizada na fonte consultada”.</li>
@@ -274,6 +268,7 @@ function renderLista(){
       <p>${v.telefone?esc(v.telefone):NAO+' (telefone)'}</p>
       <p><a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">Perfil oficial no portal da Câmara</a></p>
       <button class="btn" type="button" onclick="abrirPerfil('${v.id}')">Ver perfil</button>
+      <button class="btn amarelo" type="button" onclick="abrirPerfil('${v.id}','fez')">O que ele fez</button>
       <button class="btn ${seguidos.has(v.id)?'verde':'secundario'}" type="button" onclick="seguir('${v.id}')">${seguidos.has(v.id)?'Acompanhando ✓':'Acompanhar'}</button>
     </article>`).join('') || '<p>Nenhum vereador encontrado com esses filtros.</p>';
 }
@@ -282,33 +277,71 @@ function seguir(id){
   localStorage.setItem('kd-seguidos', JSON.stringify([...seguidos]));
   renderLista();
 }
-function abrirPerfil(id){
+function mostrarAbaPerfil(aba){
+  document.querySelectorAll('#perfil .aba-painel').forEach(p=>{p.hidden = p.dataset.aba!==aba;});
+  document.querySelectorAll('#perfil .aba-btn').forEach(b=>{
+    const ativa = b.dataset.aba===aba;
+    b.classList.toggle('verde', ativa);
+    b.setAttribute('aria-selected', ativa?'true':'false');
+  });
+}
+function abrirHistoricoDoVereador(termo){
+  document.getElementById('perfil').close();
+  mostrarTela('historico');
+  document.getElementById('busca-hist').value = termo;
+  renderHistorico();
+}
+function abrirPerfil(id, abaInicial){
   const v = VEREADORES.find(x=>x.id===id);
   const mapaAutor = {'RITA MONTEIRO':'Rita Monteiro','AURICÉLIA BEZERRA':'Auricélia Bezerra','PERGENTINA JARDIM':'Pergentina Jardim','FELIPE VASQUES':'Felipe Vasques','RAIMUNDO JR':'Raimundo Jr.','BOAZ DAVID':'Boaz David','WILLIAM BAZILIO':'William Bazilio','JACQUELINE GOUVEIA':'Jacqueline Gouveia','VINÍCIUS DUARTE':'Vinícius Duarte','JOSÉ CLEILSON':'José Cleilson','VANDINHO PEREIRA':'Vandinho Pereira','RAFAEL CEARENSE':'Rafael Cearense','BARBOSA NETO':'Barbosa Neto','BADÚ':'Badú','ALEXANDRE SOBREIRA':'Alexandre Sobreira','JULLIAN DE CIELIO':'Jullian de Cielio','CAPITÃO VIEIRA':'Capitão Vieira','LUKÃO':'Lukão','CHAGAS MOURA':'Chagas Moura','CICINHO CABELEIREIRO':'Cicinho Cabeleireiro','MÁRCIO JOIAS':'Márcio Joias'};
+  const autorArquivo = Object.keys(mapaAutor).find(k=>mapaAutor[k]===v.nome_parlamentar) || v.nome_parlamentar;
   const minhas = DADOS.recentes_40.filter(r=>mapaAutor[r.Autor]===v.nome_parlamentar);
   const tipos = Object.entries(v.materias_por_tipo_2025_2026).map(([t,n])=>`<tr><td>${esc(t)}</td><td>${n}</td></tr>`).join('');
-  document.getElementById('perfil-titulo').textContent = v.nome_parlamentar + ' — ' + v.partido;
-  document.getElementById('perfil-corpo').innerHTML = `
-    <p><strong>${esc(v.nome_completo)}</strong><br>Legislatura: ${esc(v.legislatura)}${v.cargo_mesa?'<br>Cargo na Mesa Diretora: '+esc(v.cargo_mesa):''}</p>
-    <p>E-mail: <a href="mailto:${esc(v.email)}">${esc(v.email)}</a>${v.email_pessoal?' (e-mail pessoal)':''}<br>Telefone: ${v.telefone?esc(v.telefone):NAO}</p>
-    <p>Biografia: ${NAO} neste projeto — veja a biografia no <a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">perfil oficial</a>.</p>
-    <h4>Matérias em 2025–2026: ${v.materias_2025_2026}</h4>
-    <table><thead><tr><th>Tipo</th><th>Quantidade</th></tr></thead><tbody>${tipos}</tbody></table>
-    <p class="muted">Contagem do arquivo oficial de Dados Abertos (Legislativo / Matérias), coletado em 09/12/2026. Não inclui aprovado, rejeitado ou arquivado: o arquivo não informa o resultado.</p>
-    <h4>Presença em sessões</h4>
-    <p>${v.presenca_verificada?esc(v.presenca_verificada)+' — verificado no perfil oficial em 09/12/2026.':NAO+'.'}</p>
-    <h4>Matérias recentes dele (entre as 40 mais recentes do arquivo)</h4>
-    ${minhas.length?'<ul>'+minhas.map(r=>`<li>${esc(r.Titulo)} — ${esc(r.Data)} — ${esc(r.Status||'sem status no arquivo')}</li>`).join('')+'</ul>':'<p>'+NAO+' entre as 40 mais recentes — isso não significa que ele não apresentou matérias; veja o total acima e confira no portal oficial.</p>'}
-
-    <h4>Votos por bairro — eleição de 2024</h4>
-    ${(()=>{const xv=votosDe(v.nome_parlamentar); if(!xv) return '<p>'+NAO+'.</p>';
+  const aba = ['tudo','fez','votos'].includes(abaInicial) ? abaInicial : 'tudo';
+  const votosHtml = (()=>{const xv=votosDe(v.nome_parlamentar); if(!xv) return '<p>'+NAO+'.</p>';
       const entries=Object.entries(xv.votos_por_bairro); const max=entries[0][1];
       return '<p><strong>'+xv.total_votos.toLocaleString('pt-BR')+' votos</strong> nominais válidos no 1º turno de 06/10/2024. Nome de urna: '+esc(xv.nome_urna)+' · Nº '+esc(xv.nr_candidato)+' · Partido na eleição: <strong>'+esc(xv.partido_2024)+'</strong> · Partido atual: <strong>'+esc(xv.partido_atual)+'</strong>.</p>'
       + '<p>Os 3 maiores bairros do local de votação: '+entries.slice(0,3).map(([b,n])=>esc(b)+' '+n.toLocaleString('pt-BR')+' ('+(n/xv.total_votos*100).toFixed(1).replace('.',',')+'%)').join(' · ')+'.</p>'
       + '<div class="aviso verde"><strong>Atenção:</strong> é o bairro do <strong>local de votação</strong> (onde a pessoa votou), <strong>não</strong> o bairro onde ela mora. O TSE não publica residência. “Área Rural de Juazeiro do Norte” é rótulo do TSE para os locais dos sítios.</div>'
       + '<details><summary>Ver os votos em todos os bairros ('+entries.length+')</summary>'+tabelaVotos(entries.map(([b,n])=>[b,n,xv.total_votos]), max)+'</details>'
-      + '<p class="muted">Fonte: TSE — votação por seção × eleitorado por local de votação, eleição 2024. Conferido 21 de 21 contra o arquivo nominal do TSE.</p>';})()}
-    <p><a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">Abrir perfil oficial no portal da Câmara</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Matérias no portal</a></p>`;
+      + '<p class="muted">Fonte: TSE — votação por seção × eleitorado por local de votação, eleição 2024. Conferido 21 de 21 contra o arquivo nominal do TSE.</p>';})();
+  document.getElementById('perfil-titulo').textContent = v.nome_parlamentar + ' — ' + v.partido;
+  document.getElementById('perfil-corpo').innerHTML = `
+    <div class="abas" role="tablist" aria-label="Abas do perfil">
+      <button class="btn secundario aba-btn" type="button" role="tab" data-aba="tudo" onclick="mostrarAbaPerfil('tudo')">Tudo sobre</button>
+      <button class="btn secundario aba-btn" type="button" role="tab" data-aba="fez" onclick="mostrarAbaPerfil('fez')">O que ele fez</button>
+      <button class="btn secundario aba-btn" type="button" role="tab" data-aba="votos" onclick="mostrarAbaPerfil('votos')">Votos 2024</button>
+    </div>
+    <div class="aba-painel" data-aba="tudo">
+      <p><strong>${esc(v.nome_completo)}</strong><br>Legislatura: ${esc(v.legislatura)}${v.cargo_mesa?'<br>Cargo na Mesa Diretora: '+esc(v.cargo_mesa):''}</p>
+      <p>E-mail: <a href="mailto:${esc(v.email)}">${esc(v.email)}</a>${v.email_pessoal?' (e-mail pessoal)':''}<br>Telefone: ${v.telefone?esc(v.telefone):NAO}</p>
+      <p>Biografia: ${NAO} neste projeto — veja a biografia no <a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">perfil oficial</a>.</p>
+      <p class="numero">${v.materias_2025_2026} <small>matérias em 2025–2026 — detalhe na aba “O que ele fez”</small></p>
+      <p><a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">Abrir perfil oficial no portal da Câmara</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Matérias no portal</a></p>
+    </div>
+    <div class="aba-painel" data-aba="fez" hidden>
+      <h4>O que ele fez — conforme os dados da Câmara Municipal</h4>
+      <p class="numero">${v.materias_2025_2026} <small>matérias apresentadas em 2025–2026</small></p>
+      <table><thead><tr><th>Tipo</th><th>Quantidade</th></tr></thead><tbody>${tipos}</tbody></table>
+      <p class="muted">Contagem do arquivo oficial de Dados Abertos (Legislativo / Matérias), coletado em 09/12/2026. <strong>Não mostramos aprovado, rejeitado, arquivado nem leis sancionadas</strong>: o arquivo oficial não informa o resultado nem liga o projeto à lei — afirmar isso seria inventar.</p>
+      <div class="aviso"><strong>Atenção:</strong> uma indicação ou um requerimento é um pedido encaminhado — não é uma obra executada. Este app nunca atribui a execução de uma obra a um vereador só porque ele solicitou ou indicou.</div>
+      <h4>Matérias recentes dele (entre as 40 mais recentes do arquivo)</h4>
+      ${minhas.length?'<ul>'+minhas.map(r=>`<li>${esc(r.Titulo)} — ${esc(r.Data)} — ${esc(r.Status||'sem status no arquivo')}</li>`).join('')+'</ul>':'<p>'+NAO+' entre as 40 mais recentes — isso não significa que ele não apresentou matérias; veja o total acima e confira no portal oficial.</p>'}
+      <p><button class="btn" type="button" onclick="abrirHistoricoDoVereador('${esc(autorArquivo)}')">Buscar no histórico já filtrado por ele</button></p>
+      <h4>Presença em sessões</h4>
+      <p>${v.presenca_verificada?esc(v.presenca_verificada)+' — verificado no perfil oficial em 09/12/2026.':NAO+'.'}</p>
+      <h4>Cargo na Mesa Diretora</h4>
+      <p>${v.cargo_mesa?esc(v.cargo_mesa)+' (19ª Legislatura, 2025–2028).':NAO+' — ele não consta na Mesa Diretora na coleta de 09/12/2026.'}</p>
+      <h4>Comissões</h4>
+      <p>${NAO} neste projeto: há divergência entre a página de Comissões e a aba Comissões dos perfis no portal (veja “Limites dos dados”). Confira em <a href="https://camarajuazeiro.ce.gov.br/pagina/comissoes" target="_blank" rel="noopener">Comissões no portal oficial</a>.</p>
+      <h4>Confira na fonte oficial</h4>
+      <p><a href="${esc(v.perfil_oficial)}" target="_blank" rel="noopener">Perfil oficial</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Matérias</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/sessoes" target="_blank" rel="noopener">Sessões</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/leis" target="_blank" rel="noopener">Leis</a> · <a href="https://camarajuazeiro.ce.gov.br/pagina/dados-abertos" target="_blank" rel="noopener">Dados Abertos</a></p>
+    </div>
+    <div class="aba-painel" data-aba="votos" hidden>
+      <h4>Votos por bairro — eleição de 2024</h4>
+      ${votosHtml}
+    </div>`;
+  mostrarAbaPerfil(aba);
   document.getElementById('perfil').showModal();
 }
 function renderHistorico(){
