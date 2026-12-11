@@ -104,7 +104,7 @@ Ver `collector/collect.py` e `docs/ARCHITECTURE.md`.
 
 Resumo: o portal **não tem API pública documentada**. Os dados estruturados vêm do export de **Dados Abertos** (conjunto Legislativo / Matérias, em JSON), feito manualmente na página https://camarajuazeiro.ce.gov.br/pagina/dados-abertos. O coletor tenta baixar esse export; se não conseguir, **ele para com uma mensagem clara e instruções — nunca inventa dados**. Ele valida os totais (1.436 / 769 / 403 na coleta de 09/12/2026), regrava `data/materias-resumo.json` e registra a sincronização em `data/sync-log.json`.
 
-A atualização automática é **toda quarta e sexta-feira** (por volta das 09:17, horário de Fortaleza), conforme o portal oficial da Câmara Municipal — no app, pelo agendamento próprio dele; neste repositório, pela GitHub Action (`.github/workflows/sync.yml`, com disparo manual). **Ressalva honesta:** o arquivo `sync.yml` atualizado para quarta/sexta está neste projeto, mas a publicação dele no repositório precisa ser feita manualmente pela interface web do GitHub (a automação não tem permissão para alterar workflows) — até lá, o workflow no ar continua no agendamento antigo. E sem `KD_EXPORT_URL` configurado, a Action falha de forma visível sem alterar dados: a coleta continua dependendo do export manual. O app sempre mostra a data da última coleta.
+A atualização automática é **a cada 6 horas**, conforme o portal oficial da Câmara Municipal — no app, pelo agendamento próprio dele; neste repositório, pela GitHub Action (`.github/workflows/sync.yml`, com disparo manual). **Ressalva honesta:** o arquivo `sync.yml` atualizado para rodar a cada 6 horas está neste projeto, mas a publicação dele no repositório precisa ser feita manualmente pela interface web do GitHub (a automação não tem permissão para alterar workflows) — até lá, o workflow no ar continua no agendamento antigo. E sem `KD_EXPORT_URL` configurado, a Action falha de forma visível sem alterar dados: a coleta continua dependendo do export manual. O app sempre mostra a data da última coleta.
 
 ## Estrutura
 
@@ -123,7 +123,7 @@ A atualização automática é **toda quarta e sexta-feira** (por volta das 09:1
 │   ├── ARCHITECTURE.md
 │   └── API.md
 ├── tests/test_data.py           # testes dos dados (pytest)
-├── .github/workflows/sync.yml  # sincronização agendada (quarta e sexta)
+├── .github/workflows/sync.yml  # sincronização agendada (a cada 6 horas)
 ├── requirements.txt
 ├── .env.example
 └── LICENSE (MIT)
