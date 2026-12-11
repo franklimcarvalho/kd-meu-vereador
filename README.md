@@ -10,13 +10,14 @@ Qualquer cidadão, mesmo sem conhecimentos políticos ou tecnológicos, pode enc
 
 ## O que tem aqui
 
-- **Tela inicial só com botões de ação (dashboard)**: Vereadores, Buscar matérias, Comparar, Mapa de votos por bairro, Matérias mais recentes, Últimas atualizações, Atualizar agora e Como funciona? — cada botão abre o seu assunto, com “Voltar ao dashboard”. Abaixo, os botões de **Arquivos oficiais da Câmara** (Parlamentares, Matérias, Sessões, Leis, Comissões, Diário Oficial, Dados Abertos) abrem direto no portal oficial. A busca e a lista dos 21 ficam dentro do botão Vereadores. Não há botão genérico “o que meu vereador fez” na frente: isso fica dentro do perfil de cada vereador (aba “O que ele fez”), e cada cartão tem um botão **O que ele fez** que abre o perfil direto nessa aba.
+- **Tela inicial só com botões de ação (dashboard)**: Vereadores, Buscar matérias, Comparar, Mapa de votos por bairro, Leis sancionadas, Matérias mais recentes, Últimas atualizações, Atualizar agora e Como funciona? — cada botão abre o seu assunto, com “Voltar ao dashboard”. Abaixo, os botões de **Arquivos oficiais da Câmara** (Parlamentares, Matérias, Sessões, Leis, Comissões, Diário Oficial, Dados Abertos) abrem direto no portal oficial. A busca e a lista dos 21 ficam dentro do botão Vereadores. Não há botão genérico “o que meu vereador fez” na frente: isso fica dentro do perfil de cada vereador (aba “O que ele fez”), e cada cartão tem um botão **O que ele fez** que abre o perfil direto nessa aba.
 - **21 vereadores** da legislatura atual, em cartões com nome, partido, cargo na Mesa Diretora (quando há), e-mail, telefone (quando publicado) e link do perfil oficial.
 - **Busca** por nome ou partido, filtro por partido e filtro “Só Mesa Diretora”.
-- **Perfil de cada vereador em três abas** — **Tudo sobre** (dados e contato), **O que ele fez** (total de matérias 2025–2026 por tipo, matérias recentes dele entre as 40 do arquivo, presença quando localizada, cargo na Mesa, busca no histórico já filtrada e links oficiais; comissões marcadas como informação não localizada neste projeto, por divergência no portal; sem afirmar aprovações nem leis sancionadas, que o arquivo oficial não informa) e **Votos 2024**.
+- **Perfil de cada vereador em três abas** — **Tudo sobre** (dados e contato), **O que ele fez** (total de matérias 2025–2026 por tipo, matérias recentes dele entre as 40 do arquivo, presença quando localizada, cargo na Mesa, busca no histórico já filtrada e links oficiais; comissões marcadas como informação não localizada neste projeto, por divergência no portal; e a seção de leis sancionadas dele, apuradas pelo rodapé do PDF oficial) e **Votos 2024**.
 - **Histórico parlamentar**: as 40 matérias mais recentes do arquivo oficial, com busca por palavra, tipo ou autor.
 - **Comparador** de 2 a 4 vereadores, com tabela e gráfico — só com números do mesmo período (2025–2026), sem nota, sem ranking e sem classificar ninguém como melhor ou pior.
 - **Mapa de votos por bairro (eleição de 2024)**: 60.051 votos dos 21 eleitos, por bairro do local de votação, com modos por vereador e por bairro, e a aba “Votos 2024” no perfil de cada vereador. Fonte: TSE (ver abaixo).
+- **Leis sancionadas (2025–2026)**: botão próprio no dashboard com busca e filtro por vereador, ano e autoria sobre as **359 leis** apuradas; contagem de leis nos cartões dos 21, no perfil (aba “O que ele fez”, com a lista das leis dele) e no comparador. Autoria lida no rodapé do PDF oficial de cada lei (ver abaixo).
 - **Últimas atualizações** e **Como funciona**, com os limites dos dados explicados em linguagem simples.
 - **Acompanhar**: dá para seguir um vereador; a escolha fica salva só neste aparelho (localStorage), não é enviada a ninguém.
 - **PWA**: pode ser instalado na tela inicial do celular e lido offline depois da primeira visita (Service Worker).
@@ -44,6 +45,14 @@ Câmara Municipal de Juazeiro do Norte — CNPJ 05.466.164/0001-22 — Rua Manoe
 - O TSE não publica polígonos de bairros, por isso o mapa usa barras proporcionais por bairro, e não um mapa desenhado.
 - Maiores bairros (soma dos 21): Pirajá 5.242; Santa Tereza 4.847; São Miguel 4.336; Franciscanos 3.450; Centro 3.438; Área Rural 3.329.
 - Dados completos em `data/votos-por-bairro-2024.json`.
+
+## Leis sancionadas — 2025–2026 (Prefeitura)
+
+- **359 leis** listadas na página oficial de leis da Prefeitura de Juazeiro do Norte (https://www.juazeirodonorte.ce.gov.br/leis.php) para 2025 (202) e 2026 (157), apuradas em 11/12/2026 abrindo o **PDF oficial de cada lei** e transcrevendo a linha de autoria do rodapé.
+- Cobertura: **269** com ao menos um dos 21 vereadores atuais como autor; **10** de comissão ou Mesa Diretora (autoria colegiada, não atribuída a vereador individual); **9** com outro nome; **71 sem autoria no PDF** — informação não localizada na fonte consultada (não afirmamos que sejam do Executivo).
+- **Subscritor não é autor** e nunca foi contado como autoria. Em coautoria, a lei conta 1 para cada vereador autor. O PDF **não traz o número do PL de origem**, por isso nenhuma lei é ligada a um PL específico. Quantidade não é qualidade: sem nota nem ranking.
+- Leis sancionadas por vereador (2025–2026): Rita Monteiro 48; Raimundo Jr. 31; Pergentina Jardim 30; Auricélia Bezerra 26; Felipe Vasques 26; Jacqueline Gouveia 25; Vandinho Pereira 25; Badú 24; William Bazilio 21; José Cleilson 20; Boaz David 19; Vinícius Duarte 19; Alexandre Sobreira 17; Chagas Moura 16; Barbosa Neto 11; Jullian de Cielio 11; Capitão Vieira 8; Rafael Cearense 8; Lukão 5; Márcio Joias 2; Cicinho Cabeleireiro 0.
+- Dados completos em `data/leis-sancionadas-2025-2026.json` (com ementa, autoria transcrita do rodapé, classificação e links oficiais/PDF de cada lei).
 
 ## Números (coletados em 09/12/2026)
 
@@ -117,6 +126,7 @@ A atualização automática é **a cada 6 horas**, conforme o portal oficial da 
 │   ├── vereadores.json         # os 21 vereadores (fonte: portal oficial)
 │   ├── materias-resumo.json    # totais, por tipo/ano e 40 matérias recentes
 │   ├── votos-por-bairro-2024.json  # votos por bairro do local de votação, TSE 2024 (60.051 votos, 34 bairros)
+│   ├── leis-sancionadas-2025-2026.json  # leis sancionadas apuradas pelo rodapé do PDF (359 leis, 269 com vereador autor)
 │   └── sync-log.json           # registro da última sincronização
 ├── collector/collect.py        # coletor (só biblioteca padrão do Python)
 ├── docs/
@@ -136,7 +146,7 @@ pip install pytest
 python3 -m pytest tests/ -v
 ```
 
-Os testes conferem: 21 vereadores, UUIDs únicos, soma das matérias 2025–2026 dos 21 = **620**, perfis oficiais no domínio correto e totais do arquivo (1.436 / 769 / 403); e os votos por bairro do TSE: 21 vereadores, soma por vereador = total oficial, total geral **60.051**, **34 bairros**, 0 voto sem bairro.
+Os testes conferem: 21 vereadores, UUIDs únicos, soma das matérias 2025–2026 dos 21 = **620**, perfis oficiais no domínio correto e totais do arquivo (1.436 / 769 / 403); os votos por bairro do TSE: 21 vereadores, soma por vereador = total oficial, total geral **60.051**, **34 bairros**, 0 voto sem bairro; e as leis sancionadas: **359** leis, cobertura **269/71/10/9**, contagens por vereador conferidas contra a lista de leis e botão/tela de leis no dashboard.
 
 ## Privacidade (LGPD)
 

@@ -1,7 +1,7 @@
 /* KD MEU VEREADOR — Service Worker mínimo (offline: leitura dos dados já carregados).
    Cacheia a página e os arquivos de dados. Não coleta nem envia dados. */
-const CACHE = 'kd-meu-vereador-v5';
-const ARQUIVOS = ['index.html', 'manifest.webmanifest', 'data/vereadores.json', 'data/materias-resumo.json', 'data/sync-log.json', 'data/votos-por-bairro-2024.json'];
+const CACHE = 'kd-meu-vereador-v6';
+const ARQUIVOS = ['index.html', 'manifest.webmanifest', 'data/vereadores.json', 'data/materias-resumo.json', 'data/sync-log.json', 'data/votos-por-bairro-2024.json', 'data/leis-sancionadas-2025-2026.json'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS)).catch(() => {}));
   self.skipWaiting();

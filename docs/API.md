@@ -51,6 +51,7 @@ Como o site é estático, os dados são servidos como JSON:
 | `data/materias-resumo.json` | Totais, por tipo/ano/status e 40 recentes |
 | `data/sync-log.json` | Última sincronização |
 | `data/votos-por-bairro-2024.json` | Votos por bairro do local de votação — TSE, eleição 2024 (60.051 votos, 34 bairros) |
+| `data/leis-sancionadas-2025-2026.json` | Leis sancionadas 2025–2026 apuradas pelo rodapé do PDF oficial (359 leis; 269 com vereador autor, 71 sem autoria no PDF, 10 comissão/Mesa, 9 outro nome) |
 | `index.html` (embutido) | Cópia dos dados acima, para leitura offline |
 
 ## Votos por bairro — TSE, eleição 2024
@@ -58,6 +59,12 @@ Como o site é estático, os dados são servidos como JSON:
 - **Arquivos do TSE:** `votacao_secao_2024_CE.csv` (votação por seção, CE 2024) e `eleitorado_local_votacao_2024.csv` (eleitorado por local de votação, 2024), cruzados pela chave (NR_ZONA, NR_SECAO). Eleitos identificados em `consulta_cand_2024_CE.csv` (DS_SIT_TOT_TURNO = ELEITO POR QP / ELEITO POR MÉDIA); totais conferidos 21 de 21 contra `votacao_candidato_munzona_2024_CE.csv`.
 - **Cobertura:** 674 seções (zonas 28 e 119), 631 com voto para vereador (43 agregadas contam na seção principal), 0 voto sem bairro, 34 valores de NM_BAIRRO.
 - **Limites:** bairro do **local de votação**, não de residência (o TSE não publica residência); “Área Rural de Juazeiro do Norte” é rótulo do TSE para os locais dos sítios; partidos são os da eleição de 2024 (Felipe Vasques AGIR, Badú MOBILIZA, Jacqueline Gouveia PT — ver partido atual no portal); o TSE não publica polígonos de bairros.
+
+## Leis sancionadas — Prefeitura, 2025–2026
+
+- **Fonte:** lista oficial de leis da Prefeitura de Juazeiro do Norte (https://www.juazeirodonorte.ce.gov.br/leis.php), exercícios 2025 e 2026; autoria extraída da linha de autoria no rodapé do PDF oficial de cada lei, transcrita verbatim em `autoria_pdf`.
+- **Cobertura (apuração de 11/12/2026):** 359 leis listadas (202 em 2025, 157 em 2026); 269 com ao menos um dos 21 vereadores atuais como autor, 10 de comissão ou Mesa Diretora, 9 com outro nome, 71 sem autoria no rodapé do PDF.
+- **Limites:** lei sem autoria no PDF é informação não localizada na fonte consultada (não se afirma que seja do Executivo); comissão/Mesa é autoria colegiada, não de vereador individual; subscritores são registrados à parte e nunca contados como autoria; coautoria conta 1 lei para cada vereador autor; o PDF não traz o número do PL de origem, portanto não se afirma ligação com um PL específico.
 
 ## Sincronização
 

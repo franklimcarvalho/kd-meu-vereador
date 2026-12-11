@@ -159,13 +159,13 @@ def test_dashboard_botoes_e_arquivos_oficiais():
     assert html.startswith("<!DOCTYPE html>")
     assert 'id="dashboard"' in html
     for rotulo in ("Vereadores", "Buscar matérias",
-                   "Comparar", "Mapa de votos por bairro",
+                   "Comparar", "Mapa de votos por bairro", "Leis sancionadas",
                    "Matérias mais recentes", "Últimas atualizações",
                    "Atualizar agora", "Como funciona?",
                    "Arquivos oficiais da Câmara", "Voltar ao dashboard"):
         assert rotulo in html, rotulo
     for tela in ("busca-vereadores,vereadores", "historico",
-                 "comparar", "mapa-votos", "atualizacoes", "como-funciona"):
+                 "comparar", "mapa-votos", "leis-sancionadas", "atualizacoes", "como-funciona"):
         assert f"mostrarTela('{tela}')" in html, tela
     for slug in ("parlamentares", "materias", "sessoes", "leis", "comissoes",
                  "diario-oficial", "dados-abertos"):
@@ -182,3 +182,84 @@ def test_dashboard_botoes_e_arquivos_oficiais():
                 "mostrarAbaPerfil('fez')", "abrirPerfil('${v.id}','fez')",
                 "O que ele fez — conforme os dados da Câmara Municipal"):
         assert aba in html, aba
+
+
+def test_leis_sancionadas_cobertura_359():
+    """Apuração de 11/12/2026: 359 leis da lista oficial da Prefeitura,
+    autoria no rodapé do PDF. 269 com vereador autor, 71 sem autoria no
+    PDF, 10 comissão/Mesa, 9 outro nome."""
+    leis = carregar("leis-sancionadas-2025-2026.json")
+    cobertura = leis["cobertura"]
+    assert cobertura["leis_listadas"] == 359
+    assert cobertura["por_ano"] == {"2025": 202, "2026": 157}
+    assert cobertura["por_classificacao"] == {
+        "vereador_atual": 269, "sem_autoria_no_pdf": 71,
+        "comissao_ou_mesa": 10, "outro_nome": 9,
+    }
+    assert len(leis["leis"]) == 359
+    from collections import Counter
+    contagem = Counter(l["classificacao"] for l in leis["leis"])
+    assert contagem == Counter(cobertura["por_classificacao"])
+    for lei in leis["leis"]:
+        assert lei["url_oficial"].startswith(
+            "https://www.juazeirodonorte.ce.gov.br/leis.php?id=")
+        # Só a Lei Municipal 6103/2026 não traz link de PDF na lista oficial.
+        if lei["url_pdf"]:
+            assert lei["url_pdf"].startswith(
+                "https://www.juazeirodonorte.ce.gov.br/arquivos/")
+        else:
+            assert (lei["numero"], lei["ano"]) == (6103, 2026)
+        if lei["classificacao"] == "sem_autoria_no_pdf":
+            assert not lei["autoria_pdf"] and not lei["vereadores"]
+        if lei["classificacao"] == "vereador_atual":
+            assert lei["vereadores"]
+
+
+def test_leis_sancionadas_contagens_por_vereador():
+    """Resumo por vereador confere com a lista de leis (coautoria conta 1
+    por autor; subscritor nunca conta) e com os 21 do portal."""
+    leis = carregar("leis-sancionadas-2025-2026.json")
+    vereadores = carregar("vereadores.json")
+    resumo = leis["resumo_por_vereador"]
+    assert set(resumo) == {v["nome_parlamentar"] for v in vereadores}
+    esperado = {
+        "Rita Monteiro": 48, "Raimundo Jr.": 31, "Pergentina Jardim": 30,
+        "Auricélia Bezerra": 26, "Felipe Vasques": 26,
+        "Jacqueline Gouveia": 25, "Vandinho Pereira": 25, "Badú": 24,
+        "William Bazilio": 21, "José Cleilson": 20, "Boaz David": 19,
+        "Vinícius Duarte": 19, "Alexandre Sobreira": 17, "Chagas Moura": 16,
+        "Barbosa Neto": 11, "Jullian de Cielio": 11, "Capitão Vieira": 8,
+        "Rafael Cearense": 8, "Lukão": 5, "Márcio Joias": 2,
+        "Cicinho Cabeleireiro": 0,
+    }
+    for nome, total in esperado.items():
+        r = resumo[nome]
+        assert r["total"] == total, nome
+        assert r["leis_2025"] + r["leis_2026"] == total, nome
+        assert len(r["leis"]) == total, nome
+        da_lista = [l for l in leis["leis"] if nome in l["vereadores"]]
+        assert len(da_lista) == total, nome
+        assert sum(1 for l in da_lista if l["ano"] == 2025) == r["leis_2025"]
+        assert sum(1 for l in da_lista if l["ano"] == 2026) == r["leis_2026"]
+        # Subscritor nunca vira autoria.
+        for lei in leis["leis"]:
+            if nome in lei["subscritores"]:
+                assert nome in lei["vereadores"] or lei not in da_lista
+
+
+def test_leis_sancionadas_no_index():
+    """Botão no dashboard, tela com busca/filtros, seção no perfil,
+    contagem nos cartões e no comparador; avisos de honestidade."""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "Leis sancionadas" in html
+    assert "359 leis apuradas" in html
+    assert "269 com vereador autor" in html
+    assert 'id="leis-sancionadas" class="tela" hidden' in html
+    for campo in ("busca-leis", "filtro-vereador-leis", "filtro-ano-leis",
+                  "filtro-classe-leis", "lista-leis", "renderLeis()",
+                  "Leis sancionadas como autor", "leis sancionadas como autor",
+                  "Subscritor não é autor", "sem autoria no PDF",
+                  "a cada 6 horas"):
+        assert campo in html, campo
+    assert "quarta e sexta" not in html
+    assert "O que meu vereador fez?" not in html
