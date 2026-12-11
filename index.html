@@ -23,9 +23,19 @@ header.hero p.sub{margin:6px 0 0;font-size:1.15rem}
 header.hero p.slogan{margin:10px 0 0;font-weight:700;color:var(--amarelo)}
 .barra-acessibilidade{background:var(--azul-escuro);color:#fff;padding:8px 12px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .barra-acessibilidade button{background:#fff;color:var(--azul-escuro);border:2px solid #fff;border-radius:8px;padding:8px 14px;font-size:1rem;cursor:pointer}
-nav.menu{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--azul-claro);display:flex;gap:8px;overflow-x:auto;padding:10px 12px}
-nav.menu a,nav.menu button{white-space:nowrap;background:var(--azul);color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:1rem;text-decoration:none;cursor:pointer;font-weight:600}
-nav.menu a.amarelo,nav.menu button.amarelo{background:var(--amarelo);color:#123F68}
+[hidden]{display:none!important}
+.dashboard-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:14px}
+.dash-btn{display:block;width:100%;text-align:left;border:0;border-radius:16px;padding:22px 18px;cursor:pointer;background:var(--azul);color:#fff;font-family:inherit;box-shadow:0 2px 6px rgba(18,63,104,.25)}
+.dash-btn strong{display:block;font-size:1.3rem;line-height:1.25;margin-bottom:6px}
+.dash-btn span{display:block;font-size:1rem;opacity:.92}
+.dash-btn.amarelo{background:var(--amarelo);color:#123F68}
+.dash-btn.verde{background:var(--verde);color:#fff}
+.dash-btn.escuro{background:var(--azul-escuro);color:#fff}
+.dash-btn.claro{background:#fff;color:var(--azul-escuro);border:3px solid var(--azul)}
+.arquivos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
+.arquivos-grid a{display:block;background:var(--cinza);border:2px solid var(--azul);color:var(--azul-escuro);border-radius:14px;padding:18px;font-weight:800;font-size:1.1rem;text-decoration:none;text-align:center}
+body.contraste .dash-btn.claro,body.contraste .arquivos-grid a{background:#111;color:#fff;border-color:#fff}
+button.voltar{background:#fff;color:var(--azul-escuro);border:3px solid var(--azul);border-radius:12px;padding:14px 20px;font-size:1.05rem;font-weight:800;cursor:pointer;margin-bottom:14px}
 main{max-width:1100px;margin:0 auto;padding:16px}
 section{background:#fff;border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 1px 4px rgba(18,63,104,.12)}
 h2{color:var(--azul-escuro);margin-top:0}
@@ -82,17 +92,35 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <p class="slogan">Acompanhe. Conheça. Fiscalize.</p>
   <p>Câmara Municipal de Juazeiro do Norte — CE &bull; 19ª Legislatura (2025–2028) &bull; 21 vereadores</p>
 </header>
-<nav class="menu" aria-label="Navegação principal">
-  <a href="#vereadores">VER TODOS OS VEREADORES</a>
-  <a href="#o-que-fez" class="amarelo">O QUE MEU VEREADOR FEZ?</a>
-  <a href="#historico">HISTÓRICO PARLAMENTAR</a>
-  <a href="#comparar">COMPARAR VEREADORES</a>
-  <a href="#mapa-votos" class="amarelo">MAPA DE VOTOS POR BAIRRO</a>
-  <a href="#atualizacoes">ÚLTIMAS ATUALIZAÇÕES</a>
-  <a href="#como-funciona">COMO FUNCIONA?</a>
-</nav>
 <main>
-<section aria-labelledby="t-busca">
+<section id="dashboard" aria-labelledby="t-dashboard">
+  <h2 id="t-dashboard">O que você quer consultar?</h2>
+  <p class="muted">Toque num botão para abrir o assunto. Atualização automática toda <strong>quarta e sexta-feira</strong>, conforme o portal oficial da Câmara Municipal.</p>
+  <div class="dashboard-grid">
+    <button class="dash-btn" type="button" onclick="mostrarTela('busca-vereadores,vereadores')"><strong>Vereadores</strong><span>Buscar pelo nome, filtrar por partido e ver os 21 cartões</span></button>
+    <button class="dash-btn amarelo" type="button" onclick="mostrarTela('o-que-fez')"><strong>O que meu vereador fez?</strong><span>Matérias apresentadas em 2025–2026, por tipo, no perfil de cada um</span></button>
+    <button class="dash-btn" type="button" onclick="mostrarTela('historico')"><strong>Buscar matérias</strong><span>Buscar no histórico por palavra, tipo ou autor</span></button>
+    <button class="dash-btn escuro" type="button" onclick="mostrarTela('comparar')"><strong>Comparar</strong><span>Comparar de 2 a 4 vereadores no mesmo período, sem ranking</span></button>
+    <button class="dash-btn verde" type="button" onclick="mostrarTela('mapa-votos')"><strong>Mapa de votos por bairro</strong><span>60.051 votos de 2024 em 34 bairros do local de votação</span></button>
+    <button class="dash-btn" type="button" onclick="mostrarTela('historico')"><strong>Matérias mais recentes</strong><span>As 40 matérias mais recentes do arquivo oficial</span></button>
+    <button class="dash-btn escuro" type="button" onclick="mostrarTela('atualizacoes')"><strong>Últimas atualizações</strong><span>Data da coleta e últimas atualizações do portal</span></button>
+    <button class="dash-btn claro" type="button" onclick="mostrarTela('atualizacoes')"><strong>Atualizar agora</strong><span>Ver a última sincronização — automática toda quarta e sexta</span></button>
+    <button class="dash-btn amarelo" type="button" onclick="mostrarTela('como-funciona')"><strong>Como funciona?</strong><span>Como usar e os limites dos dados, em linguagem simples</span></button>
+  </div>
+  <h3 style="margin-top:26px">Arquivos oficiais da Câmara</h3>
+  <p class="muted">Abrem direto no portal oficial camarajuazeiro.ce.gov.br, em nova aba.</p>
+  <div class="arquivos-grid">
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/parlamentares" target="_blank" rel="noopener">Parlamentares</a>
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Matérias</a>
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/sessoes" target="_blank" rel="noopener">Sessões</a>
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/leis" target="_blank" rel="noopener">Leis</a>
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/comissoes" target="_blank" rel="noopener">Comissões</a>
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/diario-oficial" target="_blank" rel="noopener">Diário Oficial</a>
+    <a href="https://camarajuazeiro.ce.gov.br/pagina/dados-abertos" target="_blank" rel="noopener">Dados Abertos</a>
+  </div>
+</section>
+<section id="busca-vereadores" class="tela" hidden aria-labelledby="t-busca">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-busca">Encontre seu vereador</h2>
   <label for="busca">Digite o nome do vereador</label>
   <input type="search" id="busca" placeholder="Ex.: Rita Monteiro" autocomplete="off">
@@ -115,19 +143,22 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <p class="muted">Os 620 são a soma dos 21 vereadores atuais em 2025–2026. Os 149 restantes em 2025–2026 são de outros autores no arquivo (Executivo, Mesa Diretora, comissões e ex-parlamentares). Por isso a comparação usa só 2025–2026: o arquivo também traz legislaturas anteriores.</p>
 </section>
 
-<section id="vereadores" aria-labelledby="t-vereadores">
+<section id="vereadores" class="tela" hidden aria-labelledby="t-vereadores">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-vereadores">Todos os vereadores</h2>
   <p id="contagem" class="muted"></p>
   <div class="grid" id="lista"></div>
 </section>
 
-<section id="o-que-fez" aria-labelledby="t-fez">
+<section id="o-que-fez" class="tela" hidden aria-labelledby="t-fez">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-fez">O que meu vereador fez?</h2>
-  <p>Escolha um vereador no cartão acima e toque em <strong>Ver perfil</strong>. O perfil mostra quantas matérias ele apresentou em 2025–2026, separadas por tipo, e as matérias recentes dele. <strong>Não mostramos aprovado, rejeitado ou arquivado</strong>, porque o arquivo oficial de Dados Abertos não informa isso (veja “Limites dos dados”).</p>
+  <p>Toque no botão <strong>Vereadores</strong> no dashboard, escolha um vereador no cartão e toque em <strong>Ver perfil</strong>. O perfil mostra quantas matérias ele apresentou em 2025–2026, separadas por tipo, e as matérias recentes dele. <strong>Não mostramos aprovado, rejeitado ou arquivado</strong>, porque o arquivo oficial de Dados Abertos não informa isso (veja “Limites dos dados”).</p>
   <div class="aviso"><strong>Atenção:</strong> uma indicação ou um requerimento é um pedido encaminhado — não é uma obra executada. Este app nunca atribui a execução de uma obra a um vereador só porque ele solicitou ou indicou.</div>
 </section>
 
-<section id="mapa-votos" aria-labelledby="t-mapa">
+<section id="mapa-votos" class="tela" hidden aria-labelledby="t-mapa">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-mapa">Mapa de votos por bairro — eleição de 2024</h2>
   <div class="aviso verde"><strong>Leia antes de concluir qualquer coisa:</strong> estes são os votos recebidos em <strong>locais de votação situados no bairro</strong> — ou seja, o bairro <strong>onde a pessoa votou</strong>, <strong>não</strong> o bairro onde ela mora. O TSE não publica o bairro de residência do eleitor. “Área Rural de Juazeiro do Norte” é um rótulo do TSE para os locais de votação dos sítios, não um bairro. O TSE também não publica os limites (polígonos) dos bairros, por isso a distribuição aparece em barras proporcionais, e não num mapa desenhado por bairro.</div>
   <p><strong>60.051 votos</strong> somados dos 21 vereadores eleitos, em <strong>34 bairros</strong> do local de votação — <strong>0 voto sem bairro mapeado</strong>. Votos nominais válidos do 1º turno de 06/10/2024, sem votos de legenda. Fonte: TSE — votação por seção × eleitorado por local de votação (ver <a href="data/votos-por-bairro-2024.json">data/votos-por-bairro-2024.json</a>).</p>
@@ -138,7 +169,8 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <p class="muted">Os partidos mostrados no mapa são os da eleição de 2024. Três vereadores mudaram de partido depois: Felipe Vasques (AGIR em 2024, PSDB hoje), Badú (MOBILIZA em 2024, PMN hoje) e Jacqueline Gouveia (PT em 2024, MDB hoje). O perfil de cada um mostra os dois partidos lado a lado.</p>
 </section>
 
-<section id="historico" aria-labelledby="t-hist">
+<section id="historico" class="tela" hidden aria-labelledby="t-hist">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-hist">Histórico parlamentar — matérias recentes</h2>
   <p class="muted">As 40 matérias mais recentes do arquivo oficial de Dados Abertos (até 02/12/2026). O arquivo traz título, tipo, número, exercício, data e autor — <strong>não traz ementa, bairro nem tema</strong>. Para a ementa e o PDF, confira no portal oficial.</p>
   <label for="busca-hist">Buscar no histórico (palavra, tipo ou autor)</label>
@@ -147,7 +179,8 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <p><a class="btn" href="https://camarajuazeiro.ce.gov.br/pagina/materias" target="_blank" rel="noopener">Conferir todas as matérias no portal oficial</a></p>
 </section>
 
-<section id="comparar" aria-labelledby="t-comp">
+<section id="comparar" class="tela" hidden aria-labelledby="t-comp">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-comp">Comparar vereadores</h2>
   <div class="aviso"><strong>Quantidade não é qualidade.</strong> Esta comparação mostra apenas quantas matérias cada um apresentou em 2025–2026, no mesmo período. Não há nota, ranking nem classificação de melhor ou pior vereador.</div>
   <p>Escolha de 2 a 4 vereadores:</p>
@@ -155,10 +188,12 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <div id="resultado-comparar"><p class="muted">Selecione de 2 a 4 vereadores para comparar.</p></div>
 </section>
 
-<section id="atualizacoes" aria-labelledby="t-atual">
+<section id="atualizacoes" class="tela" hidden aria-labelledby="t-atual">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-atual">Últimas atualizações</h2>
   <ul>
     <li><strong>Dados coletados em 09/12/2026</strong> do portal oficial da Câmara Municipal de Juazeiro do Norte.</li>
+    <li><strong>Atualização automática toda quarta e sexta-feira</strong>, conforme o portal oficial da Câmara Municipal. Esta versão do GitHub Pages é uma página estática: ela mostra os dados da última coleta registrada abaixo, e a data da coleta aparece sempre — nada é atualizado em silêncio nem inventado.</li>
     <li>Matérias no portal: última atualização 03/12/2026 às 18:48. Matéria mais recente no arquivo: Mensagem 234/2026, 02/12/2026 (Executivo); PL 463/2026, 02/12/2026 (Rita Monteiro); PL 462/2026, 02/12/2026 (Capitão Vieira).</li>
     <li>Leis municipais: última atualização 08/12/2026 às 15:54 (7.969 registros). Sessões: última atualização 12/11/2026 às 14:51 (1.991 registros). Diário Oficial: última atualização 04/12/2026 às 19:54 (90 registros).</li>
     <li><strong>Mapa de votos por bairro (eleição 2024) incluído em 09/12/2026:</strong> 60.051 votos dos 21 eleitos, por bairro do local de votação, fonte TSE (votação por seção × locais de votação), conferido 21 de 21 contra o arquivo nominal do TSE por zona.</li>
@@ -167,10 +202,12 @@ ul.recentes li{border-bottom:1px solid #d7e3ee;padding:10px 0}
   <p><a class="btn" href="data/sync-log.json">Ver registro da última sincronização (sync-log.json)</a></p>
 </section>
 
-<section id="como-funciona" aria-labelledby="t-como">
+<section id="como-funciona" class="tela" hidden aria-labelledby="t-como">
+  <button class="voltar" type="button" onclick="voltarDashboard()">← Voltar ao dashboard</button>
   <h2 id="t-como">Como funciona?</h2>
   <ol>
-    <li><strong>Busque</strong> o vereador pelo nome ou filtre por partido.</li>
+    <li><strong>Toque num botão do dashboard</strong> na tela inicial — cada botão abre o seu assunto, e o botão “Voltar ao dashboard” traz você de volta.</li>
+    <li><strong>Busque</strong> o vereador pelo nome ou filtre por partido, dentro do botão Vereadores.</li>
     <li><strong>Abra o perfil</strong> e veja as matérias dele em 2025–2026, por tipo, com link para o perfil oficial.</li>
     <li><strong>Compare</strong> de 2 a 4 vereadores no mesmo período, sem ranking.</li>
     <li><strong>Veja o mapa de votos</strong> por bairro do local de votação, por vereador ou por bairro.</li>
@@ -347,7 +384,19 @@ document.getElementById('filtro-partido').addEventListener('change', renderLista
 document.getElementById('busca-hist').addEventListener('input', renderHistorico);
 document.getElementById('btn-mesa').addEventListener('click', ()=>{soMesa=!soMesa;document.getElementById('btn-mesa').textContent=soMesa?'Mostrar todos':'Só Mesa Diretora';renderLista();});
 document.getElementById('btn-limpar').addEventListener('click', ()=>{document.getElementById('busca').value='';document.getElementById('filtro-partido').value='';soMesa=false;document.getElementById('btn-mesa').textContent='Só Mesa Diretora';renderLista();});
+function mostrarTela(ids){
+  document.getElementById('dashboard').hidden = true;
+  document.querySelectorAll('section.tela').forEach(s=>{s.hidden = true;});
+  ids.split(',').forEach(id=>{const el=document.getElementById(id.trim()); if(el) el.hidden=false;});
+  window.scrollTo(0,0);
+}
+function voltarDashboard(){
+  document.querySelectorAll('section.tela').forEach(s=>{s.hidden = true;});
+  document.getElementById('dashboard').hidden = false;
+  window.scrollTo(0,0);
+}
 renderLista(); renderHistorico(); renderComparar(); renderMapa();
+if(location.hash){const alvo=document.querySelector(location.hash); if(alvo && alvo.classList.contains('tela')) mostrarTela(alvo.id);}
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
 </script>
 </body>
