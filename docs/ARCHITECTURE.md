@@ -27,7 +27,7 @@ index.html (PWA, dados embutidos) ──► GitHub Pages
 
 | Componente | O quê | Tecnologia |
 |---|---|---|
-| Frontend | Página única responsiva e acessível; tela inicial só com botões de ação (dashboard), cada botão abre sua tela com “Voltar ao dashboard”; busca e lista dos 21 dentro do botão Vereadores; botões de Arquivos oficiais da Câmara abrem as URLs oficiais | HTML + CSS + JS, sem framework, sem CDN |
+| Frontend | Página única responsiva e acessível; tela inicial só com botões de ação (dashboard), cada botão abre sua tela com “Voltar ao dashboard”; busca e lista dos 21 dentro do botão Vereadores; perfil em abas (Tudo sobre / O que ele fez / Votos 2024), com botão “O que ele fez” em cada cartão abrindo direto essa aba — sem botão genérico disso no dashboard; botões de Arquivos oficiais da Câmara abrem as URLs oficiais | HTML + CSS + JS, sem framework, sem CDN |
 | PWA | Instalável, leitura offline | `manifest.webmanifest` + `sw.js` (cache de `index.html` e `data/*.json`) |
 | Dados | Os 21 vereadores, o resumo de matérias e os votos por bairro (TSE 2024) | JSON em `data/` + cópia embutida em `index.html` |
 | Coletor | Baixa/valida o export de Dados Abertos | Python 3, só biblioteca padrão |
