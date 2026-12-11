@@ -61,4 +61,4 @@ Como o site é estático, os dados são servidos como JSON:
 
 ## Sincronização
 
-Ver `collector/collect.py` e `.github/workflows/sync.yml`. O coletor aceita `--arquivo <json-do-export>` (fluxo manual, usado em 09/12/2026) ou a variável `KD_EXPORT_URL` (se a Câmara publicar o export num endereço fixo). Sem um dos dois, ele sai com erro e instruções — nunca inventa dados.
+Ver `collector/collect.py` e `.github/workflows/sync.yml`. A atualização automática é **toda quarta e sexta-feira** (~09:17 America/Fortaleza; no workflow, `cron: '17 12 * * 3,5'` em UTC), conforme o portal oficial da Câmara Municipal. Ressalva: o `sync.yml` atualizado para quarta/sexta precisa ser publicado manualmente pela interface web do GitHub — a automação não tem permissão para alterar workflows. O coletor aceita `--arquivo <json-do-export>` (fluxo manual, usado em 09/12/2026) ou a variável `KD_EXPORT_URL` (se a Câmara publicar o export num endereço fixo). Sem um dos dois, ele sai com erro e instruções — nunca inventa dados.
