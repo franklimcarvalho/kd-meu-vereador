@@ -10,13 +10,13 @@ Qualquer cidadão, mesmo sem conhecimentos políticos ou tecnológicos, pode enc
 
 ## O que tem aqui
 
-- **Tela inicial só com botões de ação (dashboard)**: Vereadores, O que meu vereador fez?, Buscar matérias, Comparar, Mapa de votos por bairro, Matérias mais recentes, Últimas atualizações, Atualizar agora e Como funciona? — cada botão abre o seu assunto, com “Voltar ao dashboard”. Abaixo, os botões de **Arquivos oficiais da Câmara** (Parlamentares, Matérias, Sessões, Leis, Comissões, Diário Oficial, Dados Abertos) abrem direto no portal oficial. A busca e a lista dos 21 ficam dentro do botão Vereadores.
+- **Tela inicial só com botões de ação (dashboard)**: Vereadores, Buscar matérias, Comparar, Mapa de votos por bairro, Matérias mais recentes, Últimas atualizações, Atualizar agora e Como funciona? — cada botão abre o seu assunto, com “Voltar ao dashboard”. Abaixo, os botões de **Arquivos oficiais da Câmara** (Parlamentares, Matérias, Sessões, Leis, Comissões, Diário Oficial, Dados Abertos) abrem direto no portal oficial. A busca e a lista dos 21 ficam dentro do botão Vereadores. Não há botão genérico “o que meu vereador fez” na frente: isso fica dentro do perfil de cada vereador (aba “O que ele fez”), e cada cartão tem um botão **O que ele fez** que abre o perfil direto nessa aba.
 - **21 vereadores** da legislatura atual, em cartões com nome, partido, cargo na Mesa Diretora (quando há), e-mail, telefone (quando publicado) e link do perfil oficial.
 - **Busca** por nome ou partido, filtro por partido e filtro “Só Mesa Diretora”.
-- **Perfil de cada vereador** com as matérias apresentadas em 2025–2026, separadas por tipo, e as matérias recentes dele.
+- **Perfil de cada vereador em três abas** — **Tudo sobre** (dados e contato), **O que ele fez** (total de matérias 2025–2026 por tipo, matérias recentes dele entre as 40 do arquivo, presença quando localizada, cargo na Mesa, busca no histórico já filtrada e links oficiais; comissões marcadas como informação não localizada neste projeto, por divergência no portal; sem afirmar aprovações nem leis sancionadas, que o arquivo oficial não informa) e **Votos 2024**.
 - **Histórico parlamentar**: as 40 matérias mais recentes do arquivo oficial, com busca por palavra, tipo ou autor.
 - **Comparador** de 2 a 4 vereadores, com tabela e gráfico — só com números do mesmo período (2025–2026), sem nota, sem ranking e sem classificar ninguém como melhor ou pior.
-- **Mapa de votos por bairro (eleição de 2024)**: 60.051 votos dos 21 eleitos, por bairro do local de votação, com modos por vereador e por bairro, e a seção “Votos por bairro — eleição de 2024” no perfil de cada vereador. Fonte: TSE (ver abaixo).
+- **Mapa de votos por bairro (eleição de 2024)**: 60.051 votos dos 21 eleitos, por bairro do local de votação, com modos por vereador e por bairro, e a aba “Votos 2024” no perfil de cada vereador. Fonte: TSE (ver abaixo).
 - **Últimas atualizações** e **Como funciona**, com os limites dos dados explicados em linguagem simples.
 - **Acompanhar**: dá para seguir um vereador; a escolha fica salva só neste aparelho (localStorage), não é enviada a ninguém.
 - **PWA**: pode ser instalado na tela inicial do celular e lido offline depois da primeira visita (Service Worker).
