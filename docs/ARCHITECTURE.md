@@ -31,7 +31,7 @@ index.html (PWA, dados embutidos) ──► GitHub Pages
 | PWA | Instalável, leitura offline | `manifest.webmanifest` + `sw.js` (cache de `index.html` e `data/*.json`) |
 | Dados | Os 21 vereadores, o resumo de matérias e os votos por bairro (TSE 2024) | JSON em `data/` + cópia embutida em `index.html` |
 | Coletor | Baixa/valida o export de Dados Abertos | Python 3, só biblioteca padrão |
-| Sincronização | Agendada | GitHub Actions (`.github/workflows/sync.yml`), toda quarta e sexta-feira (~09:17 America/Fortaleza) + manual — ver ressalva abaixo |
+| Sincronização | Agendada | GitHub Actions (`.github/workflows/sync.yml`), a cada 6 horas + manual — ver ressalva abaixo |
 
 ## Modelo de dados
 
@@ -79,7 +79,7 @@ Data/hora da última sincronização, fonte, totais e status.
 
 ## Sincronização
 
-- **Atualização automática toda quarta e sexta-feira**, conforme o portal oficial da Câmara Municipal: no app, pelo agendamento próprio dele (~09:17 America/Fortaleza); neste repositório, pela Action com `cron: '17 12 * * 3,5'` (12:17 UTC = 09:17 em Fortaleza). **Ressalva:** o `sync.yml` atualizado está no projeto local, mas publicá-lo no repositório exige a interface web do GitHub (a automação não tem permissão de workflow) — até essa publicação manual, o workflow no ar segue no agendamento antigo. E a Action só sincroniza sozinha se o export estiver acessível por URL (`KD_EXPORT_URL`); como hoje o export é manual, sem isso ela falha de forma visível, sem alterar dados. Ver `docs/API.md`.
+- **Atualização automática a cada 6 horas**, conforme o portal oficial da Câmara Municipal: no app, pelo agendamento próprio dele; neste repositório, pela Action com `cron: '0 */6 * * *'` (UTC). **Ressalva:** o `sync.yml` atualizado está no projeto local, mas publicá-lo no repositório exige a interface web do GitHub (a automação não tem permissão de workflow) — até essa publicação manual, o workflow no ar segue no agendamento antigo. E a Action só sincroniza sozinha se o export estiver acessível por URL (`KD_EXPORT_URL`); como hoje o export é manual, sem isso ela falha de forma visível, sem alterar dados. Ver `docs/API.md`.
 - Cada sincronização bem-sucedida atualiza `data/sync-log.json`, e a data aparece no app.
 
 ## Acessibilidade
