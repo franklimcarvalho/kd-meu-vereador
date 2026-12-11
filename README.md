@@ -10,6 +10,7 @@ Qualquer cidadão, mesmo sem conhecimentos políticos ou tecnológicos, pode enc
 
 ## O que tem aqui
 
+- **Tela inicial só com botões de ação (dashboard)**: Vereadores, O que meu vereador fez?, Buscar matérias, Comparar, Mapa de votos por bairro, Matérias mais recentes, Últimas atualizações, Atualizar agora e Como funciona? — cada botão abre o seu assunto, com “Voltar ao dashboard”. Abaixo, os botões de **Arquivos oficiais da Câmara** (Parlamentares, Matérias, Sessões, Leis, Comissões, Diário Oficial, Dados Abertos) abrem direto no portal oficial. A busca e a lista dos 21 ficam dentro do botão Vereadores.
 - **21 vereadores** da legislatura atual, em cartões com nome, partido, cargo na Mesa Diretora (quando há), e-mail, telefone (quando publicado) e link do perfil oficial.
 - **Busca** por nome ou partido, filtro por partido e filtro “Só Mesa Diretora”.
 - **Perfil de cada vereador** com as matérias apresentadas em 2025–2026, separadas por tipo, e as matérias recentes dele.
@@ -103,13 +104,13 @@ Ver `collector/collect.py` e `docs/ARCHITECTURE.md`.
 
 Resumo: o portal **não tem API pública documentada**. Os dados estruturados vêm do export de **Dados Abertos** (conjunto Legislativo / Matérias, em JSON), feito manualmente na página https://camarajuazeiro.ce.gov.br/pagina/dados-abertos. O coletor tenta baixar esse export; se não conseguir, **ele para com uma mensagem clara e instruções — nunca inventa dados**. Ele valida os totais (1.436 / 769 / 403 na coleta de 09/12/2026), regrava `data/materias-resumo.json` e registra a sincronização em `data/sync-log.json`.
 
-A sincronização proposta é via GitHub Actions (`.github/workflows/sync.yml`, semanal, com disparo manual). **Não existe sincronização automática de 6 em 6 horas só com GitHub Pages**: sem um servidor, a atualização depende da Action ou de uma coleta manual. O app sempre mostra a data da última coleta.
+A atualização automática é **toda quarta e sexta-feira** (por volta das 09:17, horário de Fortaleza), conforme o portal oficial da Câmara Municipal — no app, pelo agendamento próprio dele; neste repositório, pela GitHub Action (`.github/workflows/sync.yml`, com disparo manual). **Ressalva honesta:** o arquivo `sync.yml` atualizado para quarta/sexta está neste projeto, mas a publicação dele no repositório precisa ser feita manualmente pela interface web do GitHub (a automação não tem permissão para alterar workflows) — até lá, o workflow no ar continua no agendamento antigo. E sem `KD_EXPORT_URL` configurado, a Action falha de forma visível sem alterar dados: a coleta continua dependendo do export manual. O app sempre mostra a data da última coleta.
 
 ## Estrutura
 
 ```
 .
-├── index.html                  # PWA — página única com os dados embutidos
+├── index.html                  # PWA — dashboard de botões + telas, dados embutidos
 ├── manifest.webmanifest        # manifesto PWA
 ├── sw.js                       # Service Worker (leitura offline)
 ├── data/
@@ -122,7 +123,7 @@ A sincronização proposta é via GitHub Actions (`.github/workflows/sync.yml`, 
 │   ├── ARCHITECTURE.md
 │   └── API.md
 ├── tests/test_data.py           # testes dos dados (pytest)
-├── .github/workflows/sync.yml  # sincronização agendada
+├── .github/workflows/sync.yml  # sincronização agendada (quarta e sexta)
 ├── requirements.txt
 ├── .env.example
 └── LICENSE (MIT)
