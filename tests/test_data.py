@@ -152,17 +152,19 @@ def test_votos_exemplos_conferidos():
 
 def test_dashboard_botoes_e_arquivos_oficiais():
     """Frente só com botões de ação; cada botão abre sua tela; arquivos
-    oficiais abrem as URLs verbatim do portal. Atualização qua/sex."""
+    oficiais abrem as URLs verbatim do portal. Sem botão genérico
+    "o que meu vereador fez" no dashboard: isso é aba do perfil.
+    Atualização a cada 6 horas."""
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     assert html.startswith("<!DOCTYPE html>")
     assert 'id="dashboard"' in html
-    for rotulo in ("Vereadores", "O que meu vereador fez?", "Buscar matérias",
+    for rotulo in ("Vereadores", "Buscar matérias",
                    "Comparar", "Mapa de votos por bairro",
                    "Matérias mais recentes", "Últimas atualizações",
                    "Atualizar agora", "Como funciona?",
                    "Arquivos oficiais da Câmara", "Voltar ao dashboard"):
         assert rotulo in html, rotulo
-    for tela in ("busca-vereadores,vereadores", "o-que-fez", "historico",
+    for tela in ("busca-vereadores,vereadores", "historico",
                  "comparar", "mapa-votos", "atualizacoes", "como-funciona"):
         assert f"mostrarTela('{tela}')" in html, tela
     for slug in ("parlamentares", "materias", "sessoes", "leis", "comissoes",
@@ -173,3 +175,10 @@ def test_dashboard_botoes_e_arquivos_oficiais():
     assert 'id="busca-vereadores" class="tela" hidden' in html
     assert "a cada 6 horas" in html
     assert "quarta e sexta" not in html
+    # "O que ele fez" mora no perfil, não no dashboard.
+    assert "O que meu vereador fez?" not in html
+    assert "o-que-fez" not in html
+    for aba in ("Tudo sobre", "O que ele fez", "Votos 2024",
+                "mostrarAbaPerfil('fez')", "abrirPerfil('${v.id}','fez')",
+                "O que ele fez — conforme os dados da Câmara Municipal"):
+        assert aba in html, aba
