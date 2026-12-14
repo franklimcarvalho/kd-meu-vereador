@@ -98,16 +98,16 @@ def main():
     recentes = sorted(dados, key=lambda x: parse_data(x.get("Data", "")), reverse=True)[:40]
     status = collections.Counter(x.get("Status", "") for x in dados)
 
-    # Validação contra a coleta de referência (09/12/2026). Se os totais
+    # Validação contra a coleta de referência (14/12/2026). Se os totais
     # caírem muito, algo mudou no export — avisar, não esconder.
     if total < 1000:
-        print(f"Aviso: total no arquivo ({total}) bem abaixo da coleta de referência (1.436). "
+        print(f"Aviso: total no arquivo ({total}) bem abaixo da coleta de referência (1.444). "
               "Confira se o export veio completo antes de publicar.", file=sys.stderr)
 
     vereadores = json.loads((ROOT / "data" / "vereadores.json").read_text(encoding="utf-8"))
     soma_21 = sum(v["materias_2025_2026"] for v in vereadores)
     # Atenção: a soma por vereador em data/vereadores.json é da coleta de
-    # 09/12/2026. Ela só muda quando alguém revisar os perfis e o arquivo
+    # 14/12/2026. Ela só muda quando alguém revisar os perfis e o arquivo
     # de Dados Abertos e atualizar vereadores.json + testes. Este coletor
     # NÃO recalcula a contagem por vereador a partir dos nomes de autor,
     # porque o nome de autor no arquivo nem sempre é o nome parlamentar.

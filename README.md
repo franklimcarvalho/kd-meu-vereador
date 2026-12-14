@@ -22,12 +22,12 @@ Qualquer cidadão, mesmo sem conhecimentos políticos ou tecnológicos, pode enc
 - **Acompanhar**: dá para seguir um vereador; a escolha fica salva só neste aparelho (localStorage), não é enviada a ninguém.
 - **PWA**: pode ser instalado na tela inicial do celular e lido offline depois da primeira visita (Service Worker).
 
-## Fontes oficiais (todas verificadas ao vivo em 09/12/2026)
+## Fontes oficiais
 
-| O quê | Onde | Situação em 09/12/2026 |
+| O quê | Onde | Situação na última verificação |
 |---|---|---|
 | Parlamentares (21) | https://camarajuazeiro.ce.gov.br/pagina/parlamentares | 19ª Legislatura 2025–2028 |
-| Matérias | https://camarajuazeiro.ce.gov.br/pagina/materias | 1.436 registros; última atualização 03/12/2026 18:48 |
+| Matérias | https://camarajuazeiro.ce.gov.br/pagina/materias | 1.444 registros; última atualização no portal 14/12/2026 13:44; coleta 14/12/2026 |
 | Sessões | https://camarajuazeiro.ce.gov.br/pagina/sessoes | 1.991 registros; última atualização 12/11/2026 14:51 |
 | Leis municipais | https://camarajuazeiro.ce.gov.br/pagina/leis | 7.969 registros; última atualização 08/12/2026 15:54 |
 | Diário Oficial | https://camarajuazeiro.ce.gov.br/pagina/diario-oficial | 90 registros; última atualização 04/12/2026 19:54 |
@@ -54,19 +54,19 @@ Câmara Municipal de Juazeiro do Norte — CNPJ 05.466.164/0001-22 — Rua Manoe
 - Leis sancionadas por vereador (2025–2026): Rita Monteiro 48; Raimundo Jr. 31; Pergentina Jardim 30; Auricélia Bezerra 26; Felipe Vasques 26; Jacqueline Gouveia 25; Vandinho Pereira 25; Badú 24; William Bazilio 21; José Cleilson 20; Boaz David 19; Vinícius Duarte 19; Alexandre Sobreira 17; Chagas Moura 16; Barbosa Neto 11; Jullian de Cielio 11; Capitão Vieira 8; Rafael Cearense 8; Lukão 5; Márcio Joias 2; Cicinho Cabeleireiro 0.
 - Dados completos em `data/leis-sancionadas-2025-2026.json` (com ementa, autoria transcrita do rodapé, classificação e links oficiais/PDF de cada lei).
 
-## Números (coletados em 09/12/2026)
+## Números (coletados em 14/12/2026)
 
-- **1.436 matérias** no arquivo de Dados Abertos (conjunto Legislativo / Matérias).
-- Por exercício: 2026: **403**; 2025: **366**; 2024: 243; 2023: 413; 2022: 10; 2021: 1.
-- **769 matérias em 2025–2026** no arquivo.
-- **620 matérias em 2025–2026 somando os 21 vereadores atuais.** Os 149 restantes são de outros autores no arquivo (Executivo, Mesa Diretora, comissões e ex-parlamentares) — por isso a comparação usa só 2025–2026 e só os 21 atuais.
-- Matérias em 2025–2026 por vereador: Rita Monteiro 126; Auricélia Bezerra 61; Pergentina Jardim 45; Felipe Vasques 41; Raimundo Jr. 41; Boaz David 39; William Bazilio 35; Jacqueline Gouveia 34; Vinícius Duarte 31; José Cleilson 27; Vandinho Pereira 24; Rafael Cearense 23; Barbosa Neto 18; Badú 18; Alexandre Sobreira 16; Jullian de Cielio 14; Capitão Vieira 10; Lukão 8; Chagas Moura 7; Cicinho Cabeleireiro 1; Márcio Joias 1.
+- **1.444 matérias** no arquivo de Dados Abertos (conjunto Legislativo / Matérias).
+- Por exercício: 2026: **411**; 2025: **366**; 2024: 243; 2023: 413; 2022: 10; 2021: 1.
+- **777 matérias em 2025–2026** no arquivo.
+- **628 matérias em 2025–2026 somando os 21 vereadores atuais.** Os 149 restantes são de outros autores no arquivo (Executivo, Mesa Diretora, comissões e ex-parlamentares) — por isso a comparação usa só 2025–2026 e só os 21 atuais.
+- Matérias em 2025–2026 por vereador: Rita Monteiro 128; Auricélia Bezerra 61; Pergentina Jardim 45; Felipe Vasques 41; Raimundo Jr. 41; Boaz David 39; William Bazilio 35; Jacqueline Gouveia 35; Vinícius Duarte 33; José Cleilson 27; Vandinho Pereira 25; Rafael Cearense 23; Barbosa Neto 18; Badú 18; Alexandre Sobreira 16; Jullian de Cielio 14; Capitão Vieira 10; Lukão 10; Chagas Moura 7; Cicinho Cabeleireiro 1; Márcio Joias 1.
 - O arquivo **não** traz ementa, texto, bairro, tema nem link do PDF. A ementa e o PDF estão no detalhe de cada matéria no portal oficial.
 
 ## Limites honestos — o que este projeto NÃO afirma
 
 - **Votações nominais:** o portal não publica registro de voto individual. Onde não há dado, o app mostra “Informação não localizada na fonte consultada”.
-- **Aprovado / rejeitado / arquivado:** 1.286 de 1.436 registros têm o campo `Status` vazio; 148 estão `em_tramitacao` e 2 como `proposta`. Não dá para afirmar o resultado a partir desse arquivo, e este projeto não afirma.
+- **Aprovado / rejeitado / arquivado:** 1.286 de 1.444 registros têm o campo `Status` vazio; 156 estão `em_tramitacao` e 2 como `proposta`. Não dá para afirmar o resultado a partir desse arquivo, e este projeto não afirma.
 - **Presença em sessões:** só foi confirmada individualmente a de Felipe Vasques — 141 de 177 sessões (80%), no perfil oficial. Para os outros 20, informação não localizada na fonte consultada.
 - **Fotos:** os cartões usam iniciais. A foto oficial está no perfil de cada vereador no portal.
 - **Comissões:** há divergência entre a página de Comissões e a aba Comissões dos perfis (Vinícius Duarte, Raimundo Jr. e Jullian de Cielio aparecem como presidentes na página e como membros nos perfis; a Comissão de Saúde lista como presidente Dr. Saulo Santana, que não está entre os 21 atuais). Por isso o app não afirma presidência de comissão como certa.
@@ -111,7 +111,7 @@ git push -u origin main
 
 Ver `collector/collect.py` e `docs/ARCHITECTURE.md`.
 
-Resumo: o portal **não tem API pública documentada**. Os dados estruturados vêm do export de **Dados Abertos** (conjunto Legislativo / Matérias, em JSON), feito manualmente na página https://camarajuazeiro.ce.gov.br/pagina/dados-abertos. O coletor tenta baixar esse export; se não conseguir, **ele para com uma mensagem clara e instruções — nunca inventa dados**. Ele valida os totais (1.436 / 769 / 403 na coleta de 09/12/2026), regrava `data/materias-resumo.json` e registra a sincronização em `data/sync-log.json`.
+Resumo: o portal **não tem API pública documentada**. Os dados estruturados vêm do export de **Dados Abertos** (conjunto Legislativo / Matérias, em JSON), feito manualmente na página https://camarajuazeiro.ce.gov.br/pagina/dados-abertos. O coletor tenta baixar esse export; se não conseguir, **ele para com uma mensagem clara e instruções — nunca inventa dados**. Ele valida os totais (1.444 / 777 / 411 na coleta de 14/12/2026), regrava `data/materias-resumo.json` e registra a sincronização em `data/sync-log.json`.
 
 A atualização automática é **a cada 6 horas**, conforme o portal oficial da Câmara Municipal — no app, pelo agendamento próprio dele; neste repositório, pela GitHub Action (`.github/workflows/sync.yml`, com disparo manual). **Ressalva honesta:** o arquivo `sync.yml` atualizado para rodar a cada 6 horas está neste projeto, mas a publicação dele no repositório precisa ser feita manualmente pela interface web do GitHub (a automação não tem permissão para alterar workflows) — até lá, o workflow no ar continua no agendamento antigo. E sem `KD_EXPORT_URL` configurado, a Action falha de forma visível sem alterar dados: a coleta continua dependendo do export manual. O app sempre mostra a data da última coleta.
 
@@ -146,7 +146,7 @@ pip install pytest
 python3 -m pytest tests/ -v
 ```
 
-Os testes conferem: 21 vereadores, UUIDs únicos, soma das matérias 2025–2026 dos 21 = **620**, perfis oficiais no domínio correto e totais do arquivo (1.436 / 769 / 403); os votos por bairro do TSE: 21 vereadores, soma por vereador = total oficial, total geral **60.051**, **34 bairros**, 0 voto sem bairro; e as leis sancionadas: **359** leis, cobertura **269/71/10/9**, contagens por vereador conferidas contra a lista de leis e botão/tela de leis no dashboard.
+Os testes conferem: 21 vereadores, UUIDs únicos, soma das matérias 2025–2026 dos 21 = **628**, perfis oficiais no domínio correto e totais do arquivo (1.444 / 777 / 411); os votos por bairro do TSE: 21 vereadores, soma por vereador = total oficial, total geral **60.051**, **34 bairros**, 0 voto sem bairro; e as leis sancionadas: **359** leis, cobertura **269/71/10/9**, contagens por vereador conferidas contra a lista de leis e botão/tela de leis no dashboard.
 
 ## Privacidade (LGPD)
 

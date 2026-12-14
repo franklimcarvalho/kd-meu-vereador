@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Testes dos dados do KD MEU VEREADOR (pytest).
 
-Os números aqui são da coleta verificada de 09/12/2026 no portal oficial
+Os números aqui são da coleta verificada de 14/12/2026 no portal oficial
 da Câmara Municipal de Juazeiro do Norte. Se o portal mudar, atualize
 data/vereadores.json, data/materias-resumo.json e estes testes juntos —
 nunca só um deles.
@@ -44,16 +44,16 @@ def test_campos_obrigatorios():
                       "materias_2025_2026", "fonte", "coletado_em"):
             assert v.get(campo) not in (None, ""), (v["nome_parlamentar"], campo)
         assert v["legislatura"] == "19ª (2025-2028)"
-        assert v["coletado_em"] == "2026-12-09"
+        assert v["coletado_em"] == "2026-12-14"
 
 
 def test_soma_materias_2025_2026_dos_21():
     """A soma é calculada a partir dos dados — não é um número decorado.
-    Em 09/12/2026 ela é 620 (o total 2025-2026 no arquivo é 769; a
+    Em 14/12/2026 ela é 628 (o total 2025-2026 no arquivo é 777; a
     diferença, 149, é de outros autores: Executivo, Mesa, comissões etc.)."""
     vereadores = carregar("vereadores.json")
     soma = sum(v["materias_2025_2026"] for v in vereadores)
-    assert soma == 620, soma
+    assert soma == 628, soma
     # A soma por tipo de cada vereador tem que fechar com o total dele.
     for v in vereadores:
         assert sum(v["materias_por_tipo_2025_2026"].values()) == v["materias_2025_2026"]
@@ -71,13 +71,15 @@ def test_mesa_diretora_tem_5():
 
 def test_totais_materias_resumo():
     resumo = carregar("materias-resumo.json")
-    assert resumo["total_no_arquivo"] == 1436
-    assert resumo["total_2025_2026"] == 769
-    assert resumo["total_2026"] == 403
+    assert resumo["total_no_arquivo"] == 1444
+    assert resumo["total_2025_2026"] == 777
+    assert resumo["total_2026"] == 411
     assert resumo["total_2025"] == 366
-    assert resumo["soma_vereadores_atuais_2025_2026"] == 620
+    assert resumo["soma_vereadores_atuais_2025_2026"] == 628
     assert resumo["diferenca_2025_2026_outros_autores"] == 149
     assert len(resumo["recentes_40"]) == 40
+    assert resumo["recentes_40"][0]["Titulo"] == "Projeto de Lei: 469/2026"
+    assert resumo["recentes_40"][0]["Autor"] == "VINÍCIUS DUARTE"
 
 
 def test_resumo_por_vereador_confere_com_vereadores():
@@ -89,7 +91,8 @@ def test_resumo_por_vereador_confere_com_vereadores():
 
 def test_sync_log():
     log = carregar("sync-log.json")
-    assert log["total_materias_no_arquivo"] == 1436
+    assert log["total_materias_no_arquivo"] == 1444
+    assert log["total_2025_2026"] == 777
     assert log["vereadores"] == 21
     assert log["status"] == "ok"
 
@@ -174,6 +177,8 @@ def test_dashboard_botoes_e_arquivos_oficiais():
     assert 'id="vereadores" class="tela" hidden' in html
     assert 'id="busca-vereadores" class="tela" hidden' in html
     assert "a cada 6 horas" in html
+    assert "1.444" in html
+    assert "Projeto de Lei: 469/2026" in html
     assert "quarta e sexta" not in html
     # "O que ele fez" mora no perfil, não no dashboard.
     assert "O que meu vereador fez?" not in html

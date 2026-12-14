@@ -1,27 +1,27 @@
 {
-  "fonte": "Dados Abertos da Câmara Municipal de Juazeiro do Norte - conjunto Legislativo / Matérias, baixado em 09/12/2026 de https://camarajuazeiro.ce.gov.br/pagina/dados-abertos",
-  "coletado_em": "2026-12-09",
-  "total_no_arquivo": 1436,
-  "total_2025_2026": 769,
-  "total_2026": 403,
+  "fonte": "Dados Abertos da Câmara Municipal de Juazeiro do Norte - conjunto Legislativo / Matérias, baixado em 14/12/2026 de https://camarajuazeiro.ce.gov.br/pagina/dados-abertos",
+  "coletado_em": "2026-12-14",
+  "total_no_arquivo": 1444,
+  "total_2025_2026": 777,
+  "total_2026": 411,
   "total_2025": 366,
-  "soma_vereadores_atuais_2025_2026": 620,
+  "soma_vereadores_atuais_2025_2026": 628,
   "diferenca_2025_2026_outros_autores": 149,
-  "nota_diferenca": "A soma dos 21 vereadores atuais em 2025-2026 é 620. Os 149 restantes em 2025-2026 são de outros autores no arquivo (EXECUTIVO, MESA DIRETORA, comissões, ex-parlamentares). Não somar os totais de legislaturas anteriores ao comparar os atuais.",
+  "nota_diferenca": "A soma dos 21 vereadores atuais em 2025-2026 é 628. Os 149 restantes em 2025-2026 são de outros autores no arquivo (EXECUTIVO, MESA DIRETORA, comissões, ex-parlamentares). Não somar os totais de legislaturas anteriores ao comparar os atuais.",
   "por_exercicio": {
     "2021": 1,
     "2022": 10,
     "2023": 413,
     "2024": 243,
     "2025": 366,
-    "2026": 403
+    "2026": 411
   },
   "por_tipo": {
     "Ato da Mesa": 1,
     "Emenda": 2,
     "Emenda Aditiva": 2,
     "Emenda Modificativa": 4,
-    "Emenda Substitutiva": 1,
+    "Emenda Substitutiva": 2,
     "Indicação": 2,
     "MOÇÃO DE RECONHECIMENTO E AGREDECIMENTO": 1,
     "Mensagem": 58,
@@ -31,8 +31,8 @@
     "Projeto de Decreto Legislativo": 3,
     "Projeto de Emenda Modificativa": 1,
     "Projeto de Emenda a Lei Orgânica": 3,
-    "Projeto de Indicação": 124,
-    "Projeto de Lei": 183,
+    "Projeto de Indicação": 125,
+    "Projeto de Lei": 189,
     "Projeto de Lei - Executivo": 60,
     "Projeto de Lei - Legislativo": 312,
     "Projeto de Lei Complementar": 13,
@@ -45,14 +45,14 @@
   },
   "por_status": {
     "vazio": 1286,
-    "em_tramitacao": 148,
+    "em_tramitacao": 156,
     "proposta": 2
   },
-  "nota_status": "1.286 de 1.436 registros têm Status vazio; 148 estão em_tramitacao e 2 como proposta. Este arquivo NÃO informa aprovado, rejeitado ou arquivado.",
+  "nota_status": "1.286 de 1.444 registros têm Status vazio; 156 estão em_tramitacao e 2 como proposta. Este arquivo NÃO informa aprovado, rejeitado ou arquivado.",
   "materias_por_vereador_2025_2026": {
     "Felipe Vasques": 41,
     "Pergentina Jardim": 45,
-    "Vinícius Duarte": 31,
+    "Vinícius Duarte": 33,
     "Barbosa Neto": 18,
     "Badú": 18,
     "Alexandre Sobreira": 16,
@@ -61,18 +61,90 @@
     "Capitão Vieira": 10,
     "Chagas Moura": 7,
     "Cicinho Cabeleireiro": 1,
-    "Jacqueline Gouveia": 34,
+    "Jacqueline Gouveia": 35,
     "José Cleilson": 27,
     "Jullian de Cielio": 14,
-    "Lukão": 8,
+    "Lukão": 10,
     "Márcio Joias": 1,
     "Rafael Cearense": 23,
     "Raimundo Jr.": 41,
-    "Rita Monteiro": 126,
-    "Vandinho Pereira": 24,
+    "Rita Monteiro": 128,
+    "Vandinho Pereira": 25,
     "William Bazilio": 35
   },
   "recentes_40": [
+    {
+      "Titulo": "Projeto de Lei: 469/2026",
+      "Tipo": "Projeto de Lei",
+      "Numero": 469,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "VINÍCIUS DUARTE",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Projeto de Lei: 468/2026",
+      "Tipo": "Projeto de Lei",
+      "Numero": 468,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "VINÍCIUS DUARTE",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Projeto de Lei: 467/2026",
+      "Tipo": "Projeto de Lei",
+      "Numero": 467,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "VANDINHO PEREIRA",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Projeto de Lei: 466/2026",
+      "Tipo": "Projeto de Lei",
+      "Numero": 466,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "RITA MONTEIRO",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Projeto de Lei: 465/2026",
+      "Tipo": "Projeto de Lei",
+      "Numero": 465,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "LUKÃO",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Projeto de Lei: 464/2026",
+      "Tipo": "Projeto de Lei",
+      "Numero": 464,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "JACQUELINE GOUVEIA",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Emenda Substitutiva: 01/2026",
+      "Tipo": "Emenda Substitutiva",
+      "Numero": 1,
+      "Exercicio": 2026,
+      "Data": "09/12/2026",
+      "Autor": "LUKÃO",
+      "Status": "em_tramitacao"
+    },
+    {
+      "Titulo": "Projeto de Indicação: 97/2026",
+      "Tipo": "Projeto de Indicação",
+      "Numero": 97,
+      "Exercicio": 2026,
+      "Data": "07/12/2026",
+      "Autor": "RITA MONTEIRO",
+      "Status": "em_tramitacao"
+    },
     {
       "Titulo": "Mensagem: 234/2026",
       "Tipo": "Mensagem",
@@ -359,78 +431,6 @@
       "Exercicio": 2026,
       "Data": "04/11/2026",
       "Autor": "AURICÉLIA BEZERRA",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei Ordinária: 448/2026",
-      "Tipo": "Projeto de Lei Ordinária",
-      "Numero": 448,
-      "Exercicio": 2026,
-      "Data": "04/11/2026",
-      "Autor": "VINÍCIUS DUARTE",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Veto: 57/2026",
-      "Tipo": "Veto",
-      "Numero": 57,
-      "Exercicio": 2026,
-      "Data": "28/10/2026",
-      "Autor": "EXECUTIVO",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Mensagem: 229/2026",
-      "Tipo": "Mensagem",
-      "Numero": 229,
-      "Exercicio": 2026,
-      "Data": "28/10/2026",
-      "Autor": "EXECUTIVO",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei: 228/2026",
-      "Tipo": "Projeto de Lei",
-      "Numero": 228,
-      "Exercicio": 2026,
-      "Data": "26/10/2026",
-      "Autor": "EXECUTIVO",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei: 443/2026",
-      "Tipo": "Projeto de Lei",
-      "Numero": 443,
-      "Exercicio": 2026,
-      "Data": "26/10/2026",
-      "Autor": "RAIMUNDO JR",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei Ordinária: 439/2026",
-      "Tipo": "Projeto de Lei Ordinária",
-      "Numero": 439,
-      "Exercicio": 2026,
-      "Data": "26/10/2026",
-      "Autor": "RITA MONTEIRO",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei: 440/2026",
-      "Tipo": "Projeto de Lei",
-      "Numero": 440,
-      "Exercicio": 2026,
-      "Data": "26/10/2026",
-      "Autor": "RAIMUNDO JR",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei: 441/2026",
-      "Tipo": "Projeto de Lei",
-      "Numero": 441,
-      "Exercicio": 2026,
-      "Data": "26/10/2026",
-      "Autor": "RAIMUNDO JR",
       "Status": "em_tramitacao"
     }
   ]

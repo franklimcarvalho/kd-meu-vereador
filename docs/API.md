@@ -8,11 +8,11 @@ O portal da Câmara Municipal de Juazeiro do Norte (SC.Portal, da Sistemas Confi
 
 Base: `https://camarajuazeiro.ce.gov.br`
 
-| Recurso | URL | O que tem | Situação em 09/12/2026 |
+| Recurso | URL | O que tem | Situação na última verificação |
 |---|---|---|---|
 | Parlamentares | `/pagina/parlamentares` | Os 21 vereadores, Mesa Diretora, perfil individual (foto, biografia, e-mail, abas Comissões / Matérias / Sessões) | 19ª Legislatura 2025–2028 |
 | Perfil de um vereador | `/pagina/parlamentares/<uuid>` | Perfil individual; ex.: Felipe Vasques `/pagina/parlamentares/760fda4c-402a-4f32-91aa-dc194703ced9` | Verificado |
-| Matérias | `/pagina/materias` | 1.436 registros, busca por palavra/data/número/autor, 26 tipos, detalhe com ementa e anexo em PDF | Últ. atualização 03/12/2026 18:48 |
+| Matérias | `/pagina/materias` | 1.444 registros, busca por palavra/data/número/autor, 26 tipos, detalhe com ementa e anexo em PDF | Últ. atualização 14/12/2026 13:44; coleta 14/12/2026 |
 | Sessões | `/pagina/sessoes` | 1.991 registros, filtros por legislatura (17, 18, 19); detalhe com lista de presença e PDFs de ata e pauta | Últ. atualização 12/11/2026 14:51 |
 | Leis municipais | `/pagina/leis` | 7.969 registros | Últ. atualização 08/12/2026 15:54 |
 | Comissões | `/pagina/comissoes` | 8 comissões permanentes | Últ. atualização 29/07/2026 — com divergências, ver README |
@@ -26,10 +26,10 @@ Base: `https://camarajuazeiro.ce.gov.br`
 ## Conjunto de Dados Abertos usado
 
 - **Conjunto:** Legislativo — Matérias
-- **Formato do export:** JSON (300 KB na coleta de 09/12/2026)
+- **Formato do export:** JSON (coleta de 14/12/2026)
 - **Campos:** `Titulo`, `Tipo`, `Numero`, `Exercicio`, `Data`, `Autor`, `Status`
-- **Totais na coleta:** 1.436 registros; 2026: 403; 2025: 366; 2025–2026: 769
-- **Status:** 1.286 vazios, 148 `em_tramitacao`, 2 `proposta`
+- **Totais na coleta:** 1.444 registros; 2026: 411; 2025: 366; 2025–2026: 777
+- **Status:** 1.286 vazios, 156 `em_tramitacao`, 2 `proposta`
 
 Não há conjunto de Parlamentares/Vereadores nos Dados Abertos — por isso a lista de vereadores é mantida manualmente em `data/vereadores.json`, sempre com link para o perfil oficial.
 
