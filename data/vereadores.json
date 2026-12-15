@@ -20,7 +20,7 @@
     },
     "presenca_verificada": "141 de 177 sessões (80%)",
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "4552f21f-a10d-43dc-b049-f0ba2a280ff6",
@@ -44,7 +44,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "e9bf10b0-210b-439b-a332-925750a908fe",
@@ -68,7 +68,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "7b688143-0a5c-4159-8be3-8f6d298a79f7",
@@ -89,7 +89,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "1c9097dd-6faf-4314-9aac-cb76f4ce2331",
@@ -111,7 +111,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "3f61918a-34e7-4c87-acee-b33b3f376dbd",
@@ -133,7 +133,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "d7545973-1b2e-45ad-b157-4501166a9495",
@@ -158,7 +158,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "99f1a36e-23ef-4de8-aaf9-0b19113a91ec",
@@ -171,9 +171,9 @@
     "telefone": null,
     "perfil_oficial": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares/99f1a36e-23ef-4de8-aaf9-0b19113a91ec",
     "legislatura": "19ª (2025-2028)",
-    "materias_2025_2026": 39,
+    "materias_2025_2026": 40,
     "materias_por_tipo_2025_2026": {
-      "Projeto de Indicação": 4,
+      "Projeto de Indicação": 5,
       "Projeto de Lei - Legislativo": 11,
       "Projeto de Lei Complementar": 2,
       "Projeto de Lei Ordinária": 17,
@@ -181,7 +181,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "497dcfc8-c63d-4655-9b5b-d154fc12c351",
@@ -205,7 +205,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "461c2d80-a5b8-448a-ac04-f1cbf423208d",
@@ -225,7 +225,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "5e7c7221-8f04-40f7-85b6-d4600a9a2dec",
@@ -244,7 +244,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "746476fa-b044-4181-b63f-d4bd6c3be4bb",
@@ -267,7 +267,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "83e4adf3-81c6-4587-b324-93f77bc3b8de",
@@ -290,7 +290,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "5d6a45de-b7cf-44bd-9ea6-f9e0cf946a5e",
@@ -312,7 +312,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "2f39f10d-5357-40f0-8213-142006326a5a",
@@ -337,7 +337,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "22f8dc04-7237-47dd-9b19-74977438e1d2",
@@ -356,7 +356,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "19067b54-7a36-48a3-aa43-46b109b1950a",
@@ -378,7 +378,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "38319c07-e402-4f5a-bd7a-bac6b6f651cd",
@@ -401,7 +401,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "012f9c53-d327-4f76-8958-1f7a02811fb0",
@@ -426,7 +426,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "b149a305-5113-4780-aaee-3d86067975bc",
@@ -448,7 +448,7 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   },
   {
     "id": "e2ac6171-af9b-4c0b-b6e9-82b9e49e8d3a",
@@ -471,6 +471,6 @@
     },
     "presenca_verificada": null,
     "fonte": "https://camarajuazeiro.ce.gov.br/pagina/parlamentares",
-    "coletado_em": "2026-12-14"
+    "coletado_em": "2026-12-15"
   }
 ]

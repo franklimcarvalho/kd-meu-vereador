@@ -1,20 +1,20 @@
 {
-  "fonte": "Dados Abertos da Câmara Municipal de Juazeiro do Norte - conjunto Legislativo / Matérias, baixado em 14/12/2026 de https://camarajuazeiro.ce.gov.br/pagina/dados-abertos",
-  "coletado_em": "2026-12-14",
-  "total_no_arquivo": 1444,
-  "total_2025_2026": 777,
-  "total_2026": 411,
+  "fonte": "Dados Abertos da Câmara Municipal de Juazeiro do Norte - conjunto Legislativo / Matérias, conferido em 15/12/2026 (portal atualizado em 15/12/2026 16:52) em https://camarajuazeiro.ce.gov.br/pagina/dados-abertos",
+  "coletado_em": "2026-12-15",
+  "total_no_arquivo": 1445,
+  "total_2025_2026": 778,
+  "total_2026": 412,
   "total_2025": 366,
-  "soma_vereadores_atuais_2025_2026": 628,
+  "soma_vereadores_atuais_2025_2026": 629,
   "diferenca_2025_2026_outros_autores": 149,
-  "nota_diferenca": "A soma dos 21 vereadores atuais em 2025-2026 é 628. Os 149 restantes em 2025-2026 são de outros autores no arquivo (EXECUTIVO, MESA DIRETORA, comissões, ex-parlamentares). Não somar os totais de legislaturas anteriores ao comparar os atuais.",
+  "nota_diferenca": "A soma dos 21 vereadores atuais em 2025-2026 é 629. Os 149 restantes em 2025-2026 são de outros autores no arquivo (EXECUTIVO, MESA DIRETORA, comissões, ex-parlamentares). Não somar os totais de legislaturas anteriores ao comparar os atuais.",
   "por_exercicio": {
     "2021": 1,
     "2022": 10,
     "2023": 413,
     "2024": 243,
     "2025": 366,
-    "2026": 411
+    "2026": 412
   },
   "por_tipo": {
     "Ato da Mesa": 1,
@@ -31,7 +31,7 @@
     "Projeto de Decreto Legislativo": 3,
     "Projeto de Emenda Modificativa": 1,
     "Projeto de Emenda a Lei Orgânica": 3,
-    "Projeto de Indicação": 125,
+    "Projeto de Indicação": 126,
     "Projeto de Lei": 189,
     "Projeto de Lei - Executivo": 60,
     "Projeto de Lei - Legislativo": 312,
@@ -45,10 +45,10 @@
   },
   "por_status": {
     "vazio": 1286,
-    "em_tramitacao": 156,
+    "em_tramitacao": 157,
     "proposta": 2
   },
-  "nota_status": "1.286 de 1.444 registros têm Status vazio; 156 estão em_tramitacao e 2 como proposta. Este arquivo NÃO informa aprovado, rejeitado ou arquivado.",
+  "nota_status": "1.286 de 1.445 registros têm Status vazio; 157 estão em_tramitacao e 2 como proposta. Este arquivo NÃO informa aprovado, rejeitado ou arquivado.",
   "materias_por_vereador_2025_2026": {
     "Felipe Vasques": 41,
     "Pergentina Jardim": 45,
@@ -57,7 +57,7 @@
     "Badú": 18,
     "Alexandre Sobreira": 16,
     "Auricélia Bezerra": 61,
-    "Boaz David": 39,
+    "Boaz David": 40,
     "Capitão Vieira": 10,
     "Chagas Moura": 7,
     "Cicinho Cabeleireiro": 1,
@@ -73,6 +73,15 @@
     "William Bazilio": 35
   },
   "recentes_40": [
+    {
+      "Titulo": "Projeto de Indicação: 98/2026",
+      "Tipo": "Projeto de Indicação",
+      "Numero": 98,
+      "Exercicio": 2026,
+      "Data": "13/12/2026",
+      "Autor": "BOAZ DAVID",
+      "Status": "em_tramitacao"
+    },
     {
       "Titulo": "Projeto de Lei: 469/2026",
       "Tipo": "Projeto de Lei",
@@ -422,15 +431,6 @@
       "Exercicio": 2026,
       "Data": "04/11/2026",
       "Autor": "PERGENTINA JARDIM",
-      "Status": "em_tramitacao"
-    },
-    {
-      "Titulo": "Projeto de Lei: 444/2026",
-      "Tipo": "Projeto de Lei",
-      "Numero": 444,
-      "Exercicio": 2026,
-      "Data": "04/11/2026",
-      "Autor": "AURICÉLIA BEZERRA",
       "Status": "em_tramitacao"
     }
   ]

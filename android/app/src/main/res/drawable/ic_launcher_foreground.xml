@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone vetorial: prédio da Câmara (telhado amarelo, colunas brancas)
+     sobre o azul do projeto. Sem binários. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Telhado -->
+    <path
+        android:pathData="M54,20 L88,42 L20,42 Z"
+        android:fillColor="#F5C52B" />
+
+    <!-- Colunas -->
+    <path
+        android:pathData="M28,48 h8 v26 h-8 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M44,48 h8 v26 h-8 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M60,48 h8 v26 h-8 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M76,48 h8 v26 h-8 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Base verde -->
+    <path
+        android:pathData="M20,78 h68 v7 h-68 Z"
+        android:fillColor="#39A64A" />
+</vector>

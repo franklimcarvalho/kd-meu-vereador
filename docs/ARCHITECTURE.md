@@ -42,7 +42,7 @@ index.html (PWA, dados embutidos) ──► GitHub Pages
 | `id` | UUID do perfil oficial (último trecho da URL do perfil) |
 | `nome_completo` | Nome completo conforme o perfil oficial |
 | `nome_parlamentar` | Nome usado no cartão / na Câmara |
-| `partido` | Sigla do partido em 14/12/2026 |
+| `partido` | Sigla do partido em 15/12/2026 |
 | `cargo_mesa` | Cargo na Mesa Diretora ou `null` |
 | `email` | E-mail exibido no perfil oficial |
 | `email_pessoal` | `true` quando o e-mail do perfil é pessoal (só 2 casos) |
@@ -73,8 +73,8 @@ Data/hora da última sincronização, fonte, totais e status.
 ## Regras de dados (não negociáveis)
 
 1. **Só 2025–2026 para comparar os atuais.** O arquivo traz legislaturas anteriores (ex.: Jacqueline Gouveia tem 142 matérias no arquivo total, mas 35 em 2025–2026; Cicinho Cabeleireiro, 31 no total e 1 em 2025–2026).
-2. **Soma dos 21 em 2025–2026 = 628.** O total 2025–2026 no arquivo é 777; a diferença (149) é de outros autores.
-3. **Status não é resultado.** 1.286 de 1.444 com `Status` vazio. Nunca escrever aprovado/rejeitado/arquivado a partir daqui.
+2. **Soma dos 21 em 2025–2026 = 629.** O total 2025–2026 no arquivo é 778; a diferença (149) é de outros autores.
+3. **Status não é resultado.** 1.286 de 1.445 com `Status` vazio. Nunca escrever aprovado/rejeitado/arquivado a partir daqui.
 4. **Sem voto nominal.** O portal não publica. Mostrar “Informação não localizada na fonte consultada”.
 5. **Sem ranking.** O comparador mostra contagens do mesmo período, com o aviso “quantidade não é qualidade”.
 6. **Sem biografia, bairro ou tema inventados.** O arquivo não traz esses campos.
